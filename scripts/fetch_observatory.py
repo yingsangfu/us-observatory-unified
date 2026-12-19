@@ -16,8 +16,11 @@ Features:
 from __future__ import annotations
 
 import argparse
+import csv
+import io
 import hashlib
 import html
+from html.parser import HTMLParser
 import json
 import re
 import sqlite3
@@ -384,6 +387,152 @@ def export_snapshots(conn: sqlite3.Connection, run_summary: dict) -> None:
     )
 
 
+CRS_CATALOG_URL = "https://www.everycrsreport.com/reports.csv"
+CRS_SOCIAL_KEYS = (
+    "child", "welfare", "housing", "immigra", "education", "health", "poverty",
+    "labor", "employ", "family", "crime", "voting", "racial", "social", "income",
+    "medicaid", "nutrition", "homeless", "aging", "disabilit", "census",
+    "population", "worker", "wage", "medicare", "snap", "unemploy",
+)
+
+
+class _HTMLTextExtractor(HTMLParser):
+    def __init__(self) -> None:
+        super().__init__()
+        self.parts: list[str] = []
+        self.skip = 0
+
+    def handle_starttag(self, tag: str, attrs) -> None:
+        if tag in ("script", "style"):
+            self.skip += 1
+        if tag in ("p", "h1", "h2", "h3", "h4", "li", "br", "div", "tr"):
+            self.parts.append("\n")
+
+    def handle_endtag(self, tag: str) -> None:
+        if tag in ("script", "style") and self.skip:
+            self.skip -= 1
+        if tag in ("p", "h1", "h2", "h3", "h4", "li", "div"):
+            self.parts.append("\n")
+
+    def handle_data(self, data: str) -> None:
+        if not self.skip:
+            self.parts.append(data)
+
+
+def html_to_text(raw: str) -> str:
+    parser = _HTMLTextExtractor()
+    parser.feed(raw)
+    text = html.unescape("".join(parser.parts))
+    text = re.sub(r"[ \t]+\n", "\n", text)
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
+
+
+def ingest_local_reads(conn: sqlite3.Connection, run_id: str, limit: int = 16) -> dict:
+    """Store public-domain CRS reports so they can be read on this site."""
+    ran_at = now_iso()
+    added = 0
+    updated = 0
+    status = "ok"
+    error = ""
+    http_status = 0
+    t0 = time.monotonic()
+    try:
+        http_status, raw = fetch_url(CRS_CATALOG_URL, timeout=40)
+        rows = list(csv.DictReader(io.StringIO(raw.decode("utf-8", errors="replace"))))
+        rows.sort(key=lambda r: r.get("latestPubDate") or "", reverse=True)
+        picked = []
+        for row in rows:
+            pub = row.get("latestPubDate") or ""
+            if pub < "2026-09-01":
+                break
+            title = (row.get("title") or "").strip()
+            html_path = (row.get("latestHTML") or "").strip()
+            number = (row.get("number") or "").strip()
+            if not title or not html_path or not number:
+                continue
+            low = title.lower()
+            if not any(k in low for k in CRS_SOCIAL_KEYS):
+                continue
+            picked.append(row)
+            if len(picked) >= limit:
+                break
+
+        existing_titles = {
+            norm_title(r[0]): r[1]
+            for r in conn.execute("SELECT title, canonical_url FROM articles").fetchall()
+        }
+        for row in picked:
+            number = row["number"].strip()
+            title = row["title"].strip()
+            html_url = "https://www.everycrsreport.com/" + row["latestHTML"].lstrip("/")
+            stable_url = f"https://www.everycrsreport.com/reports/{number}.html"
+            try:
+                _, page = fetch_url(html_url, timeout=30)
+                body = html_to_text(page.decode("utf-8", errors="replace"))
+            except Exception as exc:
+                print(f"[local-read] skip {number}: {exc}")
+                continue
+            if len(body) < 800:
+                continue
+            summary = re.sub(r"\s+", " ", body)[:220]
+            aid = "crs_" + hashlib.sha1(number.encode("utf-8")).hexdigest()[:12]
+            pub = (row.get("latestPubDate") or ran_at)[:10]
+            current = conn.execute(
+                "SELECT id, full_text FROM articles WHERE canonical_url = ?",
+                (stable_url,),
+            ).fetchone()
+            if current:
+                if current[1] != body:
+                    conn.execute(
+                        """UPDATE articles SET title=?, summary=?, full_text=?, published_at=?,
+                           word_count=?, read_minutes=?, fetched_at=? WHERE id=?""",
+                        (title, summary, body, pub, len(body), max(1, len(body) // 900), ran_at, current[0]),
+                    )
+                    updated += 1
+                continue
+            nt = norm_title(title)
+            if nt in existing_titles and existing_titles[nt] != stable_url:
+                continue
+            conn.execute(
+                """
+                INSERT OR IGNORE INTO articles
+                (id, pillar_id, canonical_url, title, subtitle, source_name, source_url, published_at,
+                 kind, trend_stage, read_minutes, word_count, summary, key_takeaway, full_text,
+                 tags_json, metrics_json, cover_style, origin_pkg, fetched_at)
+                VALUES (?, 'demographics', ?, ?, ?, 'Congressional Research Service', ?, ?,
+                        'data_brief', '本地全文', ?, ?, ?, ?, ?, ?, '[]', 'demographics', 'crs-local-read', ?)
+                """,
+                (
+                    aid, stable_url, title, f"美国国会研究服务处 · {number}",
+                    stable_url, pub,
+                    max(1, len(body) // 900), len(body),
+                    summary,
+                    "公开研究报告，正文已保存在本站，可直接阅读。",
+                    body,
+                    json.dumps(["社会研究", "免费长文", "本地阅读", number], ensure_ascii=False),
+                    ran_at,
+                ),
+            )
+            existing_titles[nt] = stable_url
+            added += 1
+        conn.commit()
+    except Exception as exc:
+        status = "failed"
+        error = str(exc)[:300]
+        print(f"[local-read] failed: {exc}")
+
+    latency_ms = int((time.monotonic() - t0) * 1000)
+    conn.execute(
+        """INSERT INTO ingest_runs (run_id, source_name, source_url, source_type, pillar_id, status, items_fetched, http_status, latency_ms, error_message, ran_at)
+           VALUES (?, ?, ?, 'html', 'demographics', ?, ?, ?, ?, ?, ?)""",
+        (run_id, "CRS local reads", CRS_CATALOG_URL, status, added + updated, http_status or None, latency_ms, error, ran_at),
+    )
+    conn.commit()
+    return {"added": added, "updated": updated, "status": status}
+
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Fetch live feeds & rebuild 美国社会全景观察 DB/snapshots.")
     parser.add_argument("--no-page-fetch", action="store_true", help="Skip fetching full HTML pages for RSS items.")
@@ -402,6 +551,9 @@ def main() -> int:
     else:
         run_summary = run_live_ingest(conn, run_id, max_per_feed=args.max_per_feed, fetch_pages=not args.no_page_fetch)
         run_summary["mode"] = "live_no_page" if args.no_page_fetch else "live"
+        local = ingest_local_reads(conn, run_id)
+        run_summary["local_reads_added"] = local["added"]
+        run_summary["local_reads_updated"] = local["updated"]
 
     rebuild_fts(conn)
     export_snapshots(conn, run_summary)
