@@ -1,0 +1,4 @@
+# Optional accelerators for live RSS/full-text fetching.
+# All scripts run cleanly using Python 3 standard library only if these are omitted.
+feedparser>=6.0.11
+trafilatura>=1.12.0
