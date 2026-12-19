@@ -1,0 +1,17 @@
+{
+  "name": "美国社会全景观察",
+  "short_name": "美国观察站",
+  "description": "八大结构支柱 · 离线全文阅读 · 美国真实社区与增量导入工作台",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F6F5F2",
+  "theme_color": "#1F2937",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
