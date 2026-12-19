@@ -1,0 +1,65 @@
+name: Update U.S. Observatory Unified
+
+on:
+  schedule:
+    # 每 3 小时自动抓取、去重、重建 SQLite + JSON 并执行自检
+    - cron: "0 */3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  update-and-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install optional extraction helpers (stdlib fallback exists)
+        run: |
+          python3 -m pip install --upgrade pip
+          pip install -r requirements.txt || echo "Optional deps skipped; using Python stdlib fallback"
+
+      - name: Fetch live RSS / FRED CSV, deduplicate & rebuild snapshots
+        run: python3 scripts/fetch_observatory.py
+
+      - name: Run integrity, dedup & FTS5 smoke checks
+        run: python3 scripts/smoke_check.py
+
+      - name: Commit updated SQLite DB & static snapshots
+        run: |
+          git config user.name "observatory-bot"
+          git config user.email "observatory-bot@users.noreply.github.com"
+          git add data/observatory.db public/data/snapshot.json public/data/health.json
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore(data): 3-hour unified observatory refresh [skip ci]"
+            git push
+          fi
+
+      - name: Upload GitHub Pages artifact (public/)
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+
+  deploy-pages:
+    needs: update-and-check
+    if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
