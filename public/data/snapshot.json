@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T15:58:54Z",
+  "generated_at": "2026-12-20T16:04:04Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261220T155854Z",
+  "run_id": "run_20261220T160215Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -44,7 +44,7 @@
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-20T15:58:54Z",
+    "generated_at": "2026-12-20T16:04:04Z",
     "changes": [
       {
         "theme": "住房",
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-20T15:58:54Z",
+    "generated_at": "2026-12-20T16:04:04Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
