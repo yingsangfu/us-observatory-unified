@@ -158,9 +158,20 @@ def main() -> int:
     if int(sf.get("homepage_tech_cap") or 0) < 1:
         fail("social_focus.homepage_tech_cap missing")
 
+    sc = snapshot.get("social_capital") or {}
+    if not sc or not sc.get("themes"):
+        fail("social_capital missing themes")
+    if not sc.get("matrix_rows"):
+        fail("social_capital missing matrix_rows")
+    summ = sc.get("summary") or {}
+    if int(summ.get("evidence_cells") or 0) < 1:
+        fail("social_capital has no evidence cells")
+    if int(summ.get("contextual_cells") or 0) < 1:
+        fail("social_capital has no contextual cells")
+
     # Ensure index.html carries the new views
     index_html = (PUBLIC_DIR / "index.html").read_text(encoding="utf-8")
-    for token in ("renderWeeklyObservation", "renderTopics", "中文导读", "contentFormPill", "socialRankedArticles"):
+    for token in ("renderWeeklyObservation", "renderTopics", "renderSocialCapital", "社会与资本", "中文导读", "contentFormPill", "socialRankedArticles"):
         if token not in index_html:
             fail(f"index.html missing {token}")
 

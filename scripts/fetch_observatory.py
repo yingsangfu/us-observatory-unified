@@ -38,6 +38,7 @@ from social_quality import (  # noqa: E402
     classify_content_form, build_guide_zh, enrich_guides_and_forms,
     generate_weekly_observation, build_topics_payload,
 )
+from social_capital import build_social_capital_payload  # noqa: E402
 from urllib.parse import parse_qsl, urlencode, urlparse, urlunparse
 
 try:
@@ -708,6 +709,7 @@ def export_snapshots(conn: sqlite3.Connection, run_summary: dict) -> None:
 
     # topics need non-Row connection helpers; use current conn
     topics = build_topics_payload(conn)
+    social_capital = build_social_capital_payload(conn)
 
     social_counts = {
         "total": len(articles),
@@ -719,7 +721,7 @@ def export_snapshots(conn: sqlite3.Connection, run_summary: dict) -> None:
 
     snapshot = {
         "generated_at": now_iso(),
-        "version": "unified-v2.1-social",
+        "version": "unified-v2.2-social-capital",
         "run_id": run_summary["run_id"],
         "dedup_stats": dedup_stats,
         "social_focus": {
@@ -729,6 +731,7 @@ def export_snapshots(conn: sqlite3.Connection, run_summary: dict) -> None:
         },
         "weekly_observation": weekly,
         "topics": topics,
+        "social_capital": social_capital,
         "pillars": q_all("SELECT * FROM pillars ORDER BY order_index"),
         "market_indicators": q_all("SELECT * FROM market_indicators"),
         "states": q_all("SELECT * FROM states ORDER BY population_m DESC"),
@@ -751,10 +754,15 @@ def export_snapshots(conn: sqlite3.Connection, run_summary: dict) -> None:
 
     health = {
         "status": "ok",
-        "version": "unified-v2.1-social",
+        "version": "unified-v2.2-social-capital",
         "generated_at": now_iso(),
         "run_summary": run_summary,
         "dedup_stats": dedup_stats,
+        "social_capital": {
+            "evidence_cells": (social_capital.get("summary") or {}).get("evidence_cells"),
+            "contextual_cells": (social_capital.get("summary") or {}).get("contextual_cells"),
+            "theme_count": (social_capital.get("summary") or {}).get("theme_count"),
+        },
         "social_focus": snapshot["social_focus"],
         "weekly_observation": {
             "id": (weekly or {}).get("id"),
