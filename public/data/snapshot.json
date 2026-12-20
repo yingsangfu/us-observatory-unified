@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T16:49:45Z",
+  "generated_at": "2026-12-20T21:06:36Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261220T164830Z",
+  "run_id": "run_20261220T210440Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 160,
-      "tech": 58,
+      "total": 163,
+      "tech": 61,
       "non_tech": 102,
-      "summary_labeled": 89,
+      "summary_labeled": 92,
       "fulltext_labeled": 38
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-20T16:49:45Z",
+    "generated_at": "2026-12-20T21:06:36Z",
     "changes": [
       {
         "theme": "住房",
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-20T16:49:45Z",
+    "generated_at": "2026-12-20T21:06:36Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -5766,7 +5766,7 @@
             "category": "liquidity",
             "pillar_id": "fiscal",
             "source_name": "FRED WALCL",
-            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
             "sparkline": [
               6.92,
               6.86,
@@ -7287,7 +7287,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-16)",
       "as_of": "2026-12-16",
       "source_name": "FRED WALCL",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
       "status": "verified",
       "sparkline_json": "[6.92, 6.86, 6.81, 6.77, 6.743]"
     },
@@ -11943,6 +11943,90 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-20T16:49:27Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月20日发布的一条能源内容。标题或摘要中出现的数字：2010、50977830。本站暂未撰写该条的详细中文说明。（原文标题：The free-energy principle: a unified brain theory? (2010) [pdf]）\n依据：Hacker News，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_bf6839663c61",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls",
+      "title": "US Senate passes new chip export controls",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 4,
+      "word_count": 2167,
+      "summary": "The House could take up the bill on Monday.",
+      "key_takeaway": "",
+      "full_text": "As China’s access to advanced AI chips comes under new scrutiny thanks to Nvidia’s Jensen Huang scandal , the U.S. Senate has unanimously passed additional export controls, according to CNBC .\n\nThe Senate bill includes text from the AI Overwatch Act, the Chip Security Act, and the Match Act, which had all previously been included in a defense spending bill that failed to pass .\n\nAmong other things, the bill is supposed to block the most powerful AI chips from being exported to US adversaries like China and Iran, block sales of chipmaking equipment to companies in those countries, and require businesses to track the locations of their advanced chips.\n\nIn a statement , Senator Elizabeth Warren (Democrat from Massachusetts and incoming chair of the Senate Banking Committee) described this as “ a critical step forward to ensure advanced American technology does not end up in the hands of China or other countries of concern.”\n\nNow that the bill has passed the Senate, it will move to the House, which could take it up on Monday .\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nUS Senate passes new chip export controls Anthony Ha 11 seconds ago In Brief Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban Anthony Ha 24 hours ago In Brief FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’ Anthony Ha 1 day ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-20T21:06:15Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月20日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：US Senate passes new chip export controls）\n依据：TechCrunch，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_10a38e93141f",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare",
+      "title": "RSA encryption armageddon? Nobody broke the lock. They dented the spare",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/20/rsa-encryption-armageddon-nobody-broke-the-lock-they-dented-the-spare/",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 449,
+      "summary": "A rumor said artificial intelligence cracked RSA encryption. It didn’t. What took the dent was the replacement, and the dent was reported to one government first. Meanwhile, every lock on the internet gets changed this decade, and most buyers are asking the la",
+      "key_takeaway": "",
+      "full_text": "A rumor said artificial intelligence cracked RSA encryption. It didn’t. What took the dent was the replacement, and the dent was reported to one government first. Meanwhile, every lock on the internet gets changed this decade, and most buyers are asking the landlord to do it and keep a copy. TheCUBE Research has been interviewing […] The post RSA encryption armageddon? Nobody broke the lock. They dented the spare appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-20T21:06:15Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月20日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：RSA encryption armageddon? Nobody broke the lock. They dented the spare）\n依据：SiliconANGLE，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_a0e914825c36",
+      "pillar_id": "tech",
+      "canonical_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "title": "I Got a Live Feed of Everyone's Gemini Chat Titles",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 5,
+      "word_count": 2630,
+      "summary": "Article URL: https://paul.koeck.dev/writeups/gemini-chat-titles Comments URL: https://news.ycombinator.com/item?id=50980867 Points: 45 # Comments: 6",
+      "key_takeaway": "",
+      "full_text": "Writeups Google critical Reward $31,337 How I Got a Live Feed of Everyone’s Gemini Chat Titles If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didn’t need your user ID, a link to your chat, or even a Google account.\n\nCopy link Print Continue reading https://paul.koeck.dev/writeups/gemini-chat-titles Contents 01 Why is my user ID in there? 02 Well, that worked 03 So where was the access check? 04 Wait, the title is in the path? 05 The thing about the train ticket 06 The watch still worked after the fix 07 Disclosure timeline Back to top Say I know the ID of one of your Gemini chats. Can I do anything with it?\n\nThat’s roughly what I was trying to figure out. I was poking around gemini.google.com , Google’s AI chat app, doing some pretty standard IDOR checks.\n\nGemini would happily send it to me. And it would throw in the title of the chat while the task was still running.\n\nSome things you ask Gemini to do take a while. You can go off and do something else, and when the task finishes, the browser gets an update.\n\nGoogle has a service for that called Punctual . The browser tells it which changes it’s interested in, and Punctual streams them back. Google calls that subscription a watch .\n\nWhat caught my eye was how Gemini described the updates it wanted. Every change has an object path, basically a list of typed values. A watch can match just the beginning of that path. And right there, in the bit my browser was asking for, was my own user ID.\n\nWhich got me wondering. Was I only seeing my own updates because those were the only ones I was allowed to see? Or were they just the only ones my browser had asked for?\n\nI left out the filter for my account. I figured I’d get an error.\n\nThe watch opened just fine. Then updates started coming in for chats that weren’t mine.\n\nOkay, so how much of this was tied to my Google account? I tried the same thing signed out. No cookies, no OAuth token.\n\nGemini Web HTTPS / WebChannel Browser Punctual Open session Session token Open WebChannel Channel ID Register watch Accepted Read stream Change events Register watch Decoded fields Client URL https://gemini.google.com/ Service Punctual Endpoint redacted Credentials None Watch body · schematic Topic Gemini task updates Owner Public User scope Unspecified There were four HTTP requests in my proof of concept. The first two set up a Punctual session and opened a WebChannel. I got a session token and a channel ID back, which sounds a lot more reassuring than it was. All I’d established at that point was that I was the same client across requests. I was still signed out.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-20T21:06:15Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月20日发布的一条综合资讯内容。标题或摘要中出现的数字：50980867。本站暂未撰写该条的详细中文说明。（原文标题：I Got a Live Feed of Everyone's Gemini Chat Titles）\n依据：Hacker News，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
