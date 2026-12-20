@@ -1,38 +1,16 @@
 {
   "status": "ok",
-  "version": "unified-v2.1-social",
-  "generated_at": "2026-12-20T15:25:29Z",
+  "version": "unified-v2.2-social-capital",
+  "generated_at": "2026-12-20T15:58:54Z",
   "run_summary": {
-    "run_id": "run_20261220T152338Z",
+    "run_id": "run_20261220T155854Z",
+    "mode": "offline",
     "feeds_total": 12,
-    "ok": 12,
+    "ok": 0,
     "degraded": 0,
     "failed": 0,
-    "new_items": 3,
-    "skipped_dups": 21,
-    "fred": {
-      "ok": 2,
-      "failed": 0,
-      "details": [
-        {
-          "name": "FRED HY OAS (CSV)",
-          "status": "ok",
-          "as_of": "2026-12-17",
-          "value": 3.71,
-          "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2"
-        },
-        {
-          "name": "FRED WALCL (CSV)",
-          "status": "ok",
-          "as_of": "2026-12-16",
-          "value": 6749679.0,
-          "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WALCL"
-        }
-      ]
-    },
-    "mode": "live",
-    "local_reads_added": 0,
-    "local_reads_updated": 0,
+    "new_items": 0,
+    "skipped_dups": 0,
     "guides_updated": 158,
     "weekly_observation_id": "week_2026-12-14_2026-12-20"
   },
@@ -52,6 +30,11 @@
     "communities_before": 14,
     "communities_merged_final": 11,
     "merged_at": "2026-12-17T17:42:13Z"
+  },
+  "social_capital": {
+    "evidence_cells": 3,
+    "contextual_cells": 14,
+    "theme_count": 6
   },
   "social_focus": {
     "priority_pillars": [
@@ -77,7 +60,7 @@
     "id": "week_2026-12-14_2026-12-20",
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
-    "generated_at": "2026-12-20T15:25:29Z",
+    "generated_at": "2026-12-20T15:58:54Z",
     "changes_count": 5
   },
   "counts": {
@@ -97,26 +80,7 @@
     "topics": 6,
     "guides": 158
   },
-  "fred": {
-    "ok": 2,
-    "failed": 0,
-    "details": [
-      {
-        "name": "FRED HY OAS (CSV)",
-        "status": "ok",
-        "as_of": "2026-12-17",
-        "value": 3.71,
-        "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=BAMLH0A0HYM2"
-      },
-      {
-        "name": "FRED WALCL (CSV)",
-        "status": "ok",
-        "as_of": "2026-12-16",
-        "value": 6749679.0,
-        "url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv?id=WALCL"
-      }
-    ]
-  },
+  "fred": null,
   "ingest_runs": [
     {
       "id": 150,

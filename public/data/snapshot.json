@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T15:25:29Z",
-  "version": "unified-v2.1-social",
-  "run_id": "run_20261220T152338Z",
+  "generated_at": "2026-12-20T15:58:54Z",
+  "version": "unified-v2.2-social-capital",
+  "run_id": "run_20261220T155854Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -44,7 +44,7 @@
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-20T15:25:29Z",
+    "generated_at": "2026-12-20T15:58:54Z",
     "changes": [
       {
         "theme": "住房",
@@ -2313,6 +2313,4639 @@
       ]
     }
   ],
+  "social_capital": {
+    "generated_at": "2026-12-20T15:58:54Z",
+    "version": "social-capital-v2",
+    "title_zh": "社会与资本",
+    "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
+    "legend": [
+      {
+        "status": "evidence",
+        "label_zh": "有存证联结",
+        "desc_zh": "主题已挂接指标，或指标自带社会侧对比/短序列。"
+      },
+      {
+        "status": "contextual",
+        "label_zh": "语境配对",
+        "desc_zh": "两侧都在库里、经济上可对照，但没有联合序列。"
+      },
+      {
+        "status": "none",
+        "label_zh": "无存储依据",
+        "desc_zh": "站内尚无足够数据支撑这一格，格子留空。"
+      }
+    ],
+    "summary": {
+      "theme_count": 6,
+      "matrix_cells": 36,
+      "evidence_cells": 3,
+      "contextual_cells": 14,
+      "none_cells": 19,
+      "indicators_used": 17,
+      "series_with_history": 4,
+      "social_facts": 29
+    },
+    "key_strip": [
+      {
+        "id": "mortgage_30y",
+        "label": "30 年固定房贷利率",
+        "value_text": "7.23%",
+        "value_num": 7.23,
+        "unit": "%",
+        "delta_text": "去年同期 6.22% (+101bp)",
+        "as_of": "2026-12-10",
+        "status": "verified",
+        "category": "housing",
+        "pillar_id": "demographics",
+        "source_name": "Freddie Mac PMMS",
+        "source_url": "https://www.freddiemac.com/pmms",
+        "sparkline": [
+          6.22,
+          7.31,
+          7.224,
+          7.107,
+          7.095
+        ],
+        "history_points": 5,
+        "history_note": "站内保留 5 个历史点",
+        "spark_year_ago_separated": true,
+        "spark_display": [
+          7.31,
+          7.224,
+          7.107,
+          7.095
+        ],
+        "spark_note_zh": "小图只画近期路径；首个存储点 6.22% 是去年同期，未画入"
+      },
+      {
+        "id": "unemp_nov26",
+        "label": "11 月失业率 (U-3)",
+        "value_text": "4.0%",
+        "value_num": 4.0,
+        "unit": "%",
+        "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+        "as_of": "2026-12-10",
+        "status": "verified",
+        "category": "labor",
+        "pillar_id": "demographics",
+        "source_name": "BLS Table A",
+        "source_url": "https://www.bls.gov/news.release/empsit.a.htm",
+        "sparkline": [],
+        "history_points": 0,
+        "history_note": "历史序列不足（仅有当前点或文字对比）",
+        "spark_year_ago_separated": false,
+        "spark_display": [],
+        "spark_note_zh": ""
+      },
+      {
+        "id": "us_pop_growth",
+        "label": "2026 全美人口增量",
+        "value_text": "+508k",
+        "value_num": 508.0,
+        "unit": "千人",
+        "delta_text": "国际净移民创历史低位",
+        "as_of": "2026-12-17",
+        "status": "verified",
+        "category": "population",
+        "pillar_id": "demographics",
+        "source_name": "Census / Business Insider",
+        "source_url": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
+        "sparkline": [],
+        "history_points": 0,
+        "history_note": "历史序列不足（仅有当前点或文字对比）",
+        "spark_year_ago_separated": false,
+        "spark_display": [],
+        "spark_note_zh": ""
+      },
+      {
+        "id": "ust_10y",
+        "label": "10Y 美债",
+        "value_text": "4.84%",
+        "value_num": 4.84,
+        "unit": "%",
+        "delta_text": "10Y-2Y 利差 +15bp",
+        "as_of": "2026-12-15",
+        "status": "verified",
+        "category": "yield_curve",
+        "pillar_id": "finance",
+        "source_name": "StreetStats / Massive",
+        "source_url": "https://massive.com/quote/treasury-yields",
+        "sparkline": [],
+        "history_points": 0,
+        "history_note": "历史序列不足（仅有当前点或文字对比）",
+        "spark_year_ago_separated": false,
+        "spark_display": [],
+        "spark_note_zh": ""
+      },
+      {
+        "id": "fed_target",
+        "label": "联邦基金利率区间",
+        "value_text": "4.00%–4.25%",
+        "value_num": 4.125,
+        "unit": "%",
+        "delta_text": "12/09 一致加息 25bp (12-0)",
+        "as_of": "2026-12-09",
+        "status": "verified",
+        "category": "policy",
+        "pillar_id": "fiscal",
+        "source_name": "Federal Reserve",
+        "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+        "sparkline": [],
+        "history_points": 0,
+        "history_note": "历史序列不足（仅有当前点或文字对比）",
+        "spark_year_ago_separated": false,
+        "spark_display": [],
+        "spark_note_zh": ""
+      },
+      {
+        "id": "hy_oas",
+        "label": "高收益债利差 (OAS)",
+        "value_text": "3.71%",
+        "value_num": 3.71,
+        "unit": "%",
+        "delta_text": "FRED 实时 CSV (2026-12-17)",
+        "as_of": "2026-12-17",
+        "status": "verified",
+        "category": "credit",
+        "pillar_id": "finance",
+        "source_name": "FRED BAMLH0A0HYM2",
+        "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+        "sparkline": [
+          3.28,
+          3.41,
+          3.56,
+          3.74,
+          3.91
+        ],
+        "history_points": 5,
+        "history_note": "站内保留 5 个历史点",
+        "spark_year_ago_separated": false,
+        "spark_display": [
+          3.28,
+          3.41,
+          3.56,
+          3.74,
+          3.91
+        ],
+        "spark_note_zh": "序列末点 3.91，当前值 3.71%（2026-12-17）"
+      },
+      {
+        "id": "net_interest",
+        "label": "FY26 净利息支出",
+        "value_text": ">$1.0T",
+        "value_num": 1.0,
+        "unit": "万亿美元",
+        "delta_text": "史上首次破万亿 (+8% YoY)",
+        "as_of": "2026-11-24",
+        "status": "verified",
+        "category": "debt",
+        "pillar_id": "fiscal",
+        "source_name": "PGPF / Treasury",
+        "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+        "sparkline": [],
+        "history_points": 0,
+        "history_note": "历史序列不足（仅有当前点或文字对比）",
+        "spark_year_ago_separated": false,
+        "spark_display": [],
+        "spark_note_zh": ""
+      },
+      {
+        "id": "kalshi_jan27",
+        "label": "Kalshi 1/27 加息 25bp",
+        "value_text": "79%",
+        "value_num": 79.0,
+        "unit": "%",
+        "delta_text": "维持 21% | 隐含利率 4.32%",
+        "as_of": "2026-12-17",
+        "status": "verified",
+        "category": "fed_odds",
+        "pillar_id": "finance",
+        "source_name": "Kalshi",
+        "source_url": "https://kalshi.com/economics/fed-rate-odds",
+        "sparkline": [],
+        "history_points": 0,
+        "history_note": "历史序列不足（仅有当前点或文字对比）",
+        "spark_year_ago_separated": false,
+        "spark_display": [],
+        "spark_note_zh": ""
+      }
+    ],
+    "matrix_columns": [
+      {
+        "id": "policy_rates",
+        "name_zh": "利率政策"
+      },
+      {
+        "id": "treasury",
+        "name_zh": "国债曲线"
+      },
+      {
+        "id": "credit_vol",
+        "name_zh": "信用与波动"
+      },
+      {
+        "id": "fiscal_liq",
+        "name_zh": "财政与流动性"
+      },
+      {
+        "id": "risk_assets",
+        "name_zh": "风险资产"
+      },
+      {
+        "id": "social_direct",
+        "name_zh": "社会直连指标"
+      }
+    ],
+    "matrix_rows": [
+      {
+        "theme_id": "housing",
+        "name_zh": "住房",
+        "evidence_n": 1,
+        "contextual_n": 4,
+        "none_n": 1,
+        "cells": [
+          {
+            "column_id": "policy_rates",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "fed_target",
+              "kalshi_jan27",
+              "fed_dot_2027"
+            ],
+            "readings": [
+              {
+                "id": "fed_target",
+                "short": "联邦基金",
+                "value_text": "4.00%–4.25%",
+                "delta_text": "12/09 一致加息 25bp (12-0)",
+                "as_of": "2026-12-09",
+                "note_zh": ""
+              },
+              {
+                "id": "kalshi_jan27",
+                "short": "Kalshi 1/27 加息",
+                "value_text": "79%",
+                "delta_text": "维持 21% | 隐含利率 4.32%",
+                "as_of": "2026-12-17",
+                "note_zh": ""
+              },
+              {
+                "id": "fed_dot_2027",
+                "short": "2027 点阵图",
+                "value_text": "4.6%",
+                "delta_text": "暗示明年再加两次息",
+                "as_of": "2026-12-09",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "treasury",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "ust_10y",
+              "ust_30y"
+            ],
+            "readings": [
+              {
+                "id": "ust_10y",
+                "short": "10Y 美债",
+                "value_text": "4.84%",
+                "delta_text": "10Y-2Y 利差 +15bp",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              },
+              {
+                "id": "ust_30y",
+                "short": "30Y 美债",
+                "value_text": "5.24%",
+                "delta_text": "较 12/10 的 5.30% 微降",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "credit_vol",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "hy_oas"
+            ],
+            "readings": [
+              {
+                "id": "hy_oas",
+                "short": "HY 利差",
+                "value_text": "3.71%",
+                "delta_text": "FRED 实时 CSV (2026-12-17)",
+                "as_of": "2026-12-17",
+                "note_zh": "序列末点 3.91%，与当前值不同"
+              }
+            ]
+          },
+          {
+            "column_id": "fiscal_liq",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "risk_assets",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "sp500"
+            ],
+            "readings": [
+              {
+                "id": "sp500",
+                "short": "标普500",
+                "value_text": "6,984.58",
+                "delta_text": "-1.15% (-81.59)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "social_direct",
+            "status": "evidence",
+            "label_zh": "有存证联结",
+            "indicator_ids": [
+              "mortgage_30y"
+            ],
+            "readings": [
+              {
+                "id": "mortgage_30y",
+                "short": "30Y 房贷",
+                "value_text": "7.23%",
+                "delta_text": "去年同期 6.22% (+101bp)",
+                "as_of": "2026-12-10",
+                "note_zh": "去年同期 6.22%"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": "employment",
+        "name_zh": "就业",
+        "evidence_n": 1,
+        "contextual_n": 4,
+        "none_n": 1,
+        "cells": [
+          {
+            "column_id": "policy_rates",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "fed_target"
+            ],
+            "readings": [
+              {
+                "id": "fed_target",
+                "short": "联邦基金",
+                "value_text": "4.00%–4.25%",
+                "delta_text": "12/09 一致加息 25bp (12-0)",
+                "as_of": "2026-12-09",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "treasury",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "ust_2y"
+            ],
+            "readings": [
+              {
+                "id": "ust_2y",
+                "short": "2Y 美债",
+                "value_text": "4.69%",
+                "delta_text": "较 12/10 的 4.78% 回落",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "credit_vol",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "hy_oas",
+              "vix"
+            ],
+            "readings": [
+              {
+                "id": "hy_oas",
+                "short": "HY 利差",
+                "value_text": "3.71%",
+                "delta_text": "FRED 实时 CSV (2026-12-17)",
+                "as_of": "2026-12-17",
+                "note_zh": "序列末点 3.91%，与当前值不同"
+              },
+              {
+                "id": "vix",
+                "short": "VIX",
+                "value_text": "24.61",
+                "delta_text": "+5.85% (12/17 盘中 ~23.6)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "fiscal_liq",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "risk_assets",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "sp500",
+              "nasdaq"
+            ],
+            "readings": [
+              {
+                "id": "sp500",
+                "short": "标普500",
+                "value_text": "6,984.58",
+                "delta_text": "-1.15% (-81.59)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              },
+              {
+                "id": "nasdaq",
+                "short": "纳指",
+                "value_text": "23,308.75",
+                "delta_text": "-1.18% (-279.21)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "social_direct",
+            "status": "evidence",
+            "label_zh": "有存证联结",
+            "indicator_ids": [
+              "unemp_nov26"
+            ],
+            "readings": [
+              {
+                "id": "unemp_nov26",
+                "short": "11月失业率",
+                "value_text": "4.0%",
+                "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+                "as_of": "2026-12-10",
+                "note_zh": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": "immigration",
+        "name_zh": "移民",
+        "evidence_n": 1,
+        "contextual_n": 1,
+        "none_n": 4,
+        "cells": [
+          {
+            "column_id": "policy_rates",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "treasury",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "credit_vol",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "fiscal_liq",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit",
+              "net_interest"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "net_interest",
+                "short": "净利息",
+                "value_text": ">$1.0T",
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "risk_assets",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "social_direct",
+            "status": "evidence",
+            "label_zh": "有存证联结",
+            "indicator_ids": [
+              "us_pop_growth"
+            ],
+            "readings": [
+              {
+                "id": "us_pop_growth",
+                "short": "人口增量",
+                "value_text": "+508k",
+                "delta_text": "国际净移民创历史低位",
+                "as_of": "2026-12-17",
+                "note_zh": ""
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "theme_id": "welfare",
+        "name_zh": "福利",
+        "evidence_n": 0,
+        "contextual_n": 2,
+        "none_n": 4,
+        "cells": [
+          {
+            "column_id": "policy_rates",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "treasury",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "ust_10y"
+            ],
+            "readings": [
+              {
+                "id": "ust_10y",
+                "short": "10Y 美债",
+                "value_text": "4.84%",
+                "delta_text": "10Y-2Y 利差 +15bp",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "credit_vol",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "fiscal_liq",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit",
+              "net_interest",
+              "fed_walcl"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "net_interest",
+                "short": "净利息",
+                "value_text": ">$1.0T",
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fed_walcl",
+                "short": "美联储资产",
+                "value_text": "$6.750T",
+                "delta_text": "FRED 实时 CSV (2026-12-16)",
+                "as_of": "2026-12-16",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "risk_assets",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "social_direct",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          }
+        ]
+      },
+      {
+        "theme_id": "healthcare",
+        "name_zh": "医疗",
+        "evidence_n": 0,
+        "contextual_n": 1,
+        "none_n": 5,
+        "cells": [
+          {
+            "column_id": "policy_rates",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "treasury",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "credit_vol",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "fiscal_liq",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit",
+              "net_interest"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "net_interest",
+                "short": "净利息",
+                "value_text": ">$1.0T",
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "risk_assets",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "social_direct",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          }
+        ]
+      },
+      {
+        "theme_id": "education",
+        "name_zh": "教育",
+        "evidence_n": 0,
+        "contextual_n": 2,
+        "none_n": 4,
+        "cells": [
+          {
+            "column_id": "policy_rates",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "treasury",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "credit_vol",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "fiscal_liq",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              }
+            ]
+          },
+          {
+            "column_id": "risk_assets",
+            "status": "none",
+            "label_zh": "无存储依据",
+            "indicator_ids": [],
+            "readings": []
+          },
+          {
+            "column_id": "social_direct",
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "indicator_ids": [
+              "us_pop_growth"
+            ],
+            "readings": [
+              {
+                "id": "us_pop_growth",
+                "short": "人口增量",
+                "value_text": "+508k",
+                "delta_text": "国际净移民创历史低位",
+                "as_of": "2026-12-17",
+                "note_zh": ""
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "overview_charts": [
+      {
+        "id": "mortgage_path",
+        "title_zh": "30 年房贷：去年同期对照 与 近期路径（分开画）",
+        "kind": "mortgage_split",
+        "theme_ids": [
+          "housing"
+        ],
+        "unit": "%",
+        "year_ago": {
+          "value": 6.22,
+          "label_zh": "去年同期",
+          "source_zh": "指标备注「去年同期 6.22% (+101bp)」"
+        },
+        "current": {
+          "value": 7.23,
+          "value_text": "7.23%",
+          "as_of": "2026-12-10",
+          "label_zh": "站内当前值（Freddie Mac PMMS）",
+          "in_path": false
+        },
+        "year_gap_bp": 101,
+        "recent_points": [
+          {
+            "value": 7.31,
+            "label_zh": "日期未存",
+            "dated": false,
+            "source_zh": "",
+            "order": 1
+          },
+          {
+            "value": 7.224,
+            "label_zh": "日期未存",
+            "dated": false,
+            "source_zh": "",
+            "order": 2
+          },
+          {
+            "value": 7.107,
+            "label_zh": "日期未存",
+            "dated": false,
+            "source_zh": "",
+            "order": 3
+          },
+          {
+            "value": 7.095,
+            "label_zh": "2026-12-17",
+            "dated": true,
+            "source_zh": "时间线：30 年期房贷均值小幅回落至 7.095%",
+            "order": 4
+          }
+        ],
+        "recent_change_bp": -21,
+        "raw_sparkline": [
+          6.22,
+          7.31,
+          7.224,
+          7.107,
+          7.095
+        ],
+        "caveat_zh": "存储序列为 [6.22, 7.31, 7.224, 7.107, 7.095]。第一个数 6.22% 与指标备注中的「去年同期」相同，是一年前的对照值，不是近期路径的上一个点，因此单独画成对照，不连进折线。 近期路径共 4 点，其中 3 个点的日期站内没有保存，只按存储顺序排列。 站内当前值 7.23%（2026-12-10，Freddie Mac PMMS）不在近期路径的点里，单独标出。 12 月 17 日的 7.095% 来自 Mortgage Research Center 口径，与房地美 PMMS 口径不同。"
+      },
+      {
+        "id": "yield_curve",
+        "title_zh": "美债收益率曲线（当前）",
+        "kind": "yield_curve",
+        "points": [
+          {
+            "id": "ust_1y",
+            "label": "1Y",
+            "value_num": 4.65,
+            "value_text": "4.65%",
+            "as_of": "2026-12-15"
+          },
+          {
+            "id": "ust_2y",
+            "label": "2Y",
+            "value_num": 4.69,
+            "value_text": "4.69%",
+            "as_of": "2026-12-15"
+          },
+          {
+            "id": "ust_5y",
+            "label": "5Y",
+            "value_num": 4.67,
+            "value_text": "4.67%",
+            "as_of": "2026-12-15"
+          },
+          {
+            "id": "ust_10y",
+            "label": "10Y",
+            "value_num": 4.84,
+            "value_text": "4.84%",
+            "as_of": "2026-12-15"
+          },
+          {
+            "id": "ust_30y",
+            "label": "30Y",
+            "value_num": 5.24,
+            "value_text": "5.24%",
+            "as_of": "2026-12-15"
+          }
+        ],
+        "caveat_zh": "曲线由站内各期限当前值连成。 日期：2026-12-15。"
+      },
+      {
+        "id": "mortgage_vs_treasury",
+        "title_zh": "房贷与国债收益率：当前水平对照",
+        "kind": "level_bars",
+        "theme_ids": [
+          "housing"
+        ],
+        "bars": [
+          {
+            "id": "mortgage_30y",
+            "label": "30Y 房贷",
+            "value_num": 7.23,
+            "value_text": "7.23%",
+            "as_of": "2026-12-10"
+          },
+          {
+            "id": "mortgage_year_ago",
+            "label": "30Y 房贷·去年同期",
+            "value_num": 6.22,
+            "value_text": "6.22%",
+            "as_of": "去年同期",
+            "ghost": true
+          },
+          {
+            "id": "ust_10y",
+            "label": "10Y 国债",
+            "value_num": 4.84,
+            "value_text": "4.84%",
+            "as_of": "2026-12-15"
+          },
+          {
+            "id": "ust_30y",
+            "label": "30Y 国债",
+            "value_num": 5.24,
+            "value_text": "5.24%",
+            "as_of": "2026-12-15"
+          }
+        ],
+        "gaps": {
+          "vs_10y_bp": 239,
+          "vs_30y_bp": 199
+        },
+        "caveat_zh": "不同指标的当前水平并排，不是利差时间序列。 日期：2026-12-10 / 2026-12-15。 日期不完全相同，水平差只作示意。"
+      },
+      {
+        "id": "credit_stress_path",
+        "title_zh": "信用利差与波动率",
+        "kind": "history_group",
+        "theme_ids": [
+          "employment",
+          "housing"
+        ],
+        "charts": [
+          {
+            "id": "hy_oas_history",
+            "title_zh": "高收益债利差（HY OAS）：存储历史与当前值",
+            "kind": "history_vs_current",
+            "theme_ids": [
+              "employment",
+              "housing"
+            ],
+            "unit": "%",
+            "indicator_id": "hy_oas",
+            "label": "高收益债利差 (OAS)",
+            "points": [
+              {
+                "value": 3.28,
+                "label_zh": "历史第 1 点",
+                "order": 1
+              },
+              {
+                "value": 3.41,
+                "label_zh": "历史第 2 点",
+                "order": 2
+              },
+              {
+                "value": 3.56,
+                "label_zh": "历史第 3 点",
+                "order": 3
+              },
+              {
+                "value": 3.74,
+                "label_zh": "历史第 4 点",
+                "order": 4
+              },
+              {
+                "value": 3.91,
+                "label_zh": "历史第 5 点",
+                "order": 5
+              }
+            ],
+            "history_change": 0.63,
+            "current": {
+              "value": 3.71,
+              "value_text": "3.71%",
+              "as_of": "2026-12-17",
+              "source_name": "FRED BAMLH0A0HYM2",
+              "mismatch": true
+            },
+            "delta_text": "FRED 实时 CSV (2026-12-17)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.71%（2026-12-17，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-17)。"
+          },
+          {
+            "id": "vix_history",
+            "title_zh": "VIX 波动率：存储历史与当前值",
+            "kind": "history_vs_current",
+            "theme_ids": [
+              "employment"
+            ],
+            "unit": "",
+            "indicator_id": "vix",
+            "label": "VIX 波动率",
+            "points": [
+              {
+                "value": 17.8,
+                "label_zh": "历史第 1 点",
+                "order": 1
+              },
+              {
+                "value": 19.2,
+                "label_zh": "历史第 2 点",
+                "order": 2
+              },
+              {
+                "value": 21.4,
+                "label_zh": "历史第 3 点",
+                "order": 3
+              },
+              {
+                "value": 23.1,
+                "label_zh": "历史第 4 点",
+                "order": 4
+              },
+              {
+                "value": 24.6,
+                "label_zh": "历史第 5 点",
+                "order": 5
+              }
+            ],
+            "history_change": 6.8,
+            "current": {
+              "value": 24.61,
+              "value_text": "24.61",
+              "as_of": "2026-12-14",
+              "source_name": "CEO Economy / Moomoo",
+              "mismatch": false
+            },
+            "delta_text": "+5.85% (12/17 盘中 ~23.6)",
+            "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：+5.85% (12/17 盘中 ~23.6)。"
+          }
+        ],
+        "caveat_zh": "HY OAS 与 VIX 各有短序列，可看存储历史的方向；它们与失业率没有对齐的共同时间轴，不能叠成因果图。"
+      },
+      {
+        "id": "labor_snapshot",
+        "title_zh": "失业率：站内文字记载的三个月",
+        "kind": "labor_months",
+        "theme_ids": [
+          "employment"
+        ],
+        "point": {
+          "id": "unemp_nov26",
+          "label": "11 月失业率 (U-3)",
+          "value_text": "4.0%",
+          "value_num": 4.0,
+          "unit": "%",
+          "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+          "as_of": "2026-12-10",
+          "status": "verified",
+          "category": "labor",
+          "pillar_id": "demographics",
+          "source_name": "BLS Table A",
+          "source_url": "https://www.bls.gov/news.release/empsit.a.htm",
+          "sparkline": [],
+          "history_points": 0,
+          "history_note": "历史序列不足（仅有当前点或文字对比）"
+        },
+        "months": [
+          {
+            "label_zh": "9 月",
+            "value": 4.2
+          },
+          {
+            "label_zh": "10 月",
+            "value": 4.1
+          },
+          {
+            "label_zh": "11 月",
+            "value": 4.0
+          }
+        ],
+        "caveat_zh": "9 月与 10 月数值来自站内就业专题正文的文字记载，不是另存的月度序列。"
+      },
+      {
+        "id": "fiscal_stack",
+        "title_zh": "财政背景：债务 / 赤字 / 利息",
+        "kind": "fiscal_stack",
+        "theme_ids": [
+          "welfare",
+          "healthcare",
+          "immigration",
+          "education"
+        ],
+        "items": [
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务",
+            "value_text": ">$40.0T",
+            "value_num": 40.0,
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24"
+          },
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 赤字",
+            "value_text": "$2.0T",
+            "value_num": 2.0,
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24"
+          },
+          {
+            "id": "net_interest",
+            "label": "净利息支出",
+            "value_text": ">$1.0T",
+            "value_num": 1.0,
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24"
+          }
+        ],
+        "caveat_zh": "均为存量或年度规模描述，不是日频行情；用于理解长期利率的财政背景。"
+      },
+      {
+        "id": "fed_walcl_history",
+        "title_zh": "美联储资产负债表：存储历史与当前值",
+        "kind": "history_vs_current",
+        "theme_ids": [
+          "welfare"
+        ],
+        "unit": "",
+        "indicator_id": "fed_walcl",
+        "label": "美联储资产负债表",
+        "points": [
+          {
+            "value": 6.92,
+            "label_zh": "历史第 1 点",
+            "order": 1
+          },
+          {
+            "value": 6.86,
+            "label_zh": "历史第 2 点",
+            "order": 2
+          },
+          {
+            "value": 6.81,
+            "label_zh": "历史第 3 点",
+            "order": 3
+          },
+          {
+            "value": 6.77,
+            "label_zh": "历史第 4 点",
+            "order": 4
+          },
+          {
+            "value": 6.743,
+            "label_zh": "历史第 5 点",
+            "order": 5
+          }
+        ],
+        "history_change": -0.177,
+        "current": {
+          "value": 6.75,
+          "value_text": "$6.750T",
+          "as_of": "2026-12-16",
+          "source_name": "FRED WALCL",
+          "mismatch": false
+        },
+        "delta_text": "FRED 实时 CSV (2026-12-16)",
+        "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-16)。"
+      },
+      {
+        "id": "education_funding",
+        "title_zh": "教育资金规模：站内报告记载的金额（十亿美元）",
+        "kind": "fact_bars",
+        "theme_ids": [
+          "education"
+        ],
+        "facts": [
+          {
+            "article_id": "crs_c68b9a4388ad",
+            "label_zh": "公立中小学总收入（2024 财年）",
+            "value_text": "1.038 万亿美元",
+            "value_num": 1038,
+            "unit": "十亿美元",
+            "note_zh": "2002 财年为 4195 亿美元；大部分来自州和地方",
+            "article_title": "Funding for Public Elementary and Secondary Schools",
+            "published_at": "2026-06-17"
+          },
+          {
+            "article_id": "crs_f55c8efdd5dc",
+            "label_zh": "ESEA 各项目 2026 财年拨款",
+            "value_text": "289 亿美元",
+            "value_num": 28.9,
+            "unit": "十亿美元",
+            "note_zh": "CRS R45977",
+            "article_title": "The Elementary and Secondary Education Act (ESEA), as Amended by the Every Student Succeeds Act (ESSA): A Primer",
+            "published_at": "2026-07-09"
+          },
+          {
+            "article_id": "crs_a35445aa302b",
+            "label_zh": "IDEA 2026 财年拨款（含补充拨款）",
+            "value_text": "156 亿美元",
+            "value_num": 15.6,
+            "unit": "十亿美元",
+            "note_zh": "约 95% 用于 B 部分；超过 800 万名 3 至 21 岁残疾儿童接受服务",
+            "article_title": "IDEA, Part B: Key Statutory and Regulatory Provisions Relating to the Education of Children with Disabilities",
+            "published_at": "2026-10-22"
+          },
+          {
+            "article_id": "crs_fd982ee91373",
+            "label_zh": "联邦直接学生贷款未偿余额",
+            "value_text": "1.6 万亿美元",
+            "value_num": 1600,
+            "unit": "十亿美元",
+            "note_zh": "截至 2026 财年第三季度末，涉及 3830 万人；2027 财年预计新发放 836 亿美元",
+            "article_title": "Federal Student Loans Made Through the William D. Ford Federal Direct Loan Program: Terms and Conditions for Borrowers",
+            "published_at": "2026-11-12"
+          }
+        ],
+        "caveat_zh": "口径不同：公立学校总收入为 2024 财年，ESEA 与 IDEA 为 2026 财年拨款，学生贷款为未偿余额。只作规模参照。"
+      },
+      {
+        "id": "student_loan_default",
+        "title_zh": "联邦学生贷款违约率：相邻两个季度",
+        "kind": "two_step",
+        "theme_ids": [
+          "education"
+        ],
+        "steps": [
+          {
+            "label_zh": "2025 财年第三季度",
+            "value": 12.0,
+            "value_text": "12%",
+            "note_zh": "530 万借款人"
+          },
+          {
+            "label_zh": "下一季度",
+            "value": 19.0,
+            "value_text": "19%",
+            "note_zh": "880 万借款人"
+          }
+        ],
+        "caveat_zh": "来源：CRS IF13335 中文导读。报告称学生贷款逾期可使信用分下降超过 150 分；站内没有对应的消费信贷利差序列。"
+      }
+    ],
+    "themes": [
+      {
+        "id": "housing",
+        "name_zh": "住房",
+        "desc": "房贷、联邦住房援助、无家可归与地方住房政策。",
+        "social_facts": [
+          {
+            "article_id": "dem_02",
+            "label_zh": "30 年固定房贷（房地美 PMMS）",
+            "value_text": "7.23%",
+            "value_num": 7.23,
+            "unit": "%",
+            "note_zh": "2026-12-10；文中记载前一周 7.21%，一年前同期 6.22%",
+            "article_title": "30 年固定房贷利率 7.23%：高利率如何冻结美国家庭资产流动性",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "dem_02",
+            "label_zh": "15 年固定房贷",
+            "value_text": "6.51%",
+            "value_num": 6.51,
+            "unit": "%",
+            "note_zh": "2026-12-10；文中记载一年前为 5.54%",
+            "article_title": "30 年固定房贷利率 7.23%：高利率如何冻结美国家庭资产流动性",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "intel_9f7bdeb8549aab48",
+            "label_zh": "30 年常规固定房贷（Mortgage Research Center）",
+            "value_text": "7.095%",
+            "value_num": 7.095,
+            "unit": "%",
+            "note_zh": "2026-12-17；较一周前 -13bp",
+            "article_title": "全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存",
+            "published_at": "2026-12-17"
+          },
+          {
+            "article_id": "intel_9f7bdeb8549aab48",
+            "label_zh": "30 年大额 Jumbo 房贷",
+            "value_text": "7.246%",
+            "value_num": 7.246,
+            "unit": "%",
+            "note_zh": "2026-12-17；较一周前 -12bp",
+            "article_title": "全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存",
+            "published_at": "2026-12-17"
+          },
+          {
+            "article_id": "intel_9f7bdeb8549aab48",
+            "label_zh": "30 年 FHA 贷款",
+            "value_text": "6.582%",
+            "value_num": 6.582,
+            "unit": "%",
+            "note_zh": "2026-12-17；较一周前 -10bp",
+            "article_title": "全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存",
+            "published_at": "2026-12-17"
+          },
+          {
+            "article_id": "intel_9f7bdeb8549aab48",
+            "label_zh": "每贷款 10 万美元的本息月供",
+            "value_text": "接近 670 美元以上",
+            "value_num": null,
+            "unit": "",
+            "note_zh": "按当前 30 年期常规利率计算，不含房产税与房屋保险",
+            "article_title": "全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存",
+            "published_at": "2026-12-17"
+          },
+          {
+            "article_id": "crs_afef59c26956",
+            "label_zh": "联邦住房援助支出（过去二十年，通胀调整后）",
+            "value_text": "+30%",
+            "value_num": null,
+            "unit": "",
+            "note_zh": "CRS R49536：同期占联邦总支出的比重下降约 27%，租赁援助套数/券数减少约 4%",
+            "article_title": "Overview of Federal Housing Assistance",
+            "published_at": "2026-12-14"
+          },
+          {
+            "article_id": "crs_5836cc42a72a",
+            "label_zh": "非公民资格拟议规则的补贴成本估计",
+            "value_text": "每年 +1.67 亿至 2.18 亿美元",
+            "value_num": null,
+            "unit": "",
+            "note_zh": "CRS R49531 引 HUD 估计；合规成本估计为 1700 万至 3300 万美元",
+            "article_title": "Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions",
+            "published_at": "2026-12-15"
+          }
+        ],
+        "demo_sections": [
+          {
+            "title_zh": "一、站内记下的社会变化",
+            "paragraphs_zh": [
+              "住房主题在站内有两类记录。一类是价格记录：站内指标「30 年固定房贷利率」为 7.23%（Freddie Mac PMMS，2026-12-10），备注「去年同期 6.22% (+101bp)」。站内专题《30 年固定房贷利率 7.23%》还记载前一周为 7.21%、15 年期为 6.51%（一年前 5.54%），并写道高利率「加剧有房与无房代际分层」。",
+              "另一类是 12 月 17 日专题《全美中产账本切片》：Mortgage Research Center 口径下，30 年期常规固定房贷均值 7.095%（较一周前 -13bp），大额 Jumbo 7.246%，FHA 6.582%，VA 6.650%，USDA 6.996%。文中估算，按当前 30 年期常规利率，每贷款 10 万美元的本息月供接近 670 美元以上（不含房产税与房屋保险），并记载不少二手房库存积压地区的卖方主动提供利率买断补贴或成交折扣。",
+              "制度层面，CRS《Overview of Federal Housing Assistance》（2026-12-14）记载，过去二十年联邦住房援助支出按通胀调整后增加 30%，但占联邦总支出的比重下降约 27%，租赁援助套数/券数减少约 4%。CRS《Noncitizen Eligibility for Federal Housing Programs》（2026-12-15）记载，HUD 估计拟议规则的补贴成本每年增加 1.67 亿至 2.18 亿美元。州对照表中的分州住房数据目前全部暂缺，本页不补造。"
+            ]
+          },
+          {
+            "title_zh": "二、旁边摆着哪些市场数字",
+            "paragraphs_zh": [
+              "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.71%（2026-12-17）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+            ]
+          },
+          {
+            "title_zh": "三、这些数字在站内记录里怎么动",
+            "paragraphs_zh": [
+              "房贷的存储序列是 [6.22, 7.31, 7.224, 7.107, 7.095]。其中第一个数 6.22 是「去年同期」，不是近期的上一个点；把它画成折线起点，会把一年的差距误看成最近的一次跳升。拆开以后：与去年同期相比，当前值高出约 101 个基点；近期路径 7.31% → 7.224% → 7.107% → 7.095% 则是从高位小幅回落，首末相差约 21 个基点。近期路径中除末点（时间线记为 2026-12-17）外，其余各点的日期站内没有保存。",
+              "时间线给出了带日期的背景：2026-08-18 联邦总债务突破 40 万亿美元；2026-12-09 FOMC 一致加息 25bp 至 4.00%–4.25%，点阵图把 2027 年中位数上调至 4.6%；2026-12-10 房贷 7.23%；2026-12-15 记录「全美房贷连续 4 日微调（约 7.14%）」；2026-12-17 记录 30 年期房贷均值小幅回落至 7.095%。站内当前值 7.23% 的日期是 12 月 10 日，而序列末点 7.095% 对应 12 月 17 日的另一口径，两者不能当成同一个读数的前后变化。",
+              "国债一侧只有文字变化：2Y 与 30Y 的备注都写「较 12/10」回落或微降。房贷当前值 7.23% 与 10Y 4.84% 的水平差可以并排看到，但两者日期不同（2026-12-10 与 2026-12-15），只能作示意。"
+            ]
+          },
+          {
+            "title_zh": "四、为什么这对积累投资与变现知识有意义",
+            "paragraphs_zh": [
+              "住房是居民资产负债表里最大的一项，房贷利率同时影响三件事：买房家庭的月供、已有低息贷款家庭是否愿意换房，以及卖方为促成交易付出的折扣。站内专题把这写成「换房阶梯」被冻结、卖方提供利率买断。对做知识积累的人来说，这意味着房贷利率是连接利率政策、居民消费能力和房地产相关收入的一个可反复核对的读数。",
+              "把去年同期对照和近期路径分开，价值在于区分两种不同的信息：一年尺度上融资成本抬高了一个台阶，这决定了购房能力和成交活跃度的背景；近期几周的小幅回落，则说明高位内部仍有波动。把两者混成一条线，会让人误判变化发生的时间。",
+              "站内同时存了政策利率、加息概率、点阵图和国债收益率，它们是理解房贷定价背景的材料。本站没有把它们与房贷做同步回归，所以这里展示的是「同一时期各自的位置」，而不是证明谁导致了谁。"
+            ]
+          },
+          {
+            "title_zh": "五、接下来继续记录什么",
+            "paragraphs_zh": [
+              "每次更新记下：房贷当前值及其口径（房地美 PMMS 或 Mortgage Research Center）、去年同期值、10Y/30Y 国债、Kalshi 加息概率和点阵图中位数；把同一口径的读数按日期追加，逐步形成真正带日期的近期序列。",
+              "同时留意站内是否出现成交量、库存、租金或分州房价数据。州对照表的住房栏目前暂缺，补上以后才能看不同州的分化。本页只列观察项，不构成买卖指令。"
+            ]
+          }
+        ],
+        "demo_chars": 2165,
+        "evidence_indicators": [
+          {
+            "id": "mortgage_30y",
+            "label": "30 年固定房贷利率",
+            "value_text": "7.23%",
+            "value_num": 7.23,
+            "unit": "%",
+            "delta_text": "去年同期 6.22% (+101bp)",
+            "as_of": "2026-12-10",
+            "status": "verified",
+            "category": "housing",
+            "pillar_id": "demographics",
+            "source_name": "Freddie Mac PMMS",
+            "source_url": "https://www.freddiemac.com/pmms",
+            "sparkline": [
+              6.22,
+              7.31,
+              7.224,
+              7.107,
+              7.095
+            ],
+            "history_points": 5,
+            "history_note": "站内保留 5 个历史点"
+          }
+        ],
+        "contextual_indicators": [
+          {
+            "id": "ust_10y",
+            "label": "10Y 美债",
+            "value_text": "4.84%",
+            "value_num": 4.84,
+            "unit": "%",
+            "delta_text": "10Y-2Y 利差 +15bp",
+            "as_of": "2026-12-15",
+            "status": "verified",
+            "category": "yield_curve",
+            "pillar_id": "finance",
+            "source_name": "StreetStats / Massive",
+            "source_url": "https://massive.com/quote/treasury-yields",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "ust_30y",
+            "label": "30Y 美债",
+            "value_text": "5.24%",
+            "value_num": 5.24,
+            "unit": "%",
+            "delta_text": "较 12/10 的 5.30% 微降",
+            "as_of": "2026-12-15",
+            "status": "verified",
+            "category": "yield_curve",
+            "pillar_id": "finance",
+            "source_name": "StreetStats",
+            "source_url": "https://streetstats.finance/rates/treasuries",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "fed_target",
+            "label": "联邦基金利率区间",
+            "value_text": "4.00%–4.25%",
+            "value_num": 4.125,
+            "unit": "%",
+            "delta_text": "12/09 一致加息 25bp (12-0)",
+            "as_of": "2026-12-09",
+            "status": "verified",
+            "category": "policy",
+            "pillar_id": "fiscal",
+            "source_name": "Federal Reserve",
+            "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "kalshi_jan27",
+            "label": "Kalshi 1/27 加息 25bp",
+            "value_text": "79%",
+            "value_num": 79.0,
+            "unit": "%",
+            "delta_text": "维持 21% | 隐含利率 4.32%",
+            "as_of": "2026-12-17",
+            "status": "verified",
+            "category": "fed_odds",
+            "pillar_id": "finance",
+            "source_name": "Kalshi",
+            "source_url": "https://kalshi.com/economics/fed-rate-odds",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "fed_dot_2027",
+            "label": "2027 点阵图中位数",
+            "value_text": "4.6%",
+            "value_num": 4.6,
+            "unit": "%",
+            "delta_text": "暗示明年再加两次息",
+            "as_of": "2026-12-09",
+            "status": "verified",
+            "category": "policy",
+            "pillar_id": "fiscal",
+            "source_name": "Raisin / FOMC SEP",
+            "source_url": "https://www.raisin.com/en-us/news/fed-december-2026-rate-decision-2027-dot-plot-savings/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "hy_oas",
+            "label": "高收益债利差 (OAS)",
+            "value_text": "3.71%",
+            "value_num": 3.71,
+            "unit": "%",
+            "delta_text": "FRED 实时 CSV (2026-12-17)",
+            "as_of": "2026-12-17",
+            "status": "verified",
+            "category": "credit",
+            "pillar_id": "finance",
+            "source_name": "FRED BAMLH0A0HYM2",
+            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "sparkline": [
+              3.28,
+              3.41,
+              3.56,
+              3.74,
+              3.91
+            ],
+            "history_points": 5,
+            "history_note": "站内保留 5 个历史点"
+          },
+          {
+            "id": "sp500",
+            "label": "标普 500",
+            "value_text": "6,984.58",
+            "value_num": 6984.58,
+            "unit": "点",
+            "delta_text": "-1.15% (-81.59)",
+            "as_of": "2026-12-14",
+            "status": "verified",
+            "category": "index",
+            "pillar_id": "finance",
+            "source_name": "CEO Economy",
+            "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "articles": [
+          {
+            "id": "crs_afef59c26956",
+            "title": "Overview of Federal Housing Assistance",
+            "content_form": "全文",
+            "published_at": "2026-12-14",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R49536，2026-12-14）。概述联邦住房援助体系：租赁援助（第八章住房选择券、项目型租赁援助、公共住房、老年与残障人士支持性住房、农业部农村租赁住房）、给州和地方的资金（低收入住房税收抵免、社区发展整笔拨款、HOME、住房信托基金、无家可归者援助等）、住房金融与购房援助（联邦住房管理局、退伍军人贷款担保等），并附自有住房率、住房问题和援助支出与套数等趋势数据。（原文标题：Overview of Federal Housing Assistance）"
+          },
+          {
+            "id": "crs_5836cc42a72a",
+            "title": "Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions",
+            "content_form": "全文",
+            "published_at": "2026-12-15",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R49531，2026-12-15 更新）。梳理第二届特朗普政府通过新机构指引和规则制定，限制部分非公民获得公共福利的行政动作，以及这些动作对联邦住房项目中非公民资格的影响。报告说明相关资格主要由 1980 年《住房与社区发展法》第 214 条和 1996 年福利改革法（PRWORA）规定，并涉及住房与城市发展部、农业部的相关指引，以及非公民获得联邦住房管理局等住房抵押贷款项目的变化。（原文标题：Noncitizen Eligibility for Federal Housing Program"
+          },
+          {
+            "id": "dem_02",
+            "title": "30 年固定房贷利率 7.23%：高利率如何冻结美国家庭资产流动性",
+            "content_form": "站内专题",
+            "published_at": "2026-12-10",
+            "kind": "dossier",
+            "guide_brief_zh": "本站专题《30 年固定房贷利率 7.23%：高利率如何冻结美国家庭资产流动性》。房地美 12 月 10 日数据显示，30 年固定房贷平均利率升至 7.23%，15 年期升至 6.51%，加剧有房与无房代际分层。"
+          },
+          {
+            "id": "intel_9f7bdeb8549aab48",
+            "title": "全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存",
+            "content_form": "站内专题",
+            "published_at": "2026-12-17",
+            "kind": "dossier",
+            "guide_brief_zh": "本站专题《全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存》。截至 2026 年 12 月 17 日，全美 30 年期常规固定房贷均值 7.095%、15 年期 6.253%、大额 Jumbo 房贷 7.246%。相比去年同期的 6.22%，美国家庭月供成本仍显著承压。"
+          }
+        ],
+        "article_count": 4,
+        "timelines": [
+          {
+            "id": "fed_tightening_2026",
+            "title": "美联储重返加息周期与美元信用考验",
+            "summary": "从债务破 40 万亿、年净利息超 1 万亿到 12 月 9 日 12-0 一致加息，梳理利率路径关键节点。",
+            "nodes": [
+              {
+                "event_date": "2026-08-18",
+                "title": "联邦总债务正式突破 40 万亿美元"
+              },
+              {
+                "event_date": "2026-12-09",
+                "title": "FOMC 12-0 一致加息 25bp 至 4.00%–4.25%"
+              },
+              {
+                "event_date": "2026-12-10",
+                "title": "Freddie Mac 30 年房贷利率升至 7.23%"
+              },
+              {
+                "event_date": "2026-12-15",
+                "title": "全美房贷连续 4 日微调（约 7.14%）"
+              },
+              {
+                "event_date": "2026-12-17",
+                "title": "Kalshi 定价 2027 年 1 月加息概率 79%"
+              },
+              {
+                "event_date": "2026-12-17",
+                "title": "30 年期房贷均值小幅回落至 7.095%"
+              }
+            ]
+          }
+        ],
+        "timeline_nodes": [
+          {
+            "timeline_id": "fed_tightening_2026",
+            "event_date": "2026-08-18",
+            "title": "联邦总债务正式突破 40 万亿美元",
+            "detail": "公众持有债务超 32 万亿美元 (约占 GDP 100%)，FY26 净利息支出历史上首次突破 1 万亿美元。",
+            "pillar_id": "fiscal"
+          },
+          {
+            "timeline_id": "fed_tightening_2026",
+            "event_date": "2026-12-09",
+            "title": "FOMC 12-0 一致加息 25bp 至 4.00%–4.25%",
+            "detail": "主席凯文·沃什强调通胀仍偏高，SEP 点阵图将 2027 年利率中位数上调至 4.6%，降息预期推迟至 2028 年。",
+            "pillar_id": "fiscal"
+          },
+          {
+            "timeline_id": "fed_tightening_2026",
+            "event_date": "2026-12-10",
+            "title": "Freddie Mac 30 年房贷利率升至 7.23%",
+            "detail": "较去年同期 6.22% 上行 101bp，持续压制美国居民住房成交与置换流动性。",
+            "pillar_id": "demographics"
+          },
+          {
+            "timeline_id": "fed_tightening_2026",
+            "event_date": "2026-12-15",
+            "title": "全美房贷连续 4 日微调（约 7.14%）",
+            "detail": "高息差背景下，2025 年同期约 6.22% 的低位融资环境已明显远去。",
+            "pillar_id": "fiscal"
+          },
+          {
+            "timeline_id": "fed_tightening_2026",
+            "event_date": "2026-12-17",
+            "title": "Kalshi 定价 2027 年 1 月加息概率 79%",
+            "detail": "高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。",
+            "pillar_id": "finance"
+          },
+          {
+            "timeline_id": "fed_tightening_2026",
+            "event_date": "2026-12-17",
+            "title": "30 年期房贷均值小幅回落至 7.095%",
+            "detail": "加息前债市已充分定价，放贷机构未出现恐慌性跳涨，部分市场买方议价空间回升。",
+            "pillar_id": "fiscal"
+          }
+        ],
+        "charts": [
+          {
+            "id": "mortgage_path",
+            "title_zh": "30 年房贷：去年同期对照 与 近期路径（分开画）",
+            "kind": "mortgage_split",
+            "theme_ids": [
+              "housing"
+            ],
+            "unit": "%",
+            "year_ago": {
+              "value": 6.22,
+              "label_zh": "去年同期",
+              "source_zh": "指标备注「去年同期 6.22% (+101bp)」"
+            },
+            "current": {
+              "value": 7.23,
+              "value_text": "7.23%",
+              "as_of": "2026-12-10",
+              "label_zh": "站内当前值（Freddie Mac PMMS）",
+              "in_path": false
+            },
+            "year_gap_bp": 101,
+            "recent_points": [
+              {
+                "value": 7.31,
+                "label_zh": "日期未存",
+                "dated": false,
+                "source_zh": "",
+                "order": 1
+              },
+              {
+                "value": 7.224,
+                "label_zh": "日期未存",
+                "dated": false,
+                "source_zh": "",
+                "order": 2
+              },
+              {
+                "value": 7.107,
+                "label_zh": "日期未存",
+                "dated": false,
+                "source_zh": "",
+                "order": 3
+              },
+              {
+                "value": 7.095,
+                "label_zh": "2026-12-17",
+                "dated": true,
+                "source_zh": "时间线：30 年期房贷均值小幅回落至 7.095%",
+                "order": 4
+              }
+            ],
+            "recent_change_bp": -21,
+            "raw_sparkline": [
+              6.22,
+              7.31,
+              7.224,
+              7.107,
+              7.095
+            ],
+            "caveat_zh": "存储序列为 [6.22, 7.31, 7.224, 7.107, 7.095]。第一个数 6.22% 与指标备注中的「去年同期」相同，是一年前的对照值，不是近期路径的上一个点，因此单独画成对照，不连进折线。 近期路径共 4 点，其中 3 个点的日期站内没有保存，只按存储顺序排列。 站内当前值 7.23%（2026-12-10，Freddie Mac PMMS）不在近期路径的点里，单独标出。 12 月 17 日的 7.095% 来自 Mortgage Research Center 口径，与房地美 PMMS 口径不同。"
+          },
+          {
+            "id": "mortgage_vs_treasury",
+            "title_zh": "房贷与国债收益率：当前水平对照",
+            "kind": "level_bars",
+            "theme_ids": [
+              "housing"
+            ],
+            "bars": [
+              {
+                "id": "mortgage_30y",
+                "label": "30Y 房贷",
+                "value_num": 7.23,
+                "value_text": "7.23%",
+                "as_of": "2026-12-10"
+              },
+              {
+                "id": "mortgage_year_ago",
+                "label": "30Y 房贷·去年同期",
+                "value_num": 6.22,
+                "value_text": "6.22%",
+                "as_of": "去年同期",
+                "ghost": true
+              },
+              {
+                "id": "ust_10y",
+                "label": "10Y 国债",
+                "value_num": 4.84,
+                "value_text": "4.84%",
+                "as_of": "2026-12-15"
+              },
+              {
+                "id": "ust_30y",
+                "label": "30Y 国债",
+                "value_num": 5.24,
+                "value_text": "5.24%",
+                "as_of": "2026-12-15"
+              }
+            ],
+            "gaps": {
+              "vs_10y_bp": 239,
+              "vs_30y_bp": 199
+            },
+            "caveat_zh": "不同指标的当前水平并排，不是利差时间序列。 日期：2026-12-10 / 2026-12-15。 日期不完全相同，水平差只作示意。"
+          },
+          {
+            "id": "housing_timeline",
+            "title_zh": "站内时间线：紧缩、房贷与信用",
+            "kind": "timeline_strip",
+            "theme_ids": [
+              "housing"
+            ],
+            "items": [
+              {
+                "event_date": "2026-08-18",
+                "title": "联邦总债务正式突破 40 万亿美元",
+                "detail": "公众持有债务超 32 万亿美元 (约占 GDP 100%)，FY26 净利息支出历史上首次突破 1 万亿美元。"
+              },
+              {
+                "event_date": "2026-12-09",
+                "title": "FOMC 12-0 一致加息 25bp 至 4.00%–4.25%",
+                "detail": "主席凯文·沃什强调通胀仍偏高，SEP 点阵图将 2027 年利率中位数上调至 4.6%，降息预期推迟至 2028 年。"
+              },
+              {
+                "event_date": "2026-12-10",
+                "title": "Freddie Mac 30 年房贷利率升至 7.23%",
+                "detail": "较去年同期 6.22% 上行 101bp，持续压制美国居民住房成交与置换流动性。"
+              },
+              {
+                "event_date": "2026-12-15",
+                "title": "全美房贷连续 4 日微调（约 7.14%）",
+                "detail": "高息差背景下，2025 年同期约 6.22% 的低位融资环境已明显远去。"
+              },
+              {
+                "event_date": "2026-12-17",
+                "title": "Kalshi 定价 2027 年 1 月加息概率 79%",
+                "detail": "高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。"
+              },
+              {
+                "event_date": "2026-12-17",
+                "title": "30 年期房贷均值小幅回落至 7.095%",
+                "detail": "加息前债市已充分定价，放贷机构未出现恐慌性跳涨，部分市场买方议价空间回升。"
+              }
+            ],
+            "caveat_zh": "节点文字按站内原文列出；节点之间的日期不等于指标序列各点的日期。"
+          },
+          {
+            "id": "fed_path_context",
+            "title_zh": "政策利率与加息概率（融资成本背景）",
+            "kind": "policy_cards",
+            "theme_ids": [
+              "housing",
+              "employment"
+            ],
+            "cards": [
+              {
+                "id": "fed_target",
+                "label": "联邦基金利率区间",
+                "value_text": "4.00%–4.25%",
+                "value_num": 4.125,
+                "unit": "%",
+                "delta_text": "12/09 一致加息 25bp (12-0)",
+                "as_of": "2026-12-09",
+                "status": "verified",
+                "category": "policy",
+                "pillar_id": "fiscal",
+                "source_name": "Federal Reserve",
+                "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+                "sparkline": [],
+                "history_points": 0,
+                "history_note": "历史序列不足（仅有当前点或文字对比）"
+              },
+              {
+                "id": "kalshi_jan27",
+                "label": "Kalshi 1/27 加息 25bp",
+                "value_text": "79%",
+                "value_num": 79.0,
+                "unit": "%",
+                "delta_text": "维持 21% | 隐含利率 4.32%",
+                "as_of": "2026-12-17",
+                "status": "verified",
+                "category": "fed_odds",
+                "pillar_id": "finance",
+                "source_name": "Kalshi",
+                "source_url": "https://kalshi.com/economics/fed-rate-odds",
+                "sparkline": [],
+                "history_points": 0,
+                "history_note": "历史序列不足（仅有当前点或文字对比）"
+              },
+              {
+                "id": "fed_dot_2027",
+                "label": "2027 点阵图中位数",
+                "value_text": "4.6%",
+                "value_num": 4.6,
+                "unit": "%",
+                "delta_text": "暗示明年再加两次息",
+                "as_of": "2026-12-09",
+                "status": "verified",
+                "category": "policy",
+                "pillar_id": "fiscal",
+                "source_name": "Raisin / FOMC SEP",
+                "source_url": "https://www.raisin.com/en-us/news/fed-december-2026-rate-decision-2027-dot-plot-savings/",
+                "sparkline": [],
+                "history_points": 0,
+                "history_note": "历史序列不足（仅有当前点或文字对比）"
+              }
+            ],
+            "caveat_zh": "联邦基金为区间文本；Kalshi 与点阵图为单点概率/中位数，站内没有历史折线。"
+          }
+        ],
+        "shown_numbers": [
+          {
+            "id": "mortgage_30y",
+            "label": "30 年固定房贷利率",
+            "value_text": "7.23%",
+            "delta_text": "去年同期 6.22% (+101bp)",
+            "as_of": "2026-12-10",
+            "history_points": 5,
+            "link_type": "evidence"
+          },
+          {
+            "id": "ust_10y",
+            "label": "10Y 美债",
+            "value_text": "4.84%",
+            "delta_text": "10Y-2Y 利差 +15bp",
+            "as_of": "2026-12-15",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "ust_30y",
+            "label": "30Y 美债",
+            "value_text": "5.24%",
+            "delta_text": "较 12/10 的 5.30% 微降",
+            "as_of": "2026-12-15",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "fed_target",
+            "label": "联邦基金利率区间",
+            "value_text": "4.00%–4.25%",
+            "delta_text": "12/09 一致加息 25bp (12-0)",
+            "as_of": "2026-12-09",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "kalshi_jan27",
+            "label": "Kalshi 1/27 加息 25bp",
+            "value_text": "79%",
+            "delta_text": "维持 21% | 隐含利率 4.32%",
+            "as_of": "2026-12-17",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "fed_dot_2027",
+            "label": "2027 点阵图中位数",
+            "value_text": "4.6%",
+            "delta_text": "暗示明年再加两次息",
+            "as_of": "2026-12-09",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "hy_oas",
+            "label": "高收益债利差 (OAS)",
+            "value_text": "3.71%",
+            "delta_text": "FRED 实时 CSV (2026-12-17)",
+            "as_of": "2026-12-17",
+            "history_points": 5,
+            "link_type": "contextual"
+          },
+          {
+            "id": "sp500",
+            "label": "标普 500",
+            "value_text": "6,984.58",
+            "delta_text": "-1.15% (-81.59)",
+            "as_of": "2026-12-14",
+            "history_points": 0,
+            "link_type": "contextual"
+          }
+        ],
+        "matrix_cells": [
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "fed_target",
+              "kalshi_jan27",
+              "fed_dot_2027"
+            ],
+            "readings": [
+              {
+                "id": "fed_target",
+                "short": "联邦基金",
+                "value_text": "4.00%–4.25%",
+                "delta_text": "12/09 一致加息 25bp (12-0)",
+                "as_of": "2026-12-09",
+                "note_zh": ""
+              },
+              {
+                "id": "kalshi_jan27",
+                "short": "Kalshi 1/27 加息",
+                "value_text": "79%",
+                "delta_text": "维持 21% | 隐含利率 4.32%",
+                "as_of": "2026-12-17",
+                "note_zh": ""
+              },
+              {
+                "id": "fed_dot_2027",
+                "short": "2027 点阵图",
+                "value_text": "4.6%",
+                "delta_text": "暗示明年再加两次息",
+                "as_of": "2026-12-09",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "policy_rates",
+            "column_name_zh": "利率政策"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "ust_10y",
+              "ust_30y"
+            ],
+            "readings": [
+              {
+                "id": "ust_10y",
+                "short": "10Y 美债",
+                "value_text": "4.84%",
+                "delta_text": "10Y-2Y 利差 +15bp",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              },
+              {
+                "id": "ust_30y",
+                "short": "30Y 美债",
+                "value_text": "5.24%",
+                "delta_text": "较 12/10 的 5.30% 微降",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "treasury",
+            "column_name_zh": "国债曲线"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "hy_oas"
+            ],
+            "readings": [
+              {
+                "id": "hy_oas",
+                "short": "HY 利差",
+                "value_text": "3.71%",
+                "delta_text": "FRED 实时 CSV (2026-12-17)",
+                "as_of": "2026-12-17",
+                "note_zh": "序列末点 3.91%，与当前值不同"
+              }
+            ],
+            "column_id": "credit_vol",
+            "column_name_zh": "信用与波动"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "未定义可展示的联结。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "fiscal_liq",
+            "column_name_zh": "财政与流动性"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "sp500"
+            ],
+            "readings": [
+              {
+                "id": "sp500",
+                "short": "标普500",
+                "value_text": "6,984.58",
+                "delta_text": "-1.15% (-81.59)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "risk_assets",
+            "column_name_zh": "风险资产"
+          },
+          {
+            "status": "evidence",
+            "label_zh": "有存证联结",
+            "note_zh": "主题页已挂接该指标，或指标自带社会侧文字对比/短序列。",
+            "indicator_ids": [
+              "mortgage_30y"
+            ],
+            "readings": [
+              {
+                "id": "mortgage_30y",
+                "short": "30Y 房贷",
+                "value_text": "7.23%",
+                "delta_text": "去年同期 6.22% (+101bp)",
+                "as_of": "2026-12-10",
+                "note_zh": "去年同期 6.22%"
+              }
+            ],
+            "column_id": "social_direct",
+            "column_name_zh": "社会直连指标"
+          }
+        ],
+        "state_comparison_note_zh": "州对照表在「社会主题」页；住房栏目前全部暂缺，本页不补造分州住房数据。"
+      },
+      {
+        "id": "employment",
+        "name_zh": "就业",
+        "desc": "失业率、劳动参与、裁员与工资相关观察。",
+        "social_facts": [
+          {
+            "article_id": "dem_03",
+            "label_zh": "失业率：9 月 → 10 月 → 11 月",
+            "value_text": "4.2% → 4.1% → 4.0%",
+            "value_num": null,
+            "unit": "",
+            "note_zh": "BLS 住户调查；11 月失业人数减少 20 万至 686.8 万人",
+            "article_title": "就业冷暖并存：11 月失业率降至 4.0% 与康卡斯特等企业结构性裁员",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "dem_03",
+            "label_zh": "劳动参与率",
+            "value_text": "61.8%",
+            "value_num": 61.8,
+            "unit": "%",
+            "note_zh": "11 月微降",
+            "article_title": "就业冷暖并存：11 月失业率降至 4.0% 与康卡斯特等企业结构性裁员",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "dem_03",
+            "label_zh": "康卡斯特 WARN 裁员",
+            "value_text": "994 个岗位",
+            "value_num": 994,
+            "unit": "",
+            "note_zh": "自 12 月 31 日起在四个州；公司表示将另行新增 1,100 余个不同技能结构的岗位",
+            "article_title": "就业冷暖并存：11 月失业率降至 4.0% 与康卡斯特等企业结构性裁员",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "crs_0b689e9870a8",
+            "label_zh": "失业补偿平均每周津贴（2025 财年估计）",
+            "value_text": "464 美元",
+            "value_num": 464,
+            "unit": "",
+            "note_zh": "CRS IF10336：平均每周申领 190 万件，平均领取 15.4 周，新增受益人 540 万",
+            "article_title": "The Fundamentals of Unemployment Compensation",
+            "published_at": "2026-01-12"
+          }
+        ],
+        "demo_sections": [
+          {
+            "title_zh": "一、站内记下的社会变化",
+            "paragraphs_zh": [
+              "站内指标「11 月失业率 (U-3)」为 4.0%（BLS Table A，2026-12-10），备注「较 10 月 4.1% 微降 | 参与率 61.8%」。就业专题正文记载：9 月 4.2%、10 月 4.1%、11 月 4.0%，11 月失业人数减少 20 万至 686.8 万人，短期失业人数下降 25.3 万至 191.7 万人。",
+              "同一篇专题记载微观层面的分化：康卡斯特按多州 WARN 备案自 12 月 31 日起在四个州裁减 994 个岗位，公开原因指向压扁管理层级并在客服体系扩大部署 AI 智能体，同时表示将另行新增 1,100 余个不同技能结构的岗位。专题把这概括为结构性重置，而不是全面衰退式失速。正文还注明，11 月非农净增 -6,000 人未在抓取的摘要中直接列出，属于待核验口径。",
+              "制度背景：CRS《The Fundamentals of Unemployment Compensation》记载 2025 财年估计平均每周申领 190 万件、平均每周津贴 464 美元、平均领取 15.4 周；CRS《A Slowdown in U.S. Labor Supply Growth》记载劳动力供给增长放缓。"
+            ]
+          },
+          {
+            "title_zh": "二、旁边摆着哪些市场数字",
+            "paragraphs_zh": [
+              "信用与波动：HY OAS 当前值 3.71%（2026-12-17），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
+            ]
+          },
+          {
+            "title_zh": "三、这些数字在站内记录里怎么动",
+            "paragraphs_zh": [
+              "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.71%（2026-12-17）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
+            ]
+          },
+          {
+            "title_zh": "四、为什么这对积累投资与变现知识有意义",
+            "paragraphs_zh": [
+              "就业数据决定居民收入和消费能力，也是利率政策判断的核心输入。站内记录显示总量失业率在低位小降，但劳动力供给本身在放缓：CRS 引人口普查局估计国际净移民从 2024 年峰值 270 万降至 2025 年 130 万，并引美联储研究称「盈亏平衡」就业增长在 2026 年少于每月 1 万人。这意味着同样的就业增长数字，在劳动力供给不同的时期含义不同。",
+              "信用利差和波动率是市场对风险的定价。把它们和就业放在同一屏，是为了积累「社会侧读数」与「市场侧定价」各自的变化记录。当前站内两类信号的方向并不一致：失业率小降，VIX 存储序列上行，HY OAS 历史走阔但最新值回落。这本身就是值得记录的分歧，而不是可以合并成一个结论的信号。",
+              "结构性裁员记录（如康卡斯特）提示，总量平稳之下行业与岗位结构可能在变。对关注变现的人，这类记录有助于识别哪些行业的人力成本和技能需求在变化，但站内只有个案，不能外推为行业趋势。"
+            ]
+          },
+          {
+            "title_zh": "五、接下来继续记录什么",
+            "paragraphs_zh": [
+              "每月记录失业率、参与率、失业人数，并尽量保存非农就业的可核验数值；同时记录 HY OAS 与 VIX 的当前值和日期，注意区分序列末点与当前值。",
+              "记录新的 WARN 裁员备案和 CRS 关于劳动力供给的更新。站内目前没有工资增速、职位空缺或消费者支出的指标，补上后才能把就业与消费、企业收入连起来。"
+            ]
+          }
+        ],
+        "demo_chars": 1695,
+        "evidence_indicators": [
+          {
+            "id": "unemp_nov26",
+            "label": "11 月失业率 (U-3)",
+            "value_text": "4.0%",
+            "value_num": 4.0,
+            "unit": "%",
+            "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+            "as_of": "2026-12-10",
+            "status": "verified",
+            "category": "labor",
+            "pillar_id": "demographics",
+            "source_name": "BLS Table A",
+            "source_url": "https://www.bls.gov/news.release/empsit.a.htm",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "contextual_indicators": [
+          {
+            "id": "hy_oas",
+            "label": "高收益债利差 (OAS)",
+            "value_text": "3.71%",
+            "value_num": 3.71,
+            "unit": "%",
+            "delta_text": "FRED 实时 CSV (2026-12-17)",
+            "as_of": "2026-12-17",
+            "status": "verified",
+            "category": "credit",
+            "pillar_id": "finance",
+            "source_name": "FRED BAMLH0A0HYM2",
+            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "sparkline": [
+              3.28,
+              3.41,
+              3.56,
+              3.74,
+              3.91
+            ],
+            "history_points": 5,
+            "history_note": "站内保留 5 个历史点"
+          },
+          {
+            "id": "vix",
+            "label": "VIX 波动率",
+            "value_text": "24.61",
+            "value_num": 24.61,
+            "unit": "",
+            "delta_text": "+5.85% (12/17 盘中 ~23.6)",
+            "as_of": "2026-12-14",
+            "status": "verified",
+            "category": "volatility",
+            "pillar_id": "finance",
+            "source_name": "CEO Economy / Moomoo",
+            "source_url": "https://www.moomoo.com/community/feed/u-s-market-trends-report-117801920430086",
+            "sparkline": [
+              17.8,
+              19.2,
+              21.4,
+              23.1,
+              24.6
+            ],
+            "history_points": 5,
+            "history_note": "站内保留 5 个历史点"
+          },
+          {
+            "id": "sp500",
+            "label": "标普 500",
+            "value_text": "6,984.58",
+            "value_num": 6984.58,
+            "unit": "点",
+            "delta_text": "-1.15% (-81.59)",
+            "as_of": "2026-12-14",
+            "status": "verified",
+            "category": "index",
+            "pillar_id": "finance",
+            "source_name": "CEO Economy",
+            "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "nasdaq",
+            "label": "纳斯达克综合",
+            "value_text": "23,308.75",
+            "value_num": 23308.75,
+            "unit": "点",
+            "delta_text": "-1.18% (-279.21)",
+            "as_of": "2026-12-14",
+            "status": "verified",
+            "category": "index",
+            "pillar_id": "finance",
+            "source_name": "CEO Economy",
+            "source_url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "fed_target",
+            "label": "联邦基金利率区间",
+            "value_text": "4.00%–4.25%",
+            "value_num": 4.125,
+            "unit": "%",
+            "delta_text": "12/09 一致加息 25bp (12-0)",
+            "as_of": "2026-12-09",
+            "status": "verified",
+            "category": "policy",
+            "pillar_id": "fiscal",
+            "source_name": "Federal Reserve",
+            "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "ust_2y",
+            "label": "2Y 美债",
+            "value_text": "4.69%",
+            "value_num": 4.69,
+            "unit": "%",
+            "delta_text": "较 12/10 的 4.78% 回落",
+            "as_of": "2026-12-15",
+            "status": "verified",
+            "category": "yield_curve",
+            "pillar_id": "finance",
+            "source_name": "StreetStats",
+            "source_url": "https://streetstats.finance/rates/treasuries",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "articles": [
+          {
+            "id": "dem_03",
+            "title": "就业冷暖并存：11 月失业率降至 4.0% 与康卡斯特等企业结构性裁员",
+            "content_form": "站内专题",
+            "published_at": "2026-12-10",
+            "kind": "dossier",
+            "guide_brief_zh": "本站专题《就业冷暖并存：11 月失业率降至 4.0% 与康卡斯特等企业结构性裁员》。BLS 住户调查显示 11 月失业率小幅降至 4.0%，但康卡斯特等大型企业在 AI 自动化驱动下同步发布 WARN 裁员通知。"
+          },
+          {
+            "id": "crs_0b689e9870a8",
+            "title": "The Fundamentals of Unemployment Compensation",
+            "content_form": "全文",
+            "published_at": "2026-01-12",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF10336，2026年1月12日更新）。介绍美国联邦与州合作的失业补偿（UC）制度的基本框架。该制度为非自愿失业者提供临时、部分的工资替代，并在衰退期稳定经济；联邦法规定基本要求，具体规则由各州制定，各州、哥伦比亚特区、波多黎各和美属维尔京群岛共运行 53 套 UC 项目，由劳工部监督。领取者须因经济原因非自愿失业、满足本州收入要求，并能工作、可工作且积极找工作；多数州最长发放 26 周，各州上限从 12 周到 30 周不等。资金来自联邦失业税（FUTA）和州失业税（SUTA）。报告列出 2"
+          },
+          {
+            "id": "crs_8593212ca72d",
+            "title": "The Unemployment Trust Fund: FY2026 Income, Outlays, and End-of-Year Balances",
+            "content_form": "全文",
+            "published_at": "2026-10-15",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R49488，2026年10月15日）。说明美国财政部内的失业信托基金（UTF）如何为失业保险体系记账。失业保险是联邦与州合作的制度，为非自愿失业者提供临时、部分的工资替代，并在衰退期稳定经济；其中失业补偿（UC）和延长津贴（EB）具有逆周期特点，衰退时支出会自动上升。UTF 是一个信托基金，下设 59 个账户，包括就业保障行政账户（ESAA）、延长失业补偿账户（EUCA）、联邦失业账户（FUA）、53 个州账户、联邦雇员补偿账户以及两个与铁路退休委员会相关的账户。报告说明基金的收入来源（联邦失"
+          },
+          {
+            "id": "crs_42e2c09848f4",
+            "title": "Fair Labor Standards Act Overtime Pay Requirements",
+            "content_form": "全文",
+            "published_at": "2026-10-21",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF13333，2026年10月21日）。概述《公平劳动标准法》（FLSA）的加班费规定及第 119 届国会的相关立法提案。该法要求受覆盖且不豁免的雇员，在一个工作周内超过 40 小时的部分，按“正常工资率”的 1.5 倍获得加班费。正常工资率按发生加班的那一周计算，包括非酌情奖金、法定待命费等，但带薪休假、雇主医保缴费等不计入。报告举例：时薪 12 美元、一周工作 46 小时，6 小时加班按每小时 18 美元计，当周合计 588 美元；另有含生产奖金和含小费抵扣的例子，并注明联邦最低工资目前为"
+          },
+          {
+            "id": "crs_1443b9bebd7c",
+            "title": "A Slowdown in U.S. Labor Supply Growth",
+            "content_form": "全文",
+            "published_at": "2026-10-30",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 洞察（编号 IN12750，2026年10月30日）。讨论美国劳动力供给增长放缓的两个原因：人口长期老龄化和 2025 年开始的国际净移民下降，并分析对就业增长和经济增长的含义。报告引用劳工统计局 2026 年数据：劳动力 12 个月增长率从 1 月的 -0.1% 降至 9 月的 -0.6%，并指出这可能部分源于 2026 年数据的技术调整，计入调整后估计从 0.5% 降至 0.2%。人口普查局估计国际净移民从 2024 年峰值的 270 万人降至 2025 年的 130 万人；外国出生劳动者 2025 年"
+          },
+          {
+            "id": "crs_46fc18f1ba86",
+            "title": "Measuring the Labor Market Impacts of Artificial Intelligence",
+            "content_form": "全文",
+            "published_at": "2026-12-03",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R49528，2026年12月3日）。梳理用于衡量人工智能（AI）及生成式人工智能（GenAI）对劳动力市场影响的数据和来源，以及改进这些数据的建议。报告明确说明，它不总结对 AI 未来影响的预测，也不总结现有测量显示了什么影响。报告围绕七个问题组织：AI 和 GenAI 能做什么、人们在工作中做什么及如何变化、企业在多大程度上及为何采用 AI、个人在多大程度上及为何采用 AI、就业水平如何变化、雇用和离职如何变化、出现了哪些新的工作类型。每个问题分别介绍联邦统计体系已有的数据、其他来源的数据，"
+          }
+        ],
+        "article_count": 6,
+        "timelines": [],
+        "timeline_nodes": [],
+        "charts": [
+          {
+            "id": "labor_snapshot",
+            "title_zh": "失业率：站内文字记载的三个月",
+            "kind": "labor_months",
+            "theme_ids": [
+              "employment"
+            ],
+            "point": {
+              "id": "unemp_nov26",
+              "label": "11 月失业率 (U-3)",
+              "value_text": "4.0%",
+              "value_num": 4.0,
+              "unit": "%",
+              "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+              "as_of": "2026-12-10",
+              "status": "verified",
+              "category": "labor",
+              "pillar_id": "demographics",
+              "source_name": "BLS Table A",
+              "source_url": "https://www.bls.gov/news.release/empsit.a.htm",
+              "sparkline": [],
+              "history_points": 0,
+              "history_note": "历史序列不足（仅有当前点或文字对比）"
+            },
+            "months": [
+              {
+                "label_zh": "9 月",
+                "value": 4.2
+              },
+              {
+                "label_zh": "10 月",
+                "value": 4.1
+              },
+              {
+                "label_zh": "11 月",
+                "value": 4.0
+              }
+            ],
+            "caveat_zh": "9 月与 10 月数值来自站内就业专题正文的文字记载，不是另存的月度序列。"
+          },
+          {
+            "id": "credit_stress_path",
+            "title_zh": "信用利差与波动率",
+            "kind": "history_group",
+            "theme_ids": [
+              "employment",
+              "housing"
+            ],
+            "charts": [
+              {
+                "id": "hy_oas_history",
+                "title_zh": "高收益债利差（HY OAS）：存储历史与当前值",
+                "kind": "history_vs_current",
+                "theme_ids": [
+                  "employment",
+                  "housing"
+                ],
+                "unit": "%",
+                "indicator_id": "hy_oas",
+                "label": "高收益债利差 (OAS)",
+                "points": [
+                  {
+                    "value": 3.28,
+                    "label_zh": "历史第 1 点",
+                    "order": 1
+                  },
+                  {
+                    "value": 3.41,
+                    "label_zh": "历史第 2 点",
+                    "order": 2
+                  },
+                  {
+                    "value": 3.56,
+                    "label_zh": "历史第 3 点",
+                    "order": 3
+                  },
+                  {
+                    "value": 3.74,
+                    "label_zh": "历史第 4 点",
+                    "order": 4
+                  },
+                  {
+                    "value": 3.91,
+                    "label_zh": "历史第 5 点",
+                    "order": 5
+                  }
+                ],
+                "history_change": 0.63,
+                "current": {
+                  "value": 3.71,
+                  "value_text": "3.71%",
+                  "as_of": "2026-12-17",
+                  "source_name": "FRED BAMLH0A0HYM2",
+                  "mismatch": true
+                },
+                "delta_text": "FRED 实时 CSV (2026-12-17)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.71%（2026-12-17，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-17)。"
+              },
+              {
+                "id": "vix_history",
+                "title_zh": "VIX 波动率：存储历史与当前值",
+                "kind": "history_vs_current",
+                "theme_ids": [
+                  "employment"
+                ],
+                "unit": "",
+                "indicator_id": "vix",
+                "label": "VIX 波动率",
+                "points": [
+                  {
+                    "value": 17.8,
+                    "label_zh": "历史第 1 点",
+                    "order": 1
+                  },
+                  {
+                    "value": 19.2,
+                    "label_zh": "历史第 2 点",
+                    "order": 2
+                  },
+                  {
+                    "value": 21.4,
+                    "label_zh": "历史第 3 点",
+                    "order": 3
+                  },
+                  {
+                    "value": 23.1,
+                    "label_zh": "历史第 4 点",
+                    "order": 4
+                  },
+                  {
+                    "value": 24.6,
+                    "label_zh": "历史第 5 点",
+                    "order": 5
+                  }
+                ],
+                "history_change": 6.8,
+                "current": {
+                  "value": 24.61,
+                  "value_text": "24.61",
+                  "as_of": "2026-12-14",
+                  "source_name": "CEO Economy / Moomoo",
+                  "mismatch": false
+                },
+                "delta_text": "+5.85% (12/17 盘中 ~23.6)",
+                "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：+5.85% (12/17 盘中 ~23.6)。"
+              }
+            ],
+            "caveat_zh": "HY OAS 与 VIX 各有短序列，可看存储历史的方向；它们与失业率没有对齐的共同时间轴，不能叠成因果图。"
+          },
+          {
+            "id": "labor_supply_facts",
+            "title_zh": "劳动力供给放缓：站内报告记载的数字",
+            "kind": "fact_list",
+            "theme_ids": [
+              "employment",
+              "immigration"
+            ],
+            "rows": [
+              {
+                "label_zh": "国际净移民：2024 → 2025",
+                "value_text": "270 万 → 130 万",
+                "note_zh": "CRS IN12750 引人口普查局估计"
+              },
+              {
+                "label_zh": "外国出生劳动者占劳动力比重（2025）",
+                "value_text": "19.1%",
+                "note_zh": "CRS IN12750"
+              },
+              {
+                "label_zh": "劳动力 12 个月增长率",
+                "value_text": "1 月 -0.1% → 9 月 -0.6%",
+                "note_zh": "CRS IN12750 引 BLS；报告称可能部分源于 2026 年数据技术调整"
+              },
+              {
+                "label_zh": "「盈亏平衡」就业增长（美联储研究）",
+                "value_text": "2023-2024 约 15.5 万/月 → 2025 年 8.5 万 → 2026 年少于 1 万",
+                "note_zh": "因此就业增长偏低不一定意味着就业市场走弱"
+              },
+              {
+                "label_zh": "CBO：未来十年潜在 GDP 增速",
+                "value_text": "比 1950-2025 年平均低 1.2 个百分点",
+                "note_zh": "主要因为潜在劳动力增速预计每年低 1 个百分点"
+              }
+            ],
+            "caveat_zh": "来源：CRS IN12750《A Slowdown in U.S. Labor Supply Growth》（2026-10-30）的中文导读。"
+          },
+          {
+            "id": "risk_assets_day",
+            "title_zh": "股指：当前点位与当日涨跌",
+            "kind": "delta_rows",
+            "theme_ids": [
+              "employment"
+            ],
+            "rows": [
+              {
+                "id": "sp500",
+                "label": "标普 500",
+                "value_text": "6,984.58",
+                "delta_text": "-1.15% (-81.59)",
+                "as_of": "2026-12-14"
+              },
+              {
+                "id": "nasdaq",
+                "label": "纳斯达克综合",
+                "value_text": "23,308.75",
+                "delta_text": "-1.18% (-279.21)",
+                "as_of": "2026-12-14"
+              },
+              {
+                "id": "dow",
+                "label": "道琼斯工业",
+                "value_text": "48,499.55",
+                "delta_text": "-1.01% (-494.33)",
+                "as_of": "2026-12-14"
+              },
+              {
+                "id": "russell2000",
+                "label": "罗素 2000",
+                "value_text": "2,781.24",
+                "delta_text": "+0.55% (12/02 收盘)",
+                "as_of": "2026-12-02"
+              }
+            ],
+            "caveat_zh": "站内股指没有保存历史序列，只有当前点位和当日涨跌文字；罗素 2000 的日期与其他三者不同。"
+          }
+        ],
+        "shown_numbers": [
+          {
+            "id": "unemp_nov26",
+            "label": "11 月失业率 (U-3)",
+            "value_text": "4.0%",
+            "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+            "as_of": "2026-12-10",
+            "history_points": 0,
+            "link_type": "evidence"
+          },
+          {
+            "id": "hy_oas",
+            "label": "高收益债利差 (OAS)",
+            "value_text": "3.71%",
+            "delta_text": "FRED 实时 CSV (2026-12-17)",
+            "as_of": "2026-12-17",
+            "history_points": 5,
+            "link_type": "contextual"
+          },
+          {
+            "id": "vix",
+            "label": "VIX 波动率",
+            "value_text": "24.61",
+            "delta_text": "+5.85% (12/17 盘中 ~23.6)",
+            "as_of": "2026-12-14",
+            "history_points": 5,
+            "link_type": "contextual"
+          },
+          {
+            "id": "sp500",
+            "label": "标普 500",
+            "value_text": "6,984.58",
+            "delta_text": "-1.15% (-81.59)",
+            "as_of": "2026-12-14",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "nasdaq",
+            "label": "纳斯达克综合",
+            "value_text": "23,308.75",
+            "delta_text": "-1.18% (-279.21)",
+            "as_of": "2026-12-14",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "fed_target",
+            "label": "联邦基金利率区间",
+            "value_text": "4.00%–4.25%",
+            "delta_text": "12/09 一致加息 25bp (12-0)",
+            "as_of": "2026-12-09",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "ust_2y",
+            "label": "2Y 美债",
+            "value_text": "4.69%",
+            "delta_text": "较 12/10 的 4.78% 回落",
+            "as_of": "2026-12-15",
+            "history_points": 0,
+            "link_type": "contextual"
+          }
+        ],
+        "matrix_cells": [
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "fed_target"
+            ],
+            "readings": [
+              {
+                "id": "fed_target",
+                "short": "联邦基金",
+                "value_text": "4.00%–4.25%",
+                "delta_text": "12/09 一致加息 25bp (12-0)",
+                "as_of": "2026-12-09",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "policy_rates",
+            "column_name_zh": "利率政策"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "ust_2y"
+            ],
+            "readings": [
+              {
+                "id": "ust_2y",
+                "short": "2Y 美债",
+                "value_text": "4.69%",
+                "delta_text": "较 12/10 的 4.78% 回落",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "treasury",
+            "column_name_zh": "国债曲线"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "hy_oas",
+              "vix"
+            ],
+            "readings": [
+              {
+                "id": "hy_oas",
+                "short": "HY 利差",
+                "value_text": "3.71%",
+                "delta_text": "FRED 实时 CSV (2026-12-17)",
+                "as_of": "2026-12-17",
+                "note_zh": "序列末点 3.91%，与当前值不同"
+              },
+              {
+                "id": "vix",
+                "short": "VIX",
+                "value_text": "24.61",
+                "delta_text": "+5.85% (12/17 盘中 ~23.6)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "credit_vol",
+            "column_name_zh": "信用与波动"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "未定义可展示的联结。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "fiscal_liq",
+            "column_name_zh": "财政与流动性"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "sp500",
+              "nasdaq"
+            ],
+            "readings": [
+              {
+                "id": "sp500",
+                "short": "标普500",
+                "value_text": "6,984.58",
+                "delta_text": "-1.15% (-81.59)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              },
+              {
+                "id": "nasdaq",
+                "short": "纳指",
+                "value_text": "23,308.75",
+                "delta_text": "-1.18% (-279.21)",
+                "as_of": "2026-12-14",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "risk_assets",
+            "column_name_zh": "风险资产"
+          },
+          {
+            "status": "evidence",
+            "label_zh": "有存证联结",
+            "note_zh": "主题页已挂接该指标，或指标自带社会侧文字对比/短序列。",
+            "indicator_ids": [
+              "unemp_nov26"
+            ],
+            "readings": [
+              {
+                "id": "unemp_nov26",
+                "short": "11月失业率",
+                "value_text": "4.0%",
+                "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+                "as_of": "2026-12-10",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "social_direct",
+            "column_name_zh": "社会直连指标"
+          }
+        ],
+        "state_comparison_note_zh": "州级专项指标多处暂缺，本页只用全国已存指标与报告做对照。"
+      },
+      {
+        "id": "immigration",
+        "name_zh": "移民",
+        "desc": "入境、遣返替代方案、非公民资格与相关联邦规则。",
+        "social_facts": [
+          {
+            "article_id": "dem_01",
+            "label_zh": "2026 全美人口净增",
+            "value_text": "略低于 508,000 人",
+            "value_num": 508,
+            "unit": "",
+            "note_zh": "Census Vintage 2026；截至 12 月 15 日人口钟约 343,068,922 人",
+            "article_title": "Census 2026 报告解读：全美人口仅增 50.8 万，国际净移民跌至历史低位",
+            "published_at": "2026-12-17"
+          },
+          {
+            "article_id": "dem_01",
+            "label_zh": "加州 2026 年净国际移民",
+            "value_text": "-59,737 人",
+            "value_num": -59737,
+            "unit": "",
+            "note_zh": "移民流入骤降与存量外流叠加",
+            "article_title": "Census 2026 报告解读：全美人口仅增 50.8 万，国际净移民跌至历史低位",
+            "published_at": "2026-12-17"
+          },
+          {
+            "article_id": "crs_1443b9bebd7c",
+            "label_zh": "国际净移民：2024 → 2025",
+            "value_text": "270 万 → 130 万",
+            "value_num": null,
+            "unit": "",
+            "note_zh": "CRS IN12750 引人口普查局估计",
+            "article_title": "A Slowdown in U.S. Labor Supply Growth",
+            "published_at": "2026-10-30"
+          },
+          {
+            "article_id": "crs_1443b9bebd7c",
+            "label_zh": "外国出生劳动者占劳动力比重（2025）",
+            "value_text": "19.1%",
+            "value_num": 19.1,
+            "unit": "%",
+            "note_zh": "CRS IN12750",
+            "article_title": "A Slowdown in U.S. Labor Supply Growth",
+            "published_at": "2026-10-30"
+          }
+        ],
+        "demo_sections": [
+          {
+            "title_zh": "一、站内记下的社会变化",
+            "paragraphs_zh": [
+              "站内指标「2026 全美人口增量」为 +508k（2026-12-17），备注「国际净移民创历史低位」。专题《Census 2026 报告解读》记载，2026 年全美总人口净增略低于 508,000 人，截至 12 月 15 日人口钟约 343,068,922 人；加州 2026 年净国际移民为 -59,737 人；佛罗里达与得克萨斯人口分别为 2,346 万与 3,171 万。",
+              "CRS 简报记载遣返之外的离境方式（自愿离境、自愿返回），以及第三国遣返协议：第二届特朗普政府已与三十多个国家达成此类协议。CRS 住房报告记载非公民获得联邦住房项目资格的行政变化。"
+            ]
+          },
+          {
+            "title_zh": "二、旁边摆着哪些市场数字",
+            "paragraphs_zh": [
+              "财政：联邦总债务 >$40.0T（2026-08-18 突破 40 万亿），FY26 赤字 $2.0T（收入 $5.4T vs 支出 $7.4T），净利息 >$1.0T（史上首次破万亿 (+8% YoY)）。就业：11 月失业率 4.0%。",
+              "站内没有与移民直接对应的风险资产或信用利差依据，矩阵中这两格留空。"
+            ]
+          },
+          {
+            "title_zh": "三、这些数字在站内记录里怎么动",
+            "paragraphs_zh": [
+              "人口与移民没有存下此前年份的全国增量，导读也写明「站内没有保存此前年份的具体增量」。CRS IN12750 提供了一个可比点：国际净移民从 2024 年峰值 270 万人降至 2025 年 130 万人。",
+              "财政数字是规模描述：债务在 2026-08-18 突破 40 万亿美元，净利息史上首次破万亿、同比 +8%。它们没有与人口数据对齐的时间序列。"
+            ]
+          },
+          {
+            "title_zh": "四、为什么这对积累投资与变现知识有意义",
+            "paragraphs_zh": [
+              "人口增量决定劳动力供给、住房需求和消费人口的长期底座。站内专题提出两层含义：一是劳动力供给池不再大幅扩容，有助于解释经济放缓时失业率仍在 4.0% 低位；二是建筑、医疗护理与造船等劳动密集型行业的工资粘性。这是站内作者的解读，本页照录为待验证的观点，而不是已证明的关系。",
+              "CRS 引国会预算办公室预测，未来十年潜在 GDP 增速将比 1950-2025 年平均水平低 1.2 个百分点，主要因为潜在劳动力增速预计每年低 1 个百分点。对长期投资判断来说，潜在增速是估值和利率中枢讨论的背景变量，值得和财政利息支出一起长期记录。",
+              "州际差异（加州净国际移民为负，佛州、得州规模居前）提示，人口变化对地方住房、劳动力和税基的影响可能分化。站内州对照表已有人口与趋势备注，可以作为按州积累的起点。"
+            ]
+          },
+          {
+            "title_zh": "五、接下来继续记录什么",
+            "paragraphs_zh": [
+              "每年记录人口增量、国际净移民和主要州的净迁移；记录失业率与劳动力增长率，观察劳动力供给放缓是否延续。",
+              "记录净利息与赤字规模，观察长期财政背景。不要把「移民低位」直接读成某一资产的涨跌信号。"
+            ]
+          }
+        ],
+        "demo_chars": 1043,
+        "evidence_indicators": [
+          {
+            "id": "us_pop_growth",
+            "label": "2026 全美人口增量",
+            "value_text": "+508k",
+            "value_num": 508.0,
+            "unit": "千人",
+            "delta_text": "国际净移民创历史低位",
+            "as_of": "2026-12-17",
+            "status": "verified",
+            "category": "population",
+            "pillar_id": "demographics",
+            "source_name": "Census / Business Insider",
+            "source_url": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "contextual_indicators": [
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "value_num": 2.0,
+            "unit": "万亿美元",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / OMB",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "value_num": 40.0,
+            "unit": "万亿美元",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "net_interest",
+            "label": "FY26 净利息支出",
+            "value_text": ">$1.0T",
+            "value_num": 1.0,
+            "unit": "万亿美元",
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "unemp_nov26",
+            "label": "11 月失业率 (U-3)",
+            "value_text": "4.0%",
+            "value_num": 4.0,
+            "unit": "%",
+            "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+            "as_of": "2026-12-10",
+            "status": "verified",
+            "category": "labor",
+            "pillar_id": "demographics",
+            "source_name": "BLS Table A",
+            "source_url": "https://www.bls.gov/news.release/empsit.a.htm",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "articles": [
+          {
+            "id": "crs_cf232550c36e",
+            "title": "Alternatives to Immigration Removal: Voluntary Departure, Voluntary Return, and Other Options",
+            "content_form": "全文",
+            "published_at": "2026-12-14",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF13367，2026-12-14 更新）。介绍移民遣返之外的离境方式：自愿离境（voluntary departure，由移民法官或国土安全部官员准许在规定日期前自费离境，以代替遣返令）、自愿返回（voluntary return），以及通过国土安全部 CBP Home 手机应用或自行离境。报告指出，部分自愿离境或返回要求当事人放弃移民听证权利。（原文标题：Alternatives to Immigration Removal: Voluntary Departure, Voluntary "
+          },
+          {
+            "id": "crs_cf87ab118f42",
+            "title": "Third-Country Immigration Removal Agreements: Selected Issues for Congress",
+            "content_form": "全文",
+            "published_at": "2026-12-10",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IN12762，2026-12-10）。讨论第三国移民遣返协议：报告称第二届特朗普政府已与三十多个国家达成此类协议，并把数千名已被最终裁定遣返的人送到他们可能没有合法身份、社会联系或共同语言的国家。报告指出最高法院正在审理相关法律挑战，人权组织和律师还对遣返前长期羁押和不当对待提出担忧。（原文标题：Third-Country Immigration Removal Agreements: Selected Issues for Congress）"
+          },
+          {
+            "id": "crs_5836cc42a72a",
+            "title": "Noncitizen Eligibility for Federal Housing Programs: Recent Administrative Actions",
+            "content_form": "全文",
+            "published_at": "2026-12-15",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R49531，2026-12-15 更新）。梳理第二届特朗普政府通过新机构指引和规则制定，限制部分非公民获得公共福利的行政动作，以及这些动作对联邦住房项目中非公民资格的影响。报告说明相关资格主要由 1980 年《住房与社区发展法》第 214 条和 1996 年福利改革法（PRWORA）规定，并涉及住房与城市发展部、农业部的相关指引，以及非公民获得联邦住房管理局等住房抵押贷款项目的变化。（原文标题：Noncitizen Eligibility for Federal Housing Program"
+          },
+          {
+            "id": "dem_01",
+            "title": "Census 2026 报告解读：全美人口仅增 50.8 万，国际净移民跌至历史低位",
+            "content_form": "站内专题",
+            "published_at": "2026-12-17",
+            "kind": "dossier",
+            "guide_brief_zh": "本站专题《Census 2026 报告解读：全美人口仅增 50.8 万，国际净移民跌至历史低位》。2026 年 12 月 16–17 日公布的 Vintage 2026 人口估算显示，美国人口增速骤降至罕见低位，加州国际净移民录得明显负值。"
+          }
+        ],
+        "article_count": 4,
+        "timelines": [],
+        "timeline_nodes": [],
+        "charts": [
+          {
+            "id": "population_facts",
+            "title_zh": "人口与移民：站内记载的数字",
+            "kind": "fact_list",
+            "theme_ids": [
+              "immigration",
+              "education"
+            ],
+            "rows": [
+              {
+                "label_zh": "2026 全美人口净增",
+                "value_text": "略低于 508,000 人",
+                "note_zh": "Census Vintage 2026；截至 12 月 15 日人口钟约 343,068,922 人"
+              },
+              {
+                "label_zh": "加州 2026 年净国际移民",
+                "value_text": "-59,737 人",
+                "note_zh": "移民流入骤降与存量外流叠加"
+              },
+              {
+                "label_zh": "国际净移民：2024 → 2025",
+                "value_text": "270 万 → 130 万",
+                "note_zh": "CRS IN12750 引人口普查局估计"
+              },
+              {
+                "label_zh": "外国出生劳动者占劳动力比重（2025）",
+                "value_text": "19.1%",
+                "note_zh": "CRS IN12750"
+              }
+            ],
+            "caveat_zh": "人口增量为年度估算；站内没有保存此前年份的全国增量，也没有州级住房或工资的对应序列。"
+          },
+          {
+            "id": "labor_supply_facts",
+            "title_zh": "劳动力供给放缓：站内报告记载的数字",
+            "kind": "fact_list",
+            "theme_ids": [
+              "employment",
+              "immigration"
+            ],
+            "rows": [
+              {
+                "label_zh": "国际净移民：2024 → 2025",
+                "value_text": "270 万 → 130 万",
+                "note_zh": "CRS IN12750 引人口普查局估计"
+              },
+              {
+                "label_zh": "外国出生劳动者占劳动力比重（2025）",
+                "value_text": "19.1%",
+                "note_zh": "CRS IN12750"
+              },
+              {
+                "label_zh": "劳动力 12 个月增长率",
+                "value_text": "1 月 -0.1% → 9 月 -0.6%",
+                "note_zh": "CRS IN12750 引 BLS；报告称可能部分源于 2026 年数据技术调整"
+              },
+              {
+                "label_zh": "「盈亏平衡」就业增长（美联储研究）",
+                "value_text": "2023-2024 约 15.5 万/月 → 2025 年 8.5 万 → 2026 年少于 1 万",
+                "note_zh": "因此就业增长偏低不一定意味着就业市场走弱"
+              },
+              {
+                "label_zh": "CBO：未来十年潜在 GDP 增速",
+                "value_text": "比 1950-2025 年平均低 1.2 个百分点",
+                "note_zh": "主要因为潜在劳动力增速预计每年低 1 个百分点"
+              }
+            ],
+            "caveat_zh": "来源：CRS IN12750《A Slowdown in U.S. Labor Supply Growth》（2026-10-30）的中文导读。"
+          },
+          {
+            "id": "fiscal_stack",
+            "title_zh": "财政背景：债务 / 赤字 / 利息",
+            "kind": "fiscal_stack",
+            "theme_ids": [
+              "welfare",
+              "healthcare",
+              "immigration",
+              "education"
+            ],
+            "items": [
+              {
+                "id": "us_gross_debt",
+                "label": "联邦总债务",
+                "value_text": ">$40.0T",
+                "value_num": 40.0,
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "fy26_deficit",
+                "label": "FY26 赤字",
+                "value_text": "$2.0T",
+                "value_num": 2.0,
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "net_interest",
+                "label": "净利息支出",
+                "value_text": ">$1.0T",
+                "value_num": 1.0,
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24"
+              }
+            ],
+            "caveat_zh": "均为存量或年度规模描述，不是日频行情；用于理解长期利率的财政背景。"
+          }
+        ],
+        "shown_numbers": [
+          {
+            "id": "us_pop_growth",
+            "label": "2026 全美人口增量",
+            "value_text": "+508k",
+            "delta_text": "国际净移民创历史低位",
+            "as_of": "2026-12-17",
+            "history_points": 0,
+            "link_type": "evidence"
+          },
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "net_interest",
+            "label": "FY26 净利息支出",
+            "value_text": ">$1.0T",
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "unemp_nov26",
+            "label": "11 月失业率 (U-3)",
+            "value_text": "4.0%",
+            "delta_text": "较 10 月 4.1% 微降 | 参与率 61.8%",
+            "as_of": "2026-12-10",
+            "history_points": 0,
+            "link_type": "contextual"
+          }
+        ],
+        "matrix_cells": [
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "未定义可展示的联结。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "policy_rates",
+            "column_name_zh": "利率政策"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "未定义可展示的联结。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "treasury",
+            "column_name_zh": "国债曲线"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "credit_vol",
+            "column_name_zh": "信用与波动"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit",
+              "net_interest"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "net_interest",
+                "short": "净利息",
+                "value_text": ">$1.0T",
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "fiscal_liq",
+            "column_name_zh": "财政与流动性"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "risk_assets",
+            "column_name_zh": "风险资产"
+          },
+          {
+            "status": "evidence",
+            "label_zh": "有存证联结",
+            "note_zh": "主题页已挂接该指标，或指标自带社会侧文字对比/短序列。",
+            "indicator_ids": [
+              "us_pop_growth"
+            ],
+            "readings": [
+              {
+                "id": "us_pop_growth",
+                "short": "人口增量",
+                "value_text": "+508k",
+                "delta_text": "国际净移民创历史低位",
+                "as_of": "2026-12-17",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "social_direct",
+            "column_name_zh": "社会直连指标"
+          }
+        ],
+        "state_comparison_note_zh": "州级专项指标多处暂缺，本页只用全国已存指标与报告做对照。"
+      },
+      {
+        "id": "welfare",
+        "name_zh": "福利",
+        "desc": "社会保障、儿童福利、SNAP/营养援助与收入支持。",
+        "social_facts": [
+          {
+            "article_id": "crs_0143763fb3e8",
+            "label_zh": "SSDI + SSI 联邦现金待遇（2025 估计）",
+            "value_text": "约 2230 亿美元",
+            "value_num": 223,
+            "unit": "十亿美元",
+            "note_zh": "平均约 1230 万残疾受益人及 90 万残疾工人的非残疾家属",
+            "article_title": "Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI): Eligibility, Benefits, and Financing",
+            "published_at": "2026-12-11"
+          },
+          {
+            "article_id": "crs_0143763fb3e8",
+            "label_zh": "社会保障月度受益人（2026 年 5 月）",
+            "value_text": "超过 7120 万人",
+            "value_num": 71.2,
+            "unit": "百万",
+            "note_zh": "约 1.85 亿人（约 94% 的劳动者）在社保覆盖的岗位工作",
+            "article_title": "Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI): Eligibility, Benefits, and Financing",
+            "published_at": "2026-12-11"
+          },
+          {
+            "article_id": "crs_66b294c409b7",
+            "label_zh": "州儿童福利机构支出（州 FY2024）",
+            "value_text": "396 亿美元",
+            "value_num": 39.6,
+            "unit": "十亿美元",
+            "note_zh": "约 60% 来自非联邦来源",
+            "article_title": "Child Welfare: Purposes, Federal Programs, and Funding",
+            "published_at": "2026-12-18"
+          },
+          {
+            "article_id": "crs_66b294c409b7",
+            "label_zh": "Title IV-E 联邦支持（FY2026 估计）",
+            "value_text": "101 亿美元",
+            "value_num": 10.1,
+            "unit": "十亿美元",
+            "note_zh": "强制性、开放式、永久性授权",
+            "article_title": "Child Welfare: Purposes, Federal Programs, and Funding",
+            "published_at": "2026-12-18"
+          },
+          {
+            "article_id": "crs_6c628bcbe52b",
+            "label_zh": "2027 年退休收入审查豁免额",
+            "value_text": "25,560 美元",
+            "value_num": 25560,
+            "unit": "",
+            "note_zh": "达到退休年龄当年适用较高门槛 67,920 美元",
+            "article_title": "Social Security Retirement Earnings Test Overview",
+            "published_at": "2026-12-15"
+          }
+        ],
+        "demo_sections": [
+          {
+            "title_zh": "一、站内记下的社会变化",
+            "paragraphs_zh": [
+              "福利主题以 CRS 报告全文为主。SSDI 与 SSI 报告记载：2025 年两者合计支付约 2230 亿美元联邦现金待遇，平均约 1230 万残疾受益人；2026 年 5 月社会保障向超过 7120 万受益人支付月度待遇。",
+              "儿童福利简报记载：州儿童福利机构在州 FY2024 支出 396 亿美元，约 60% 来自非联邦来源；FY2026 联邦 Title IV-E 支持估计 101 亿美元；2025 财年约 17.5 万名儿童进入寄养。退休收入审查简报记载 2027 年豁免额 25,560 美元。学校餐营养标准拟议规则于 2026 年 12 月 4 日发布，评论期 60 天。"
+            ]
+          },
+          {
+            "title_zh": "二、旁边摆着哪些市场数字",
+            "paragraphs_zh": [
+              "财政：联邦总债务 >$40.0T，FY26 赤字 $2.0T，净利息 >$1.0T（史上首次破万亿 (+8% YoY)）。流动性：美联储资产负债表 $6.750T（2026-12-16）。利率：10Y 美债 4.84%。"
+            ]
+          },
+          {
+            "title_zh": "三、这些数字在站内记录里怎么动",
+            "paragraphs_zh": [
+              "美联储资产负债表的存储序列为 [6.92, 6.86, 6.81, 6.77, 6.743]，逐点下降，当前值 $6.750T。序列各点日期未逐点保存。",
+              "福利项目金额来自不同年份口径的报告，站内没有它们的逐年序列，因此只能看规模，不能看变化速度。"
+            ]
+          },
+          {
+            "title_zh": "四、为什么这对积累投资与变现知识有意义",
+            "paragraphs_zh": [
+              "福利与社会保障是联邦支出中规模最大的长期承诺之一，而净利息是与之竞争财政空间的项目。把福利项目规模和净利息、赤字放在一起，是为了记录「财政约束」这个长期背景：利息支出上升时，各类支出之间的分配更容易成为政策议题。",
+              "福利规则变化也直接影响家庭现金流，例如退休收入审查的豁免额、学生贷款之外的收入支持。对关注消费的人，这些是理解低收入和退休家庭可支配收入的制度材料。",
+              "站内没有福利支出与债券市场的联合序列，因此这里的联系是财政语境上的并列，不是量化关系。"
+            ]
+          },
+          {
+            "title_zh": "五、接下来继续记录什么",
+            "paragraphs_zh": [
+              "记录净利息、赤字和总债务的更新；记录社会保障信托基金、SSDI/SSI 的年度报告数据；记录学校餐和儿童福利规则的最终版本。",
+              "如果以后接入福利支出的年度序列，再比较它与利息支出的相对变化。"
+            ]
+          }
+        ],
+        "demo_chars": 839,
+        "evidence_indicators": [],
+        "contextual_indicators": [
+          {
+            "id": "net_interest",
+            "label": "FY26 净利息支出",
+            "value_text": ">$1.0T",
+            "value_num": 1.0,
+            "unit": "万亿美元",
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "value_num": 2.0,
+            "unit": "万亿美元",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / OMB",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "value_num": 40.0,
+            "unit": "万亿美元",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "fed_walcl",
+            "label": "美联储资产负债表",
+            "value_text": "$6.750T",
+            "value_num": 6.75,
+            "unit": "万亿美元",
+            "delta_text": "FRED 实时 CSV (2026-12-16)",
+            "as_of": "2026-12-16",
+            "status": "verified",
+            "category": "liquidity",
+            "pillar_id": "fiscal",
+            "source_name": "FRED WALCL",
+            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "sparkline": [
+              6.92,
+              6.86,
+              6.81,
+              6.77,
+              6.743
+            ],
+            "history_points": 5,
+            "history_note": "站内保留 5 个历史点"
+          },
+          {
+            "id": "ust_10y",
+            "label": "10Y 美债",
+            "value_text": "4.84%",
+            "value_num": 4.84,
+            "unit": "%",
+            "delta_text": "10Y-2Y 利差 +15bp",
+            "as_of": "2026-12-15",
+            "status": "verified",
+            "category": "yield_curve",
+            "pillar_id": "finance",
+            "source_name": "StreetStats / Massive",
+            "source_url": "https://massive.com/quote/treasury-yields",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "articles": [
+          {
+            "id": "crs_66b294c409b7",
+            "title": "Child Welfare: Purposes, Federal Programs, and Funding",
+            "content_form": "全文",
+            "published_at": "2026-12-18",
+            "kind": "data_brief",
+            "guide_brief_zh": "美国国会研究服务处（CRS）关于儿童福利的简报（编号 IF10590，2026-12-18 更新）。内容说明公共儿童福利机构的职能，以及联邦儿童福利政策的三个目标：保障儿童安全、实现长久安置、促进儿童与家庭福祉；并梳理寄养安置的定位。报告引用的数据包括：2024 财年儿童保护机构筛查了涉及 770 万名儿童的虐待或忽视指控；2025 财年约 17.5 万名儿童和青少年进入寄养；截至 2025 年 9 月 30 日在安置中的超过 33.17 万人里，78% 住在寄养家庭。（原文标题：Child Welfare: Pu"
+          },
+          {
+            "id": "crs_0143763fb3e8",
+            "title": "Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI): Eligibility, Benefits, and Financing",
+            "content_form": "全文",
+            "published_at": "2026-12-11",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R44948，2026-12-11 更新）。系统介绍社会保障残疾保险（SSDI）和补充保障收入（SSI）：两者的资格条件（包括部分家属和遗属、非公民的附加要求）、现金待遇计算、等待期、与 Medicare 的衔接、融资方式，以及 SSI 的收入和资产审查规则。（原文标题：Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI): Eligibility, Benefits, and Fin"
+          },
+          {
+            "id": "crs_6c628bcbe52b",
+            "title": "Social Security Retirement Earnings Test Overview",
+            "content_form": "全文",
+            "published_at": "2026-12-15",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF12014，2026-12-15 更新）。介绍社会保障退休收入审查（Retirement Earnings Test）：在 62 岁至法定退休年龄之间领取退休金的人，如果收入超过年度额度，退休金会被扣减。报告称，精算部门估计 2019 年约有 52 万名未到退休年龄的受益人（约占该群体 11%）因该规则被扣减或完全停发。2027 年的年度豁免额为 25,560 美元，达到退休年龄当年适用的较高门槛为 67,920 美元。（原文标题：Social Security Retirement Ear"
+          },
+          {
+            "id": "crs_1cec3462b2a5",
+            "title": "USDA’s December 2026 Proposed Rule to Update Nutrition Standards for Child Nutrition Programs",
+            "content_form": "全文",
+            "published_at": "2026-12-18",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IN12765，2026-12-18）。介绍美国农业部 2026 年 12 月 4 日发布的拟议规则：拟让全国学校午餐、学校早餐等儿童营养项目的营养标准与最新版《美国人膳食指南》对齐，并简化部分项目要求。评论期为 60 天；部分政策拟从 2027–2028 学年开始，其余分阶段实施。报告还回顾了 2010 年以来学校餐营养标准的调整历史。（原文标题：USDA’s December 2026 Proposed Rule to Update Nutrition Standards for Child"
+          }
+        ],
+        "article_count": 4,
+        "timelines": [],
+        "timeline_nodes": [],
+        "charts": [
+          {
+            "id": "welfare_funding",
+            "title_zh": "福利项目规模：站内报告记载的金额",
+            "kind": "fact_bars",
+            "theme_ids": [
+              "welfare"
+            ],
+            "facts": [
+              {
+                "article_id": "crs_0143763fb3e8",
+                "label_zh": "SSDI + SSI 联邦现金待遇（2025 估计）",
+                "value_text": "约 2230 亿美元",
+                "value_num": 223,
+                "unit": "十亿美元",
+                "note_zh": "平均约 1230 万残疾受益人及 90 万残疾工人的非残疾家属",
+                "article_title": "Social Security Disability Insurance (SSDI) and Supplemental Security Income (SSI): Eligibility, Benefits, and Financing",
+                "published_at": "2026-12-11"
+              },
+              {
+                "article_id": "crs_66b294c409b7",
+                "label_zh": "州儿童福利机构支出（州 FY2024）",
+                "value_text": "396 亿美元",
+                "value_num": 39.6,
+                "unit": "十亿美元",
+                "note_zh": "约 60% 来自非联邦来源",
+                "article_title": "Child Welfare: Purposes, Federal Programs, and Funding",
+                "published_at": "2026-12-18"
+              },
+              {
+                "article_id": "crs_66b294c409b7",
+                "label_zh": "Title IV-E 联邦支持（FY2026 估计）",
+                "value_text": "101 亿美元",
+                "value_num": 10.1,
+                "unit": "十亿美元",
+                "note_zh": "强制性、开放式、永久性授权",
+                "article_title": "Child Welfare: Purposes, Federal Programs, and Funding",
+                "published_at": "2026-12-18"
+              }
+            ],
+            "caveat_zh": "金额来自各篇 CRS 报告正文或中文导读，年份口径不同，只作规模参照，不相加。"
+          },
+          {
+            "id": "fiscal_stack",
+            "title_zh": "财政背景：债务 / 赤字 / 利息",
+            "kind": "fiscal_stack",
+            "theme_ids": [
+              "welfare",
+              "healthcare",
+              "immigration",
+              "education"
+            ],
+            "items": [
+              {
+                "id": "us_gross_debt",
+                "label": "联邦总债务",
+                "value_text": ">$40.0T",
+                "value_num": 40.0,
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "fy26_deficit",
+                "label": "FY26 赤字",
+                "value_text": "$2.0T",
+                "value_num": 2.0,
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "net_interest",
+                "label": "净利息支出",
+                "value_text": ">$1.0T",
+                "value_num": 1.0,
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24"
+              }
+            ],
+            "caveat_zh": "均为存量或年度规模描述，不是日频行情；用于理解长期利率的财政背景。"
+          },
+          {
+            "id": "fed_walcl_history",
+            "title_zh": "美联储资产负债表：存储历史与当前值",
+            "kind": "history_vs_current",
+            "theme_ids": [
+              "welfare"
+            ],
+            "unit": "",
+            "indicator_id": "fed_walcl",
+            "label": "美联储资产负债表",
+            "points": [
+              {
+                "value": 6.92,
+                "label_zh": "历史第 1 点",
+                "order": 1
+              },
+              {
+                "value": 6.86,
+                "label_zh": "历史第 2 点",
+                "order": 2
+              },
+              {
+                "value": 6.81,
+                "label_zh": "历史第 3 点",
+                "order": 3
+              },
+              {
+                "value": 6.77,
+                "label_zh": "历史第 4 点",
+                "order": 4
+              },
+              {
+                "value": 6.743,
+                "label_zh": "历史第 5 点",
+                "order": 5
+              }
+            ],
+            "history_change": -0.177,
+            "current": {
+              "value": 6.75,
+              "value_text": "$6.750T",
+              "as_of": "2026-12-16",
+              "source_name": "FRED WALCL",
+              "mismatch": false
+            },
+            "delta_text": "FRED 实时 CSV (2026-12-16)",
+            "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-16)。"
+          }
+        ],
+        "shown_numbers": [
+          {
+            "id": "net_interest",
+            "label": "FY26 净利息支出",
+            "value_text": ">$1.0T",
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "fed_walcl",
+            "label": "美联储资产负债表",
+            "value_text": "$6.750T",
+            "delta_text": "FRED 实时 CSV (2026-12-16)",
+            "as_of": "2026-12-16",
+            "history_points": 5,
+            "link_type": "contextual"
+          },
+          {
+            "id": "ust_10y",
+            "label": "10Y 美债",
+            "value_text": "4.84%",
+            "delta_text": "10Y-2Y 利差 +15bp",
+            "as_of": "2026-12-15",
+            "history_points": 0,
+            "link_type": "contextual"
+          }
+        ],
+        "matrix_cells": [
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "未定义可展示的联结。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "policy_rates",
+            "column_name_zh": "利率政策"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "ust_10y"
+            ],
+            "readings": [
+              {
+                "id": "ust_10y",
+                "short": "10Y 美债",
+                "value_text": "4.84%",
+                "delta_text": "10Y-2Y 利差 +15bp",
+                "as_of": "2026-12-15",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "treasury",
+            "column_name_zh": "国债曲线"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "未定义可展示的联结。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "credit_vol",
+            "column_name_zh": "信用与波动"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit",
+              "net_interest",
+              "fed_walcl"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "net_interest",
+                "short": "净利息",
+                "value_text": ">$1.0T",
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fed_walcl",
+                "short": "美联储资产",
+                "value_text": "$6.750T",
+                "delta_text": "FRED 实时 CSV (2026-12-16)",
+                "as_of": "2026-12-16",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "fiscal_liq",
+            "column_name_zh": "财政与流动性"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "risk_assets",
+            "column_name_zh": "风险资产"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "social_direct",
+            "column_name_zh": "社会直连指标"
+          }
+        ],
+        "state_comparison_note_zh": "州级专项指标多处暂缺，本页只用全国已存指标与报告做对照。"
+      },
+      {
+        "id": "healthcare",
+        "name_zh": "医疗",
+        "desc": "医保、Medicaid、保险补贴与公共卫生资源。",
+        "social_facts": [
+          {
+            "article_id": "crs_d2c3b953693a",
+            "label_zh": "2023 纳税年度预付保费税收抵免",
+            "value_text": "近 670 亿美元",
+            "value_num": 67,
+            "unit": "十亿美元",
+            "note_zh": "约 960 万份税表显示收到预付抵免",
+            "article_title": "Health Insurance Premium Tax Credit and Cost-Sharing Reductions",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "crs_d2c3b953693a",
+            "label_zh": "2023 纳税年度实际申领的保费税收抵免",
+            "value_text": "近 600 亿美元",
+            "value_num": 60,
+            "unit": "十亿美元",
+            "note_zh": "约 890 万份税表，即实际符合资格的纳税家庭",
+            "article_title": "Health Insurance Premium Tax Credit and Cost-Sharing Reductions",
+            "published_at": "2026-12-10"
+          },
+          {
+            "article_id": "crs_d2c3b953693a",
+            "label_zh": "2027 年收入为贫困线 150% 者的保费自付比例",
+            "value_text": "4.3%",
+            "value_num": 4.3,
+            "unit": "%",
+            "note_zh": "收入为贫困线 250% 者为 8.66%（基准计划）",
+            "article_title": "Health Insurance Premium Tax Credit and Cost-Sharing Reductions",
+            "published_at": "2026-12-10"
+          }
+        ],
+        "demo_sections": [
+          {
+            "title_zh": "一、站内记下的社会变化",
+            "paragraphs_zh": [
+              "医疗主题目前有三篇 CRS 报告全文。保费税收抵免报告记载：2023 纳税年度约 960 万份税表显示收到预付抵免，合计近 670 亿美元；约 890 万份税表实际申领近 600 亿美元。报告还给出 2027 年的自付比例示例：收入为贫困线 150% 的个人需将收入的 4.3% 用于基准计划保费，250% 者为 8.66%。",
+              "另两篇分别汇集 Medicaid 参保数据来源，以及帮助老年人和残障人士获得医疗与长期服务的资源。Medicaid 参保人数本身没有存入站内指标。"
+            ]
+          },
+          {
+            "title_zh": "二、旁边摆着哪些市场数字",
+            "paragraphs_zh": [
+              "只能并列财政背景：FY26 赤字 $2.0T（收入 $5.4T vs 支出 $7.4T），联邦总债务 >$40.0T，净利息 >$1.0T。站内没有医保保费、医院成本或医疗板块股价指标，矩阵中其余格子留空。"
+            ]
+          },
+          {
+            "title_zh": "三、这些数字在站内记录里怎么动",
+            "paragraphs_zh": [
+              "报告给出的是 2023 纳税年度的抵免金额，站内没有其他年度的同一数据，无法描述补贴规模的变化。财政数字同样是当期规模。"
+            ]
+          },
+          {
+            "title_zh": "四、为什么这对积累投资与变现知识有意义",
+            "paragraphs_zh": [
+              "保费税收抵免决定了在交易平台投保家庭的实际保费负担，也是联邦医疗补贴支出的一部分。报告中的自付比例表说明，收入相对贫困线的位置直接决定家庭要承担的保费比例；抵免规则变化会改变这部分家庭的可支配资金。",
+              "把近 670 亿美元的预付抵免与约 2 万亿美元的 FY26 赤字放在同一屏，可以看到医疗补贴在联邦财政中的量级，但两者年份和口径不同，不能直接相除得出结论。",
+              "对积累知识而言，当前价值是建立医疗政策与财政之间的档案：规则、资格、金额和日期。医疗行业的市场数据需要以后补充。"
+            ]
+          },
+          {
+            "title_zh": "五、接下来继续记录什么",
+            "paragraphs_zh": [
+              "记录保费税收抵免规则在 2027 年及以后的变化、Medicaid 参保数据，以及赤字中医疗相关支出的口径。",
+              "若接入医疗板块或保险公司的市场数据，再把政策变化与市场读数并列。"
+            ]
+          }
+        ],
+        "demo_chars": 719,
+        "evidence_indicators": [],
+        "contextual_indicators": [
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "value_num": 2.0,
+            "unit": "万亿美元",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / OMB",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "value_num": 40.0,
+            "unit": "万亿美元",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "net_interest",
+            "label": "FY26 净利息支出",
+            "value_text": ">$1.0T",
+            "value_num": 1.0,
+            "unit": "万亿美元",
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "articles": [
+          {
+            "id": "crs_d2c3b953693a",
+            "title": "Health Insurance Premium Tax Credit and Cost-Sharing Reductions",
+            "content_form": "全文",
+            "published_at": "2026-12-10",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R44425，2026-12-10 更新）。介绍《平价医疗法案》下的保费税收抵免（PTC）和费用分摊减免（CSR）：资格条件（通过个人交易平台投保、家庭收入在联邦贫困线 100% 至 400% 之间等）、抵免额计算、预付抵免的年终对账、2023 纳税年度数据，以及 2027 年的相关收入区间和费用上限表。（原文标题：Health Insurance Premium Tax Credit and Cost-Sharing Reductions）"
+          },
+          {
+            "id": "crs_8ae7531d752d",
+            "title": "Medicaid: Selected Resources for National, State, and Local Enrollment Data",
+            "content_form": "全文",
+            "published_at": "2026-12-09",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R48536，2026-12-09 更新）。汇集查询 Medicaid 参保人数的数据来源，包括联邦层面的 CMS、MACPAC、国会预算办公室、人口普查局和全国卫生统计中心，以及 KFF 等非联邦来源和各州资源，并说明各来源覆盖全国、州或国会选区的范围。（原文标题：Medicaid: Selected Resources for National, State, and Local Enrollment Data）"
+          },
+          {
+            "id": "crs_0c8b79a37e71",
+            "title": "Connecting Older Adults and Individuals with Disabilities to Health Services: Resources for Congressional Offices",
+            "content_form": "全文",
+            "published_at": "2026-12-15",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF11694，2026-12-15 更新）。面向国会办公室，整理帮助老年人和残障人士获得医疗与长期服务和支持（如居家与社区服务）的资源。报告指出，相关公共项目分别由 Medicare、Medicaid、《美国老年人法》等不同资金来源支持，部分由州或地方管理，资格因地区而异。（原文标题：Connecting Older Adults and Individuals with Disabilities to Health Services: Resources for Congressional "
+          }
+        ],
+        "article_count": 3,
+        "timelines": [],
+        "timeline_nodes": [],
+        "charts": [
+          {
+            "id": "healthcare_funding",
+            "title_zh": "医疗补贴规模：站内报告记载的金额",
+            "kind": "fact_bars",
+            "theme_ids": [
+              "healthcare"
+            ],
+            "facts": [
+              {
+                "article_id": "crs_d2c3b953693a",
+                "label_zh": "2023 纳税年度预付保费税收抵免",
+                "value_text": "近 670 亿美元",
+                "value_num": 67,
+                "unit": "十亿美元",
+                "note_zh": "约 960 万份税表显示收到预付抵免",
+                "article_title": "Health Insurance Premium Tax Credit and Cost-Sharing Reductions",
+                "published_at": "2026-12-10"
+              },
+              {
+                "article_id": "crs_d2c3b953693a",
+                "label_zh": "2023 纳税年度实际申领的保费税收抵免",
+                "value_text": "近 600 亿美元",
+                "value_num": 60,
+                "unit": "十亿美元",
+                "note_zh": "约 890 万份税表，即实际符合资格的纳税家庭",
+                "article_title": "Health Insurance Premium Tax Credit and Cost-Sharing Reductions",
+                "published_at": "2026-12-10"
+              }
+            ],
+            "caveat_zh": "来源：CRS R44425 正文（2023 纳税年度数据）。站内没有医保保费或医疗板块行情指标。"
+          },
+          {
+            "id": "fiscal_stack",
+            "title_zh": "财政背景：债务 / 赤字 / 利息",
+            "kind": "fiscal_stack",
+            "theme_ids": [
+              "welfare",
+              "healthcare",
+              "immigration",
+              "education"
+            ],
+            "items": [
+              {
+                "id": "us_gross_debt",
+                "label": "联邦总债务",
+                "value_text": ">$40.0T",
+                "value_num": 40.0,
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "fy26_deficit",
+                "label": "FY26 赤字",
+                "value_text": "$2.0T",
+                "value_num": 2.0,
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "net_interest",
+                "label": "净利息支出",
+                "value_text": ">$1.0T",
+                "value_num": 1.0,
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24"
+              }
+            ],
+            "caveat_zh": "均为存量或年度规模描述，不是日频行情；用于理解长期利率的财政背景。"
+          }
+        ],
+        "shown_numbers": [
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "net_interest",
+            "label": "FY26 净利息支出",
+            "value_text": ">$1.0T",
+            "delta_text": "史上首次破万亿 (+8% YoY)",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          }
+        ],
+        "matrix_cells": [
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "policy_rates",
+            "column_name_zh": "利率政策"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "treasury",
+            "column_name_zh": "国债曲线"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "credit_vol",
+            "column_name_zh": "信用与波动"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit",
+              "net_interest"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "net_interest",
+                "short": "净利息",
+                "value_text": ">$1.0T",
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "fiscal_liq",
+            "column_name_zh": "财政与流动性"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "risk_assets",
+            "column_name_zh": "风险资产"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "social_direct",
+            "column_name_zh": "社会直连指标"
+          }
+        ],
+        "state_comparison_note_zh": "州级专项指标多处暂缺，本页只用全国已存指标与报告做对照。"
+      },
+      {
+        "id": "education",
+        "name_zh": "教育",
+        "desc": "学校、学生与联邦教育政策。站内暂无专门的教育报告时，本页只显示指标与州对照。",
+        "social_facts": [
+          {
+            "article_id": "crs_c68b9a4388ad",
+            "label_zh": "公立中小学总收入（2024 财年）",
+            "value_text": "1.038 万亿美元",
+            "value_num": 1038,
+            "unit": "十亿美元",
+            "note_zh": "2002 财年为 4195 亿美元；大部分来自州和地方",
+            "article_title": "Funding for Public Elementary and Secondary Schools",
+            "published_at": "2026-06-17"
+          },
+          {
+            "article_id": "crs_f55c8efdd5dc",
+            "label_zh": "ESEA 各项目 2026 财年拨款",
+            "value_text": "289 亿美元",
+            "value_num": 28.9,
+            "unit": "十亿美元",
+            "note_zh": "CRS R45977",
+            "article_title": "The Elementary and Secondary Education Act (ESEA), as Amended by the Every Student Succeeds Act (ESSA): A Primer",
+            "published_at": "2026-07-09"
+          },
+          {
+            "article_id": "crs_a35445aa302b",
+            "label_zh": "IDEA 2026 财年拨款（含补充拨款）",
+            "value_text": "156 亿美元",
+            "value_num": 15.6,
+            "unit": "十亿美元",
+            "note_zh": "约 95% 用于 B 部分；超过 800 万名 3 至 21 岁残疾儿童接受服务",
+            "article_title": "IDEA, Part B: Key Statutory and Regulatory Provisions Relating to the Education of Children with Disabilities",
+            "published_at": "2026-10-22"
+          },
+          {
+            "article_id": "crs_fd982ee91373",
+            "label_zh": "联邦直接学生贷款未偿余额",
+            "value_text": "1.6 万亿美元",
+            "value_num": 1600,
+            "unit": "十亿美元",
+            "note_zh": "截至 2026 财年第三季度末，涉及 3830 万人；2027 财年预计新发放 836 亿美元",
+            "article_title": "Federal Student Loans Made Through the William D. Ford Federal Direct Loan Program: Terms and Conditions for Borrowers",
+            "published_at": "2026-11-12"
+          },
+          {
+            "article_id": "crs_32ac83538739",
+            "label_zh": "2026-2027 学年最高佩尔助学金",
+            "value_text": "7,395 美元",
+            "value_num": 7395,
+            "unit": "",
+            "note_zh": "劳动力佩尔每年约支持 19 万名受助者，年度成本超过 3 亿美元",
+            "article_title": "Workforce Pell Grants",
+            "published_at": "2026-06-23"
+          }
+        ],
+        "demo_sections": [
+          {
+            "title_zh": "一、站内记下的社会变化",
+            "paragraphs_zh": [
+              "教育主题有八篇公开报告。资金规模：公立中小学总收入 2024 财年为 1.038 万亿美元，大部分来自州和地方，联邦资金全国平均一般不到年收入的 10%；ESEA 各项目 2026 财年拨款合计 289 亿美元；IDEA 2026 财年拨款 156 亿美元。",
+              "学生贷款：联邦直接贷款截至 2026 财年第三季度末未偿余额 1.6 万亿美元，涉及 3830 万人；违约率从 2025 财年第三季度的 12%（530 万借款人）升至下一季度的 19%（880 万）。拨款节奏：2025 财年部分提前拨款未在 7 月 1 日拨出，此后《2026 年综合拨款法》要求可供使用之日即拨付。劳动力佩尔助学金 2026 年 7 月 1 日生效，最高佩尔 7,395 美元。"
+            ]
+          },
+          {
+            "title_zh": "二、旁边摆着哪些市场数字",
+            "paragraphs_zh": [
+              "可并列的背景：FY26 赤字 $2.0T，联邦总债务 >$40.0T，人口增量 +508k。站内没有学费、学生贷款利率或州教育预算的行情指标。"
+            ]
+          },
+          {
+            "title_zh": "三、这些数字在站内记录里怎么动",
+            "paragraphs_zh": [
+              "公立学校总收入从 2002 财年 4195 亿美元增至 2024 财年 1.038 万亿美元（名义值），这是报告记载的长期变化。学生贷款违约率在相邻两个季度从 12% 升至 19%，是站内教育材料中最明确的短期恶化记录。"
+            ]
+          },
+          {
+            "title_zh": "四、为什么这对积累投资与变现知识有意义",
+            "paragraphs_zh": [
+              "学生贷款违约会影响借款人的信用记录：报告称逾期可使信用分下降超过 150 分，负面信息还可能进入住房部门的 CAIVRS 数据库。信用受损会影响借款人获得车贷、房贷和消费信贷的能力，因此学生贷款违约是观察居民消费信用的一个窗口。站内没有对应的消费信贷数据，这里只记录这个机制。",
+              "教育资金主要来自州和地方，联邦拨款节奏的变化会影响学区和相关服务商的现金流时间。人口增量放缓则是长期入学人数的背景。",
+              "劳动力佩尔把资助扩展到短期职业培训，并要求结业后就业率等质量标准，这与劳动力供给放缓的背景相关，可作为技能培训政策和劳动力供给之间的长期观察点。"
+            ]
+          },
+          {
+            "title_zh": "五、接下来继续记录什么",
+            "paragraphs_zh": [
+              "记录学生贷款违约率和逾期率的后续季度数据、联邦教育拨款是否按时拨付、劳动力佩尔的实际受助人数。",
+              "若接入消费信贷或州教育预算数据，再与这些记录并列比较。"
+            ]
+          }
+        ],
+        "demo_chars": 851,
+        "evidence_indicators": [],
+        "contextual_indicators": [
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "value_num": 2.0,
+            "unit": "万亿美元",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / OMB",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "value_num": 40.0,
+            "unit": "万亿美元",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "status": "verified",
+            "category": "debt",
+            "pillar_id": "fiscal",
+            "source_name": "PGPF / Treasury",
+            "source_url": "https://www.pgpf.org/article/7-charts-show-how-americas-fiscal-health-declined-in-2026/",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          },
+          {
+            "id": "us_pop_growth",
+            "label": "2026 全美人口增量",
+            "value_text": "+508k",
+            "value_num": 508.0,
+            "unit": "千人",
+            "delta_text": "国际净移民创历史低位",
+            "as_of": "2026-12-17",
+            "status": "verified",
+            "category": "population",
+            "pillar_id": "demographics",
+            "source_name": "Census / Business Insider",
+            "source_url": "https://www.businessinsider.com/us-population-small-growth-historic-immigration-low-negative-2026-12",
+            "sparkline": [],
+            "history_points": 0,
+            "history_note": "历史序列不足（仅有当前点或文字对比）"
+          }
+        ],
+        "articles": [
+          {
+            "id": "crs_f55c8efdd5dc",
+            "title": "The Elementary and Secondary Education Act (ESEA), as Amended by the Every Student Succeeds Act (ESSA): A Primer",
+            "content_form": "全文",
+            "published_at": "2026-07-09",
+            "kind": "data_brief",
+            "guide_brief_zh": "美国国会研究服务处（CRS）入门报告（编号 R45977，2026年7月9日更新）。介绍《初等和中等教育法》（ESEA）经《让每个学生成功法》（ESSA，2015年）全面修订后的主要规定。ESEA 是联邦资助中小学教育的主要来源，其中 Title I-A 专门资助处境不利学生的教育。报告说明，作为领取 Title I-A 经费的条件，各州须保留阅读/语言艺术、数学和科学的学业标准及配套评估，并建立包含长期与阶段性目标、加权指标和年度差异化认定的问责体系；与《不让一个孩子掉队法》时期相比，ESSA 给了各州设计问责体"
+          },
+          {
+            "id": "crs_a35445aa302b",
+            "title": "IDEA, Part B: Key Statutory and Regulatory Provisions Relating to the Education of Children with Disabilities",
+            "content_form": "全文",
+            "published_at": "2026-10-22",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R41833，2026年10月22日更新）。说明《残疾人教育法》（IDEA）B 部分：第 611 条面向 3 至 21 岁学龄残疾儿童的特殊教育拨款，第 619 条面向 3 至 5 岁学前残疾儿童的补充拨款。领取经费的条件包括为残疾儿童提供免费适当公立教育（FAPE），并通过由学校人员和家长共同制定的个别化教育计划（IEP）落实；儿童还须在最大程度上与非残疾儿童一起受教育，即“最少限制环境”。报告梳理了家长在认定、评估和安置中的程序保障，包括调解、正当程序申诉和州申诉。报告引用教育部数据：超过 "
+          },
+          {
+            "id": "crs_6b54f1356b0f",
+            "title": "Institutional Eligibility for Participation in HEA Title IV Student Financial Aid Programs",
+            "content_form": "全文",
+            "published_at": "2026-11-30",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R43159，2026年11月30日更新）。说明高等院校要参加《高等教育法》第四编（Title IV）学生资助项目须满足的机构资格。Title IV 是联邦资助高校学生的最大来源，其机构资格规则也成为联邦监管高校的主要框架。公立、私立非营利和营利性院校在符合条件时都可参加；院校须至少开设一个合格教育项目，部分项目还需满足毕业生收入溢价等标准。核心是“项目诚信三要素”：州授权（院校须获所在州授权办学）、认证（须由教育部认可的认证机构认证）、教育部资格认定（核验前两项，并评估院校的财务责任和行政管理"
+          },
+          {
+            "id": "crs_fd982ee91373",
+            "title": "Federal Student Loans Made Through the William D. Ford Federal Direct Loan Program: Terms and Conditions for Borrowers",
+            "content_form": "全文",
+            "published_at": "2026-11-12",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 报告（编号 R45931，2026年11月12日更新）。系统说明威廉·D·福特联邦直接贷款项目面向借款人的条款：贷款种类、借款资格、可借额度、利息与费用、还款计划、还款救济、贷款免除与宽恕、违约后果，以及如何告知借款人其还款义务。报告称该项目是支持学生接受高等教育的最大联邦资助来源；教育部估计 2027 财年将通过该项目发放 836 亿美元新贷款，截至 2026 财年第三季度末，3830 万人名下的直接贷款本息未偿余额为 1.6 万亿美元。四类贷款为：仅面向有经济需要本科生的直接补贴贷款、面向本科和研究生的"
+          },
+          {
+            "id": "crs_c68b9a4388ad",
+            "title": "Funding for Public Elementary and Secondary Schools",
+            "content_form": "全文",
+            "published_at": "2026-06-17",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF12519，2026年6月17日更新）。考察美国公立中小学教育的收入来源及其中联邦资金所占份额，并列出 2002 财年以来《初等和中等教育法》（ESEA）项目的联邦拨款。收入数据来自教育部国家教育统计中心的全国公立教育财务调查，覆盖 2002 财年至 2024 财年（最新可得数据）；通胀调整由 CRS 按劳工统计局 CPI-U 换算为 2025 年不变美元。报告记载，公立学校总收入从 2002 财年的 4195 亿美元（2025 年不变美元为 7288 亿美元）增至 2024 财年的 1.0"
+          },
+          {
+            "id": "crs_df40ad352161",
+            "title": "Forward-Funded Federal Education Programs: Frequently Asked Questions",
+            "content_form": "全文",
+            "published_at": "2026-07-13",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 问答报告（编号 R49030，2026年7月13日）。解释部分联邦教育项目的拨款方式：多数联邦项目的拨款在财年第一天（10月1日）即可使用，而部分教育项目采用“提前拨款”（forward funding，在财年最后一季度第一天即 7 月 1 日才可使用）和“预拨”（advance appropriations，到下一财年才可使用），目的之一是配合学年安排。报告记载，教育部长期在 7 月 1 日当天把提前拨款拨给各州，但 2025 财年没有这样做；受影响的包括 ESEA 的移民儿童教育、支持有效教学、英语习得"
+          },
+          {
+            "id": "crs_a2721991676e",
+            "title": "Student Loans: Late Payment Trends, Servicing Practices, and Credit Reporting Issues",
+            "content_form": "全文",
+            "published_at": "2026-10-23",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF13335，2026年10月23日）。讨论教育部持有的联邦学生贷款的逾期与违约趋势，以及贷款服务和信用报告问题。按规则，借款人错过约定还款的次日即算逾期；服务商通常在逾期 90 天或以上后向征信机构报告，一般逾期 270 天后构成违约。疫情期间的还款暂停从 2020 年 3 月持续到 2023 年 8 月，之后的“过渡期”政策又把负面信用报告等后果推迟到 2025 年 1 月。报告记载，疫情前 2017 财年第一季度至 2020 财年第一季度，逾期 31 至 270 天的贷款占 6% 至 8"
+          },
+          {
+            "id": "crs_32ac83538739",
+            "title": "Workforce Pell Grants",
+            "content_form": "全文",
+            "published_at": "2026-06-23",
+            "kind": "data_brief",
+            "guide_brief_zh": "CRS 简报（编号 IF13253，2026年6月23日）。介绍 2025 财年预算协调法（P.L. 119-21）第 83002 条把佩尔助学金扩展到新合格的短期职业培训项目，这类资助称为“劳动力佩尔助学金”（Workforce Pell Grants），法定生效日为 2026 年 7 月 1 日；教育部 2026 年 5 月发布最终规则。此前佩尔合格项目一般至少持续 15 周、600 学时；劳动力佩尔合格项目为至少 150 且少于 600 学时、持续至少 8 周但少于 15 周。项目须先由州长认定与高技能、高薪"
+          }
+        ],
+        "article_count": 8,
+        "timelines": [],
+        "timeline_nodes": [],
+        "charts": [
+          {
+            "id": "education_funding",
+            "title_zh": "教育资金规模：站内报告记载的金额（十亿美元）",
+            "kind": "fact_bars",
+            "theme_ids": [
+              "education"
+            ],
+            "facts": [
+              {
+                "article_id": "crs_c68b9a4388ad",
+                "label_zh": "公立中小学总收入（2024 财年）",
+                "value_text": "1.038 万亿美元",
+                "value_num": 1038,
+                "unit": "十亿美元",
+                "note_zh": "2002 财年为 4195 亿美元；大部分来自州和地方",
+                "article_title": "Funding for Public Elementary and Secondary Schools",
+                "published_at": "2026-06-17"
+              },
+              {
+                "article_id": "crs_f55c8efdd5dc",
+                "label_zh": "ESEA 各项目 2026 财年拨款",
+                "value_text": "289 亿美元",
+                "value_num": 28.9,
+                "unit": "十亿美元",
+                "note_zh": "CRS R45977",
+                "article_title": "The Elementary and Secondary Education Act (ESEA), as Amended by the Every Student Succeeds Act (ESSA): A Primer",
+                "published_at": "2026-07-09"
+              },
+              {
+                "article_id": "crs_a35445aa302b",
+                "label_zh": "IDEA 2026 财年拨款（含补充拨款）",
+                "value_text": "156 亿美元",
+                "value_num": 15.6,
+                "unit": "十亿美元",
+                "note_zh": "约 95% 用于 B 部分；超过 800 万名 3 至 21 岁残疾儿童接受服务",
+                "article_title": "IDEA, Part B: Key Statutory and Regulatory Provisions Relating to the Education of Children with Disabilities",
+                "published_at": "2026-10-22"
+              },
+              {
+                "article_id": "crs_fd982ee91373",
+                "label_zh": "联邦直接学生贷款未偿余额",
+                "value_text": "1.6 万亿美元",
+                "value_num": 1600,
+                "unit": "十亿美元",
+                "note_zh": "截至 2026 财年第三季度末，涉及 3830 万人；2027 财年预计新发放 836 亿美元",
+                "article_title": "Federal Student Loans Made Through the William D. Ford Federal Direct Loan Program: Terms and Conditions for Borrowers",
+                "published_at": "2026-11-12"
+              }
+            ],
+            "caveat_zh": "口径不同：公立学校总收入为 2024 财年，ESEA 与 IDEA 为 2026 财年拨款，学生贷款为未偿余额。只作规模参照。"
+          },
+          {
+            "id": "student_loan_default",
+            "title_zh": "联邦学生贷款违约率：相邻两个季度",
+            "kind": "two_step",
+            "theme_ids": [
+              "education"
+            ],
+            "steps": [
+              {
+                "label_zh": "2025 财年第三季度",
+                "value": 12.0,
+                "value_text": "12%",
+                "note_zh": "530 万借款人"
+              },
+              {
+                "label_zh": "下一季度",
+                "value": 19.0,
+                "value_text": "19%",
+                "note_zh": "880 万借款人"
+              }
+            ],
+            "caveat_zh": "来源：CRS IF13335 中文导读。报告称学生贷款逾期可使信用分下降超过 150 分；站内没有对应的消费信贷利差序列。"
+          },
+          {
+            "id": "population_facts",
+            "title_zh": "人口与移民：站内记载的数字",
+            "kind": "fact_list",
+            "theme_ids": [
+              "immigration",
+              "education"
+            ],
+            "rows": [
+              {
+                "label_zh": "2026 全美人口净增",
+                "value_text": "略低于 508,000 人",
+                "note_zh": "Census Vintage 2026；截至 12 月 15 日人口钟约 343,068,922 人"
+              },
+              {
+                "label_zh": "加州 2026 年净国际移民",
+                "value_text": "-59,737 人",
+                "note_zh": "移民流入骤降与存量外流叠加"
+              },
+              {
+                "label_zh": "国际净移民：2024 → 2025",
+                "value_text": "270 万 → 130 万",
+                "note_zh": "CRS IN12750 引人口普查局估计"
+              },
+              {
+                "label_zh": "外国出生劳动者占劳动力比重（2025）",
+                "value_text": "19.1%",
+                "note_zh": "CRS IN12750"
+              }
+            ],
+            "caveat_zh": "人口增量为年度估算；站内没有保存此前年份的全国增量，也没有州级住房或工资的对应序列。"
+          },
+          {
+            "id": "fiscal_stack",
+            "title_zh": "财政背景：债务 / 赤字 / 利息",
+            "kind": "fiscal_stack",
+            "theme_ids": [
+              "welfare",
+              "healthcare",
+              "immigration",
+              "education"
+            ],
+            "items": [
+              {
+                "id": "us_gross_debt",
+                "label": "联邦总债务",
+                "value_text": ">$40.0T",
+                "value_num": 40.0,
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "fy26_deficit",
+                "label": "FY26 赤字",
+                "value_text": "$2.0T",
+                "value_num": 2.0,
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24"
+              },
+              {
+                "id": "net_interest",
+                "label": "净利息支出",
+                "value_text": ">$1.0T",
+                "value_num": 1.0,
+                "delta_text": "史上首次破万亿 (+8% YoY)",
+                "as_of": "2026-11-24"
+              }
+            ],
+            "caveat_zh": "均为存量或年度规模描述，不是日频行情；用于理解长期利率的财政背景。"
+          }
+        ],
+        "shown_numbers": [
+          {
+            "id": "fy26_deficit",
+            "label": "FY26 财政赤字",
+            "value_text": "$2.0T",
+            "delta_text": "收入 $5.4T vs 支出 $7.4T",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "us_gross_debt",
+            "label": "联邦总债务规模",
+            "value_text": ">$40.0T",
+            "delta_text": "2026-08-18 突破 40 万亿",
+            "as_of": "2026-11-24",
+            "history_points": 0,
+            "link_type": "contextual"
+          },
+          {
+            "id": "us_pop_growth",
+            "label": "2026 全美人口增量",
+            "value_text": "+508k",
+            "delta_text": "国际净移民创历史低位",
+            "as_of": "2026-12-17",
+            "history_points": 0,
+            "link_type": "contextual"
+          }
+        ],
+        "matrix_cells": [
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "policy_rates",
+            "column_name_zh": "利率政策"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "treasury",
+            "column_name_zh": "国债曲线"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "credit_vol",
+            "column_name_zh": "信用与波动"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "us_gross_debt",
+              "fy26_deficit"
+            ],
+            "readings": [
+              {
+                "id": "us_gross_debt",
+                "short": "联邦总债务",
+                "value_text": ">$40.0T",
+                "delta_text": "2026-08-18 突破 40 万亿",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              },
+              {
+                "id": "fy26_deficit",
+                "short": "FY26 赤字",
+                "value_text": "$2.0T",
+                "delta_text": "收入 $5.4T vs 支出 $7.4T",
+                "as_of": "2026-11-24",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "fiscal_liq",
+            "column_name_zh": "财政与流动性"
+          },
+          {
+            "status": "none",
+            "label_zh": "无存储依据",
+            "note_zh": "该主题与此列指标在站内没有可并列的存证。",
+            "indicator_ids": [],
+            "readings": [],
+            "column_id": "risk_assets",
+            "column_name_zh": "风险资产"
+          },
+          {
+            "status": "contextual",
+            "label_zh": "语境配对",
+            "note_zh": "两侧数据都在站内，经济上可对照，但没有联合时间序列或相关系数。",
+            "indicator_ids": [
+              "us_pop_growth"
+            ],
+            "readings": [
+              {
+                "id": "us_pop_growth",
+                "short": "人口增量",
+                "value_text": "+508k",
+                "delta_text": "国际净移民创历史低位",
+                "as_of": "2026-12-17",
+                "note_zh": ""
+              }
+            ],
+            "column_id": "social_direct",
+            "column_name_zh": "社会直连指标"
+          }
+        ],
+        "state_comparison_note_zh": "州级专项指标多处暂缺，本页只用全国已存指标与报告做对照。"
+      }
+    ],
+    "reading_guide_zh": [
+      "矩阵每格直接写出站内存储的数值，右上角小标记表示存证（绿）、语境（琥珀）；没有依据的格子留空。",
+      "房贷图把「去年同期」对照与近期路径分开画；HY OAS 图把存储历史与当前值分开标。",
+      "每个主题详页左侧是社会证据与长篇演示，右侧是对应的市场图；演示分五段：社会变化、市场数字、数字怎么动、为什么有意义、继续记录什么。",
+      "所有演示只使用站内已存数据，不预测收益，不写个人仓位或交易指令。"
+    ]
+  },
   "pillars": [
     {
       "id": "finance",
