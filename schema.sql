@@ -40,6 +40,8 @@ CREATE TABLE IF NOT EXISTS articles (
     cover_style TEXT DEFAULT 'finance',
     origin_pkg TEXT DEFAULT 'panorama',
     fetched_at TEXT NOT NULL,
+    guide_zh TEXT DEFAULT '',
+    content_form TEXT DEFAULT '',
     FOREIGN KEY (pillar_id) REFERENCES pillars(id)
 );
 
@@ -166,6 +168,16 @@ CREATE TABLE IF NOT EXISTS ingest_runs (
     latency_ms INTEGER DEFAULT 0,
     error_message TEXT DEFAULT '',
     ran_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS weekly_observations (
+    id TEXT PRIMARY KEY,
+    week_start TEXT NOT NULL,
+    week_end TEXT NOT NULL,
+    title TEXT NOT NULL,
+    generated_at TEXT NOT NULL,
+    changes_json TEXT NOT NULL,
+    body_zh TEXT NOT NULL
 );
 
 CREATE INDEX IF NOT EXISTS idx_articles_pillar ON articles(pillar_id, published_at DESC);
