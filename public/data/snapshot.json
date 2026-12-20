@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T16:04:04Z",
+  "generated_at": "2026-12-20T16:49:45Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261220T160215Z",
+  "run_id": "run_20261220T164830Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 158,
-      "tech": 56,
+      "total": 160,
+      "tech": 58,
       "non_tech": 102,
-      "summary_labeled": 87,
+      "summary_labeled": 89,
       "fulltext_labeled": 38
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-20T16:04:04Z",
+    "generated_at": "2026-12-20T16:49:45Z",
     "changes": [
       {
         "theme": "住房",
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-20T16:04:04Z",
+    "generated_at": "2026-12-20T16:49:45Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -5766,7 +5766,7 @@
             "category": "liquidity",
             "pillar_id": "fiscal",
             "source_name": "FRED WALCL",
-            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
             "sparkline": [
               6.92,
               6.86,
@@ -7287,7 +7287,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-16)",
       "as_of": "2026-12-16",
       "source_name": "FRED WALCL",
-      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
       "sparkline_json": "[6.92, 6.86, 6.81, 6.77, 6.743]"
     },
@@ -11887,6 +11887,62 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-20T15:25:14Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月20日发布的一条综合资讯内容。标题或摘要中出现的数字：50977413。本站暂未撰写该条的详细中文说明。（原文标题：You Can Tell）\n依据：Hacker News，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_42f62d9a9131",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 7,
+      "word_count": 3211,
+      "summary": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "key_takeaway": "",
+      "full_text": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld Julie Bort 8:10 AM PST · December 20, 2026 2026 has been quite the year for star Andreessen Horowitz VC Martin Casado.\n\nHis portfolio company Cursor sold to SpaceX for $60 billion , one of the largest venture-backed exits ever. (Casado was a board member overseeing his firm’s 10% stake.) His portfolio company OpenRouter sold to Stripe for around $7.5 billion , with a16z reportedly holding a 17% stake. World Labs, where he was also on the board, sold to AMD for $8.2 billion , with a16z at about a 14% stake. These three exists alone were worth nearly $10 billion to his firm.\n\nSo, naturally, Casado is an AI believer. But he also thinks that AI agents today are basically “shitty” beyond coding tasks.\n\n“It’s funny because everybody’s so afraid of AI and they talk about how powerful AI is. But like, have you actually noticed software getting better?” he tells TechCrunch. “Can you name a new product AI has enabled that we haven’t had access to before? I just feel like AI is very powerful at doing what we’ve done in the past. But, oh, wouldn’t it be cool if you could use it to do totally new things?”\n\nTo that end, he’s working on two personal projects and publicly documenting them on X . First, he’s building a persistent virtual world where the AI characters are supposed to carry on with their simulated lives whether the human is there and involved and playing or not.\n\n“I want it to be full-on Westworld,” he says, referring to the sci-fi TV show and classic 1970s Michael Crichton movie about a theme park where synthetic hosts allow humans to act out their fantasies.\n\nCasado’s Westworld, however, is not quite as deadly, or realistic. It’s currently a 90’s Super Nintendo-style pixel-art RPG computer game. His immediate goal for it, other than entertainment, is a benchmark for persistent AI.\n\n“It’s kind-of, sort-of working, but it’s far, far, far from what I would love it to be. And it just shows that these tools, while they’re powerful, they still need a tremendous amount of work from humans to get there,” he said.\n\nHe’s publicly documenting his many issues as he works on it with every latest LLM and world model. These problems include context rot (agents losing the plot the longer they work unsupervised), issues with scheduled tasks and lack of integrations with third-party services.\n\nHis second project is even more optimistic and trusting. Casado is attempting to turn his real-life house into a agent-run smart home reminiscent of the 1985 movie Weird Science .\n\n“For this one I said, “Okay, Grokbot, I give you $20,000. Here’s your credit card. Here’s your budget. I need you to embody yourself in my house, so I get the 1970s sci-fi trope. I want you to show up in rooms when I show up. I want you to control all the stuff, and I don’t want to know anything about this. I want you to just buy the stuff you need, and so then it’s up,” he said.\n\nBecause SpaceX’s agent Grokbot isn’t a West World-like synthetic — yet — it doesn’t have hands. That means Casado is constantly opening mysterous boxes arriving on his doorstep and installing whatever Grokbot bought according to its instructions.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-20T16:49:26Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月20日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld）\n依据：TechCrunch，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_72032e0e8378",
+      "pillar_id": "tech",
+      "canonical_url": "https://uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "title": "The free-energy principle: a unified brain theory? (2010) [pdf]",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 173,
+      "summary": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 9 # Comments: 0",
+      "key_takeaway": "",
+      "full_text": "Article URL: https://www.uab.edu/medicine/cinl/images/KFriston_FreeEnergy_BrainTheory.pdf Comments URL: https://news.ycombinator.com/item?id=50977830 Points: 9 # Comments: 0",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-20T16:49:27Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月20日发布的一条能源内容。标题或摘要中出现的数字：2010、50977830。本站暂未撰写该条的详细中文说明。（原文标题：The free-energy principle: a unified brain theory? (2010) [pdf]）\n依据：Hacker News，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
