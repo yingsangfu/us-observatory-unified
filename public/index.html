@@ -649,6 +649,190 @@
     .state-table th, .state-table td { border-bottom:1px solid var(--border); padding:8px 6px; text-align:left; vertical-align:top; }
     .missing { color:#b45309; font-style:italic; }
 
+  
+    /* Social × Capital visualization */
+    .sc-hero {
+      background: linear-gradient(135deg, #eff6ff 0%, #fff7ed 55%, #f0fdf4 100%);
+      border: 1px solid rgba(37,99,235,0.18);
+      border-radius: var(--radius-lg);
+      padding: 22px 24px 18px;
+      margin-bottom: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .sc-hero h2 { margin: 0 0 8px; font-size: 22px; font-weight: 720; }
+    .sc-hero p { margin: 0 0 10px; color: var(--ink-secondary); font-size: 14.5px; line-height: 1.65; }
+    .sc-guide { display: grid; gap: 6px; margin: 10px 0 0; padding: 0; list-style: none; }
+    .sc-guide li {
+      font-size: 13px; color: var(--ink-secondary); padding-left: 18px; position: relative; line-height: 1.5;
+    }
+    .sc-guide li::before {
+      content: ""; position: absolute; left: 0; top: 7px; width: 8px; height: 8px;
+      border-radius: 50%; background: var(--accent);
+    }
+    .sc-legend { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 8px; }
+    .sc-legend-item {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--surface); border-radius: var(--radius-pill);
+      padding: 6px 12px; font-size: 12.5px; box-shadow: var(--shadow-sm);
+    }
+    .sc-swatch { width: 14px; height: 14px; border-radius: 4px; }
+    .sc-swatch.evidence { background: #15803D; }
+    .sc-swatch.contextual { background: #B45309; }
+    .sc-swatch.none { background: #C4C0B6; }
+    .sc-summary-row {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+      gap: 10px; margin: 14px 0 6px;
+    }
+    .sc-summary-pill {
+      background: rgba(255,255,255,0.75); border-radius: 14px; padding: 10px 12px;
+      border: 1px solid rgba(28,27,24,0.06);
+    }
+    .sc-summary-pill .n { font-size: 22px; font-weight: 740; letter-spacing: -0.02em; }
+    .sc-summary-pill .l { font-size: 12px; color: var(--ink-muted); margin-top: 2px; }
+    .sc-strip {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 10px; margin-bottom: 22px;
+    }
+    .sc-strip-card {
+      background: var(--surface); border-radius: 16px; padding: 14px 14px 12px;
+      box-shadow: var(--shadow-sm); min-height: 96px;
+    }
+    .sc-strip-card .lab { font-size: 11.5px; color: var(--ink-muted); margin-bottom: 4px; }
+    .sc-strip-card .val { font-size: 20px; font-weight: 740; letter-spacing: -0.02em; }
+    .sc-strip-card .delta { font-size: 11.5px; color: var(--ink-secondary); margin-top: 4px; line-height: 1.4; }
+    .sc-matrix-wrap { overflow-x: auto; margin-bottom: 8px; }
+    .sc-matrix {
+      width: 100%; border-collapse: separate; border-spacing: 6px; min-width: 760px;
+    }
+    .sc-matrix th {
+      font-size: 12px; font-weight: 650; color: var(--ink-secondary);
+      text-align: center; padding: 6px 4px;
+    }
+    .sc-matrix th.row-head, .sc-matrix td.row-head {
+      text-align: left; font-weight: 700; font-size: 13.5px; white-space: nowrap;
+      padding-left: 4px;
+    }
+    .sc-cell {
+      border: 0; border-radius: 14px; padding: 12px 10px; min-width: 100px;
+      cursor: pointer; text-align: left; width: 100%;
+      transition: transform 0.12s ease, box-shadow 0.12s ease;
+      color: var(--ink); font: inherit;
+    }
+    .sc-cell:hover { transform: translateY(-1px); box-shadow: var(--shadow-md); }
+    .sc-cell.evidence { background: rgba(21,128,61,0.14); }
+    .sc-cell.contextual { background: rgba(180,83,9,0.14); }
+    .sc-cell.none { background: rgba(196,192,182,0.35); cursor: default; }
+    .sc-cell .st { font-size: 11.5px; font-weight: 700; margin-bottom: 4px; }
+    .sc-cell .ids { font-size: 11px; color: var(--ink-secondary); line-height: 1.35; }
+    .sc-charts {
+      display: grid; grid-template-columns: repeat(12, 1fr); gap: 14px; margin: 8px 0 24px;
+    }
+    .sc-chart-card {
+      grid-column: span 6; background: var(--surface); border-radius: var(--radius-lg);
+      padding: 18px 18px 14px; box-shadow: var(--shadow-sm); min-height: 220px;
+    }
+    .sc-chart-card.wide { grid-column: span 12; }
+    .sc-chart-card h3 { margin: 0 0 6px; font-size: 15.5px; font-weight: 700; }
+    .sc-chart-card .caveat {
+      margin-top: 10px; font-size: 12px; color: var(--ink-muted); line-height: 1.5;
+    }
+    .sc-theme-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 6px 0 16px; }
+    .sc-theme-tab {
+      border: 1px solid rgba(28,27,24,0.10); background: var(--surface);
+      border-radius: 999px; padding: 8px 14px; font-size: 13.5px; cursor: pointer;
+      font: inherit; color: var(--ink);
+    }
+    .sc-theme-tab.active, .sc-theme-tab:hover {
+      border-color: var(--accent); color: var(--accent); background: var(--accent-soft);
+    }
+    .sc-detail {
+      background: var(--surface); border-radius: var(--radius-lg);
+      padding: 22px 22px 18px; box-shadow: var(--shadow-md); margin-bottom: 18px;
+      border: 1px solid rgba(37,99,235,0.12);
+    }
+    .sc-detail h2 { margin: 0 0 8px; font-size: 22px; }
+    .sc-detail .mech, .sc-detail .watch {
+      font-size: 14.5px; line-height: 1.7; color: var(--ink-secondary); margin: 0 0 12px;
+    }
+    .sc-detail .watch {
+      background: #fff7ed; border-left: 3px solid #B45309;
+      padding: 12px 14px; border-radius: 0 12px 12px 0; color: var(--ink);
+    }
+    .sc-detail .watch strong { color: #9a3412; }
+    .sc-two-col {
+      display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 14px; margin-top: 12px;
+    }
+    @media (max-width: 900px) {
+      .sc-chart-card, .sc-chart-card.wide { grid-column: span 12; }
+      .sc-two-col { grid-template-columns: 1fr; }
+    }
+    .sc-num-table { width: 100%; border-collapse: collapse; font-size: 13px; }
+    .sc-num-table th, .sc-num-table td {
+      text-align: left; padding: 8px 6px; border-bottom: 1px solid rgba(28,27,24,0.06);
+      vertical-align: top;
+    }
+    .sc-num-table th { color: var(--ink-muted); font-weight: 600; font-size: 11.5px; }
+    .sc-tag {
+      display: inline-block; font-size: 11px; font-weight: 700; border-radius: 999px;
+      padding: 2px 8px; margin-right: 4px;
+    }
+    .sc-tag.evidence { background: rgba(21,128,61,0.15); color: #166534; }
+    .sc-tag.contextual { background: rgba(180,83,9,0.15); color: #9a3412; }
+    .sc-art-list { margin: 0; padding-left: 18px; font-size: 13px; line-height: 1.7; color: var(--ink-secondary); }
+    .sc-tl { margin: 8px 0 0; padding-left: 18px; font-size: 13px; line-height: 1.7; }
+
+
+    /* Social × Capital v2 */
+    .sc-cell { position: relative; min-height: 84px; padding: 10px 10px 8px; vertical-align: top; }
+    .sc-cell .mark {
+      position: absolute; top: 8px; right: 8px; width: 10px; height: 10px; border-radius: 50%;
+    }
+    .sc-cell.evidence .mark { background: #15803D; }
+    .sc-cell.contextual .mark { background: #B45309; }
+    .sc-cell .rd { display: flex; flex-direction: column; align-items: flex-start; gap: 0; font-size: 12px; line-height: 1.35; padding-right: 12px; margin-bottom: 5px; }
+    .sc-cell .rd span { color: var(--ink-secondary); font-size: 11px; white-space: nowrap; }
+    .sc-cell .rd b { font-weight: 760; white-space: nowrap; font-size: 14.5px; }
+    .sc-cell .rdn { font-size: 10.5px; color: var(--ink-muted); line-height: 1.3; margin: -1px 0 3px; }
+    .sc-matrix td { vertical-align: top; }
+    .sc-matrix { min-width: 980px; }
+    .sc-chart-card { min-height: 0; padding: 20px 22px 16px; }
+    .sc-chart-card h3 { font-size: 17px; }
+    .sc-chart-card .caveat { font-size: 12.5px; }
+    .sc-demo-grid {
+      display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); gap: 20px; align-items: start;
+    }
+    .sc-social-col, .sc-market-col { min-width: 0; }
+    .sc-market-col { position: sticky; top: 12px; }
+    .sc-market-col .sc-chart-card { margin-bottom: 14px; border: 1px solid rgba(28,27,24,0.06); }
+    .sc-col-title {
+      font-size: 13px; font-weight: 740; letter-spacing: 0.04em; color: var(--ink-muted);
+      text-transform: none; margin: 0 0 10px;
+    }
+    .sc-fact-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 10px; margin-bottom: 16px; }
+    .sc-fact {
+      background: #f8fafc; border: 1px solid rgba(37,99,235,0.10); border-radius: 14px; padding: 12px 12px 10px;
+    }
+    .sc-fact .fl { font-size: 12px; color: var(--ink-muted); line-height: 1.4; }
+    .sc-fact .fv { font-size: 21px; font-weight: 760; letter-spacing: -0.02em; margin: 3px 0; }
+    .sc-fact .fn { font-size: 11.5px; color: var(--ink-secondary); line-height: 1.45; }
+    .sc-fact .fs { font-size: 10.5px; color: var(--ink-muted); margin-top: 4px; }
+    .sc-sec { margin: 0 0 16px; }
+    .sc-sec h3 { margin: 0 0 6px; font-size: 17px; font-weight: 740; color: var(--ink); }
+    .sc-sec p { margin: 0 0 8px; font-size: 15px; line-height: 1.85; color: var(--ink-secondary); }
+    .sc-sec.meaning h3 { color: #9a3412; }
+    .sc-sec.meaning { background: #fff7ed; border-left: 4px solid #B45309; padding: 12px 16px; border-radius: 0 14px 14px 0; }
+    .sc-sec.meaning p { color: var(--ink); }
+    .sc-sec.watch h3 { color: #1d4ed8; }
+    .sc-detail h2 { font-size: 26px; }
+    .sc-detail { padding: 26px 26px 20px; }
+    .sc-theme-tab { font-size: 14.5px; padding: 9px 18px; }
+    .sc-mini-note { font-size: 10.5px; color: var(--ink-muted); margin-top: 3px; line-height: 1.35; }
+    .sc-art-list li { margin-bottom: 6px; }
+    .sc-art-list .g { display: block; font-size: 12px; color: var(--ink-muted); }
+    @media (max-width: 1100px) {
+      .sc-demo-grid { grid-template-columns: 1fr; }
+      .sc-market-col { position: static; }
+    }
   </style>
 </head>
 <body data-theme="light" data-accent="cobalt">
@@ -673,6 +857,7 @@
         <div class="nav-label">延伸</div>
         <button class="nav-btn" data-view="weekly"><span>每周观察</span></button>
         <button class="nav-btn" data-view="topics"><span>社会主题</span></button>
+        <button class="nav-btn" data-view="socialcapital"><span>社会与资本</span></button>
         <button class="nav-btn" data-view="localread"><span>社会研究与长文</span></button>
         <button class="nav-btn" data-view="timelines"><span>专题时间线</span></button>
         <button class="nav-btn" data-view="communities"><span>社区</span></button>
@@ -760,7 +945,8 @@
       view: "overview",
       query: "",
       regionFilter: "全部",
-      topicId: "housing"
+      topicId: "housing",
+      scThemeId: "housing"
     };
 
     const COVER_PALETTES = {
@@ -1404,6 +1590,512 @@
         ${reads.length ? `<div class="article-grid">${cards}</div>` : `<div class="empty">本地长文尚未写入。</div>`}`;
     }
 
+
+    function scStatusLabel(st) {
+      if (st === "evidence") return "有存证联结";
+      if (st === "contextual") return "语境配对";
+      return "无存储依据";
+    }
+
+    function scSparkPolyline(points, w, h, pad) {
+      const nums = (points || []).map(Number).filter(n => !Number.isNaN(n));
+      if (nums.length < 2) return { poly: "", nums: [] };
+      const min = Math.min(...nums), max = Math.max(...nums);
+      const span = (max - min) || 1;
+      const pts = nums.map((v, i) => {
+        const x = pad + (i / (nums.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / span) * (h - pad * 2);
+        return x.toFixed(1) + "," + y.toFixed(1);
+      }).join(" ");
+      return { poly: pts, nums, min, max };
+    }
+
+    function scNum(v, unit) {
+      if (v === null || v === undefined || Number.isNaN(Number(v))) return "—";
+      const n = Number(v);
+      let s = Math.abs(n) >= 100 ? n.toLocaleString("en-US") : String(Math.round(n * 1000) / 1000);
+      return s + (unit || "");
+    }
+
+    function scScale(vals, padRatio) {
+      const nums = vals.filter(v => v !== null && v !== undefined && !Number.isNaN(Number(v))).map(Number);
+      let min = Math.min(...nums), max = Math.max(...nums);
+      const span = (max - min) || Math.abs(max) * 0.1 || 1;
+      const p = (padRatio || 0.18) * span;
+      return { min: min - p, max: max + p };
+    }
+
+    // Mortgage: year-ago comparison drawn apart from the recent path.
+    function scMortgageSplitSVG(chart) {
+      const W = 760, H = 346, top = 76, bottom = 272;
+      const ya = chart.year_ago;
+      const cur = chart.current || {};
+      const pts = chart.recent_points || [];
+      const unit = chart.unit || "%";
+      const vals = pts.map(p => p.value).concat(ya ? [ya.value] : []).concat(cur.value !== null && cur.value !== undefined ? [cur.value] : []);
+      if (!vals.length) return '<div class="muted">无房贷数据</div>';
+      const sc = scScale(vals, 0.22);
+      const y = v => bottom - ((v - sc.min) / (sc.max - sc.min)) * (bottom - top);
+      let out = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">';
+      // gridlines
+      for (let i = 0; i <= 3; i++) {
+        const gv = sc.min + (sc.max - sc.min) * i / 3;
+        const gy = y(gv);
+        out += '<line x1="40" x2="' + (W - 16) + '" y1="' + gy.toFixed(1) + '" y2="' + gy.toFixed(1) + '" stroke="currentColor" opacity="0.07"/>' +
+          '<text x="36" y="' + (gy + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="currentColor" opacity="0.5">' + gv.toFixed(2) + '</text>';
+      }
+      // year-ago panel
+      const yaX = 110;
+      if (ya) {
+        out += '<rect x="52" y="' + (top - 30) + '" width="130" height="' + (bottom - top + 70) + '" rx="12" fill="#64748b" opacity="0.07"/>';
+        out += '<text x="' + yaX + '" y="' + (top - 12) + '" text-anchor="middle" font-size="13" font-weight="700" fill="#475569">去年同期对照</text>';
+        const yy = y(ya.value);
+        out += '<circle cx="' + yaX + '" cy="' + yy.toFixed(1) + '" r="8" fill="#fff" stroke="#475569" stroke-width="3"/>';
+        out += '<text x="' + yaX + '" y="' + (yy - 14).toFixed(1) + '" text-anchor="middle" font-size="15" font-weight="700" fill="#475569">' + scNum(ya.value, unit) + '</text>';
+        out += '<text x="' + yaX + '" y="' + (bottom + 24) + '" text-anchor="middle" font-size="12" fill="#475569">去年同期</text>';
+        out += '<text x="' + yaX + '" y="' + (bottom + 40) + '" text-anchor="middle" font-size="10.5" fill="currentColor" opacity="0.55">不在近期路径上</text>';
+      }
+      // separator
+      const sepX = 215;
+      out += '<line x1="' + sepX + '" x2="' + sepX + '" y1="' + (top - 34) + '" y2="' + (bottom + 46) + '" stroke="currentColor" stroke-dasharray="4 5" opacity="0.3"/>';
+      if (ya && chart.year_gap_bp !== null && chart.year_gap_bp !== undefined) {
+        out += '<text x="' + sepX + '" y="16" text-anchor="middle" font-size="12" font-weight="700" fill="#b45309">当前值比去年同期 ' + (chart.year_gap_bp >= 0 ? '+' : '') + chart.year_gap_bp + 'bp</text>';
+      }
+      // recent path
+      const x0 = 270, x1 = 600;
+      const n = pts.length;
+      const px = i => n <= 1 ? (x0 + x1) / 2 : x0 + (i / (n - 1)) * (x1 - x0);
+      out += '<text x="' + ((x0 + x1) / 2) + '" y="' + (top - 12) + '" text-anchor="middle" font-size="13" font-weight="700" fill="var(--accent)">近期路径（按存储顺序，' + n + ' 点）</text>';
+      if (n >= 2) {
+        const poly = pts.map((p, i) => px(i).toFixed(1) + "," + y(p.value).toFixed(1)).join(" ");
+        out += '<polyline fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="' + poly + '"/>';
+      }
+      pts.forEach((p, i) => {
+        const cx = px(i), cy = y(p.value);
+        out += '<circle cx="' + cx.toFixed(1) + '" cy="' + cy.toFixed(1) + '" r="6" fill="var(--accent)"/>';
+        out += '<text x="' + cx.toFixed(1) + '" y="' + (cy - 13).toFixed(1) + '" text-anchor="middle" font-size="14" font-weight="700" fill="currentColor">' + scNum(p.value, unit) + '</text>';
+        out += '<text x="' + cx.toFixed(1) + '" y="' + (bottom + 24) + '" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.75">第 ' + p.order + ' 点</text>';
+        out += '<text x="' + cx.toFixed(1) + '" y="' + (bottom + 40) + '" text-anchor="middle" font-size="11" fill="' + (p.dated ? '#15803d' : 'currentColor') + '" opacity="' + (p.dated ? '1' : '0.55') + '">' + esc(p.label_zh) + '</text>';
+      });
+      if (chart.recent_change_bp !== null && chart.recent_change_bp !== undefined) {
+        out += '<text x="' + ((x0 + x1) / 2) + '" y="' + (bottom + 60) + '" text-anchor="middle" font-size="11.5" fill="currentColor" opacity="0.7">近期路径首末变化 ' + (chart.recent_change_bp > 0 ? '+' : '') + chart.recent_change_bp + 'bp</text>';
+      }
+      // current stored value marker, separate column
+      if (cur.value !== null && cur.value !== undefined) {
+        const cx = 690, cy = y(cur.value);
+        out += '<line x1="' + (sepX + 6) + '" x2="' + (cx + 30) + '" y1="' + cy.toFixed(1) + '" y2="' + cy.toFixed(1) + '" stroke="#be123c" stroke-dasharray="3 4" opacity="0.45"/>';
+        out += '<rect x="' + (cx - 8) + '" y="' + (cy - 8).toFixed(1) + '" width="16" height="16" transform="rotate(45 ' + cx + ' ' + cy.toFixed(1) + ')" fill="#be123c"/>';
+        out += '<text x="' + cx + '" y="' + (cy - 16).toFixed(1) + '" text-anchor="middle" font-size="14" font-weight="700" fill="#be123c">' + esc(cur.value_text || scNum(cur.value, unit)) + '</text>';
+        out += '<text x="' + cx + '" y="' + (top - 12) + '" text-anchor="middle" font-size="12" font-weight="700" fill="#be123c">站内当前值</text>';
+        out += '<text x="' + cx + '" y="' + (bottom + 24) + '" text-anchor="middle" font-size="11.5" fill="#be123c">' + esc(cur.as_of || "") + '</text>';
+        out += '<text x="' + cx + '" y="' + (bottom + 40) + '" text-anchor="middle" font-size="10.5" fill="currentColor" opacity="0.55">' + (cur.in_path ? "在路径上" : "不在路径点中") + '</text>';
+      }
+      out += '</svg>';
+      return out;
+    }
+
+    // Stored history line + separate current-value marker.
+    function scHistoryCurrentSVG(chart) {
+      const pts = chart.points || [];
+      const cur = chart.current || {};
+      const unit = chart.unit || "";
+      const W = 700, H = 250, L = 56, R = 150, top = 44, bottom = 196;
+      if (pts.length < 2) return '<div class="muted">历史序列不足：当前值 ' + esc(cur.value_text || "—") + '</div>';
+      const vals = pts.map(p => p.value).concat(cur.value !== null && cur.value !== undefined ? [cur.value] : []);
+      const sc = scScale(vals, 0.2);
+      const y = v => bottom - ((v - sc.min) / (sc.max - sc.min)) * (bottom - top);
+      const n = pts.length;
+      const x = i => L + (i / (n - 1)) * (W - L - R - 40);
+      let out = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">';
+      out += '<text x="' + L + '" y="20" font-size="13" font-weight="700" fill="var(--accent)">' + esc(chart.label || "") + ' · 存储历史 ' + n + ' 点</text>';
+      for (let i = 0; i <= 3; i++) {
+        const gv = sc.min + (sc.max - sc.min) * i / 3;
+        out += '<line x1="' + L + '" x2="' + (W - 16) + '" y1="' + y(gv).toFixed(1) + '" y2="' + y(gv).toFixed(1) + '" stroke="currentColor" opacity="0.07"/>' +
+          '<text x="' + (L - 6) + '" y="' + (y(gv) + 4).toFixed(1) + '" text-anchor="end" font-size="11" fill="currentColor" opacity="0.5">' + (Math.round(gv * 100) / 100) + '</text>';
+      }
+      const poly = pts.map((p, i) => x(i).toFixed(1) + "," + y(p.value).toFixed(1)).join(" ");
+      out += '<polyline fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" points="' + poly + '"/>';
+      pts.forEach((p, i) => {
+        const last = i === n - 1;
+        out += '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(p.value).toFixed(1) + '" r="' + (last ? 6 : 5) + '" fill="' + (last && cur.mismatch ? '#fff' : 'var(--accent)') + '" stroke="var(--accent)" stroke-width="2.5"/>';
+        out += '<text x="' + x(i).toFixed(1) + '" y="' + (y(p.value) - 12).toFixed(1) + '" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">' + scNum(p.value, unit) + '</text>';
+        out += '<text x="' + x(i).toFixed(1) + '" y="' + (bottom + 22) + '" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.6">历史 ' + (i + 1) + '</text>';
+      });
+      out += '<text x="' + ((L + x(n - 1)) / 2) + '" y="' + (bottom + 42) + '" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.55">各历史点日期站内未逐点保存</text>';
+      if (cur.value !== null && cur.value !== undefined) {
+        const cx = W - 80, cy = y(cur.value);
+        const color = cur.mismatch ? "#be123c" : "#15803d";
+        out += '<line x1="' + (x(n - 1) + 10).toFixed(1) + '" x2="' + (cx - 12) + '" y1="' + y(pts[n - 1].value).toFixed(1) + '" y2="' + cy.toFixed(1) + '" stroke="' + color + '" stroke-dasharray="3 4" opacity="0.6"/>';
+        out += '<rect x="' + (cx - 8) + '" y="' + (cy - 8).toFixed(1) + '" width="16" height="16" transform="rotate(45 ' + cx + ' ' + cy.toFixed(1) + ')" fill="' + color + '"/>';
+        out += '<text x="' + cx + '" y="' + (cy - 16).toFixed(1) + '" text-anchor="middle" font-size="15" font-weight="800" fill="' + color + '">' + esc(cur.value_text || scNum(cur.value, unit)) + '</text>';
+        out += '<text x="' + cx + '" y="' + (bottom + 22) + '" text-anchor="middle" font-size="11.5" font-weight="700" fill="' + color + '">当前值</text>';
+        out += '<text x="' + cx + '" y="' + (bottom + 38) + '" text-anchor="middle" font-size="11" fill="currentColor" opacity="0.65">' + esc(cur.as_of || "") + '</text>';
+      }
+      out += '</svg>';
+      return out;
+    }
+
+    function scFactBarsSVG(facts) {
+      const rows = facts || [];
+      const W = 700, rowH = 62, padL = 300, padR = 120;
+      const H = 10 + rows.length * rowH;
+      const max = Math.max(...rows.map(f => Number(f.value_num) || 0), 1) * 1.05;
+      const palette = ["#1d4ed8", "#0f766e", "#b45309", "#7c3aed", "#be123c"];
+      const body = rows.map((f, i) => {
+        const yTop = 8 + i * rowH;
+        const v = Number(f.value_num) || 0;
+        const w = (v / max) * (W - padL - padR);
+        const lab = String(f.label_zh || "");
+        const labLines = lab.length > 20 ? [lab.slice(0, 20), lab.slice(20)] : [lab];
+        return labLines.map((ln, k) => '<text x="0" y="' + (yTop + 18 + k * 15) + '" font-size="12.5" fill="currentColor">' + esc(ln) + '</text>').join("") +
+          '<rect x="' + padL + '" y="' + (yTop + 6) + '" width="' + (W - padL - padR) + '" height="22" rx="11" fill="currentColor" opacity="0.06"/>' +
+          '<rect x="' + padL + '" y="' + (yTop + 6) + '" width="' + Math.max(w, 2).toFixed(1) + '" height="22" rx="11" fill="' + palette[i % palette.length] + '"/>' +
+          '<text x="' + (padL + (W - padL - padR) + 8) + '" y="' + (yTop + 22) + '" font-size="13.5" font-weight="700" fill="currentColor">' + esc(f.value_text || "") + '</text>' +
+          '<text x="' + padL + '" y="' + (yTop + 46) + '" font-size="11" fill="currentColor" opacity="0.6">' + esc(String(f.note_zh || "").slice(0, 60)) + '</text>';
+      }).join("");
+      return '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">' + body + '</svg>';
+    }
+
+    function scFactListHTML(rows) {
+      return '<div>' + (rows || []).map(r =>
+        '<div style="display:grid;grid-template-columns:minmax(150px,0.8fr) minmax(0,1.4fr);gap:12px;padding:10px 0;border-bottom:1px solid rgba(28,27,24,0.07)">' +
+          '<div style="font-size:12.5px;color:var(--ink-muted);line-height:1.5">' + esc(r.label_zh) + '</div>' +
+          '<div><div style="font-size:16px;font-weight:740">' + esc(r.value_text) + '</div>' +
+          '<div style="font-size:11.5px;color:var(--ink-secondary);line-height:1.45">' + esc(r.note_zh || "") + '</div></div>' +
+        '</div>').join("") + '</div>';
+    }
+
+    function scLaborMonthsSVG(chart) {
+      const ms = chart.months || [];
+      const p = chart.point || {};
+      if (ms.length < 2) return scSinglePointHTML(p);
+      const W = 700, H = 250, L = 70, R = 60, top = 46, bottom = 190;
+      const sc = scScale(ms.map(m => m.value), 0.6);
+      const y = v => bottom - ((v - sc.min) / (sc.max - sc.min)) * (bottom - top);
+      const x = i => L + (i / (ms.length - 1)) * (W - L - R);
+      let out = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">';
+      out += '<polyline fill="none" stroke="#0f766e" stroke-width="3" points="' + ms.map((m, i) => x(i).toFixed(1) + "," + y(m.value).toFixed(1)).join(" ") + '"/>';
+      ms.forEach((m, i) => {
+        out += '<circle cx="' + x(i).toFixed(1) + '" cy="' + y(m.value).toFixed(1) + '" r="7" fill="#0f766e"/>';
+        out += '<text x="' + x(i).toFixed(1) + '" y="' + (y(m.value) - 14).toFixed(1) + '" text-anchor="middle" font-size="17" font-weight="800" fill="currentColor">' + m.value.toFixed(1) + '%</text>';
+        out += '<text x="' + x(i).toFixed(1) + '" y="' + (bottom + 26) + '" text-anchor="middle" font-size="13" fill="currentColor">' + esc(m.label_zh) + '</text>';
+      });
+      out += '<text x="' + L + '" y="' + (H - 8) + '" font-size="12" fill="currentColor" opacity="0.7">' + esc(p.delta_text || "") + ' · ' + esc(p.as_of || "") + '</text>';
+      out += '</svg>';
+      return out;
+    }
+
+    function scTwoStepSVG(chart) {
+      const st = chart.steps || [];
+      if (st.length < 2) return "";
+      const W = 700, H = 230, base = 180, maxH = 130;
+      const max = Math.max(...st.map(s => s.value)) * 1.15;
+      const colors = ["#b45309", "#be123c"];
+      let out = '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">';
+      st.forEach((s, i) => {
+        const bw = 150, cx = 200 + i * 300;
+        const h = (s.value / max) * maxH;
+        out += '<rect x="' + (cx - bw / 2) + '" y="' + (base - h).toFixed(1) + '" width="' + bw + '" height="' + h.toFixed(1) + '" rx="10" fill="' + colors[i] + '"/>';
+        out += '<text x="' + cx + '" y="' + (base - h - 12).toFixed(1) + '" text-anchor="middle" font-size="24" font-weight="800" fill="currentColor">' + esc(s.value_text) + '</text>';
+        out += '<text x="' + cx + '" y="' + (base + 22) + '" text-anchor="middle" font-size="13" fill="currentColor">' + esc(s.label_zh) + '</text>';
+        out += '<text x="' + cx + '" y="' + (base + 40) + '" text-anchor="middle" font-size="12" fill="currentColor" opacity="0.65">' + esc(s.note_zh || "") + '</text>';
+      });
+      out += '<line x1="60" x2="' + (W - 60) + '" y1="' + base + '" y2="' + base + '" stroke="currentColor" opacity="0.2"/>';
+      out += '<text x="' + (W / 2) + '" y="' + (base - maxH / 2) + '" text-anchor="middle" font-size="14" font-weight="700" fill="#be123c">+' + (st[1].value - st[0].value).toFixed(0) + ' 个百分点</text>';
+      out += '</svg>';
+      return out;
+    }
+
+    function scTimelineStripHTML(items) {
+      return '<div style="position:relative;padding-left:18px;border-left:3px solid rgba(37,99,235,0.25);margin:6px 0 0 6px">' +
+        (items || []).map(n =>
+          '<div style="position:relative;padding:0 0 12px 10px">' +
+            '<span style="position:absolute;left:-25px;top:5px;width:11px;height:11px;border-radius:50%;background:var(--accent);border:2px solid #fff"></span>' +
+            '<div style="font-size:12px;color:var(--ink-muted)">' + esc(n.event_date || "") + '</div>' +
+            '<div style="font-size:14.5px;font-weight:700">' + esc(n.title || "") + '</div>' +
+            '<div style="font-size:12.5px;color:var(--ink-secondary);line-height:1.55">' + esc(n.detail || "") + '</div>' +
+          '</div>').join("") + '</div>';
+    }
+
+    function scDeltaRowsHTML(rows) {
+      return '<div>' + (rows || []).map(r =>
+        '<div style="display:flex;justify-content:space-between;gap:10px;padding:9px 0;border-bottom:1px solid rgba(28,27,24,0.07)">' +
+          '<div><div style="font-size:13.5px;font-weight:650">' + esc(r.label) + '</div><div style="font-size:11px;color:var(--ink-muted)">' + esc(r.as_of || "") + '</div></div>' +
+          '<div style="text-align:right"><div style="font-size:18px;font-weight:760">' + esc(r.value_text || "") + '</div>' +
+          '<div style="font-size:12px;color:' + (String(r.delta_text || "").trim().startsWith("-") ? "#be123c" : "#15803d") + '">' + esc(r.delta_text || "") + '</div></div>' +
+        '</div>').join("") + '</div>';
+    }
+
+    function scLevelBarsSVG(bars, gaps) {
+      const vals = (bars || []).map(b => Number(b.value_num)).filter(n => !Number.isNaN(n) && n > 0);
+      if (!vals.length) return '<div class="muted">缺少可比较的数值。</div>';
+      const max = Math.max(...vals) * 1.08;
+      const W = 700, rowH = 46, padL = 150, padR = 150, barW = W - padL - padR;
+      const H = 16 + bars.length * rowH;
+      const rows = bars.map((b, i) => {
+        const v = Number(b.value_num);
+        const yTop = 10 + i * rowH;
+        const w = (!Number.isNaN(v) && v > 0) ? (v / max) * barW : 0;
+        const color = b.ghost ? "#94a3b8" : (b.id === "mortgage_30y" ? "#be123c" : "var(--accent)");
+        return '<text x="0" y="' + (yTop + 20) + '" font-size="13.5" fill="currentColor">' + esc(b.label) + '</text>' +
+          '<rect x="' + padL + '" y="' + yTop + '" width="' + barW + '" height="26" rx="13" fill="currentColor" opacity="0.07"/>' +
+          '<rect x="' + padL + '" y="' + yTop + '" width="' + w.toFixed(1) + '" height="26" rx="13" fill="' + color + '"' + (b.ghost ? ' opacity="0.75"' : '') + '/>' +
+          '<text x="' + (padL + barW + 10) + '" y="' + (yTop + 19) + '" font-size="15" font-weight="760" fill="currentColor">' + esc(b.value_text || "") + '</text>' +
+          '<text x="' + (padL + barW + 66) + '" y="' + (yTop + 19) + '" font-size="11" fill="currentColor" opacity="0.55">' + esc(b.as_of || "") + '</text>';
+      }).join("");
+      let gapTxt = "";
+      if (gaps && gaps.vs_10y_bp !== undefined) {
+        gapTxt = '<div style="font-size:13px;margin-top:4px">房贷当前值 − 10Y 美债 ≈ <b>' + gaps.vs_10y_bp + 'bp</b>' +
+          (gaps.vs_30y_bp !== undefined ? ' · 房贷当前值 − 30Y 美债 ≈ <b>' + gaps.vs_30y_bp + 'bp</b>' : '') + '</div>';
+      }
+      return '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">' + rows + '</svg>' + gapTxt;
+    }
+
+    function scFiscalStackSVG(items) {
+      const palette = ["#1d4ed8", "#b45309", "#be123c"];
+      const max = Math.max(...(items || []).map(it => Number(it.value_num) || 0), 1);
+      const rows = (items || []).map((it, i) => {
+        const w = ((Number(it.value_num) || 0) / max) * 100;
+        return '<div style="padding:10px 0;border-bottom:1px solid rgba(28,27,24,0.06)">' +
+          '<div style="display:flex;justify-content:space-between;align-items:baseline"><div style="font-size:13px;color:var(--ink-muted)">' + esc(it.label) + '</div>' +
+          '<div style="font-size:24px;font-weight:760;letter-spacing:-0.02em">' + esc(it.value_text || "—") + '</div></div>' +
+          '<div style="height:12px;border-radius:6px;background:rgba(28,27,24,0.06);margin:6px 0"><div style="height:12px;border-radius:6px;width:' + w.toFixed(1) + '%;background:' + palette[i % palette.length] + '"></div></div>' +
+          '<div style="font-size:12px;color:var(--ink-secondary)">' + esc(it.delta_text || "") + (it.as_of ? ' · ' + esc(it.as_of) : '') + '</div>' +
+        '</div>';
+      }).join("");
+      return '<div>' + rows + '</div>';
+    }
+
+    function scPolicyCardsHTML(cards) {
+      return '<div class="sc-strip">' + (cards || []).map(c =>
+        '<div class="sc-strip-card">' +
+          '<div class="lab">' + esc(c.label) + '</div>' +
+          '<div class="val">' + esc(c.value_text || "—") + '</div>' +
+          '<div class="delta">' + esc(c.delta_text || "") + '<br/>' + esc(c.as_of || "") + '</div>' +
+        '</div>'
+      ).join("") + '</div>';
+    }
+
+    function scSinglePointHTML(point) {
+      if (!point) return '<div class="muted">无数据</div>';
+      return '<div style="padding:8px 4px 4px">' +
+        '<div style="font-size:42px;font-weight:780;letter-spacing:-0.03em;line-height:1">' + esc(point.value_text || "—") + '</div>' +
+        '<div style="margin-top:10px;font-size:14px;color:var(--ink-secondary)">' + esc(point.delta_text || "") + '</div>' +
+        '<div style="margin-top:6px;font-size:12.5px;color:var(--ink-muted)">' + esc(point.as_of || "") + '</div></div>';
+    }
+
+    function scYieldCurveFromPayload(chart) {
+      const pts = chart.points || [];
+      if (pts.length < 3) return '<div class="muted">曲线点不足</div>';
+      const minV = Math.min(...pts.map(p => p.value_num)) - 0.15;
+      const maxV = Math.max(...pts.map(p => p.value_num)) + 0.15;
+      const W = 700, H = 220, padL = 50, padR = 30, padT = 34, padB = 40;
+      const coords = pts.map((p, i) => {
+        const x = padL + (i * (W - padL - padR)) / (pts.length - 1);
+        const y = padT + (1 - (p.value_num - minV) / (maxV - minV)) * (H - padT - padB);
+        return Object.assign({}, p, { x, y });
+      });
+      const poly = coords.map(c => c.x.toFixed(1) + "," + c.y.toFixed(1)).join(" ");
+      const area = coords[0].x + "," + (H - padB) + " " + poly + " " + coords[coords.length - 1].x + "," + (H - padB);
+      const dots = coords.map(c =>
+        '<circle cx="' + c.x + '" cy="' + c.y + '" r="6" fill="var(--accent)"/>' +
+        '<text x="' + c.x + '" y="' + (c.y - 12) + '" text-anchor="middle" font-size="13" font-weight="700" fill="currentColor">' +
+        Number(c.value_num).toFixed(2) + '%</text>' +
+        '<text x="' + c.x + '" y="' + (H - 14) + '" text-anchor="middle" font-size="12.5" fill="currentColor" opacity="0.65">' +
+        esc(c.label) + '</text>'
+      ).join("");
+      return '<svg viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;color:var(--ink)">' +
+        '<polygon points="' + area + '" fill="var(--accent)" opacity="0.10"/>' +
+        '<polyline points="' + poly + '" fill="none" stroke="var(--accent)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>' +
+        dots + '</svg>';
+    }
+
+    function scChartBody(chart) {
+      switch (chart.kind) {
+        case "mortgage_split": return scMortgageSplitSVG(chart);
+        case "history_vs_current": return scHistoryCurrentSVG(chart);
+        case "history_group": return (chart.charts || []).map(s =>
+          '<div style="margin-bottom:8px"><div style="font-size:13.5px;font-weight:700;margin:4px 0">' + esc(s.title_zh) + '</div>' +
+          scHistoryCurrentSVG(s) + '<div class="caveat">' + esc(s.caveat_zh || "") + '</div></div>').join("");
+        case "level_bars": return scLevelBarsSVG(chart.bars || [], chart.gaps);
+        case "fiscal_stack": return scFiscalStackSVG(chart.items || []);
+        case "policy_cards": return scPolicyCardsHTML(chart.cards || []);
+        case "single_point": return scSinglePointHTML(chart.point);
+        case "yield_curve": return scYieldCurveFromPayload(chart);
+        case "fact_bars": return scFactBarsSVG(chart.facts || []);
+        case "fact_list": return scFactListHTML(chart.rows || []);
+        case "labor_months": return scLaborMonthsSVG(chart);
+        case "two_step": return scTwoStepSVG(chart);
+        case "timeline_strip": return scTimelineStripHTML(chart.items || []);
+        case "delta_rows": return scDeltaRowsHTML(chart.rows || []);
+        default: return '<div class="muted">未识别图表类型</div>';
+      }
+    }
+
+    function renderScChart(chart) {
+      if (!chart) return "";
+      return '<div class="sc-chart-card wide" data-chart="' + esc(chart.id) + '">' +
+        '<h3>' + esc(chart.title_zh || chart.id) + '</h3>' +
+        scChartBody(chart) +
+        '<div class="caveat">' + esc(chart.caveat_zh || "") + '</div>' +
+      '</div>';
+    }
+
+    function scMiniSpark(nums) {
+      const arr = (nums || []).map(Number).filter(n => !Number.isNaN(n));
+      if (arr.length < 2) return "";
+      const min = Math.min(...arr), max = Math.max(...arr);
+      const span = (max - min) || 1;
+      const w = 140, h = 26, pad = 3;
+      const pts = arr.map((v, i) => {
+        const x = pad + (i / (arr.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((v - min) / span) * (h - pad * 2);
+        return x.toFixed(1) + "," + y.toFixed(1);
+      }).join(" ");
+      return '<svg class="sparkline-svg" viewBox="0 0 ' + w + ' ' + h + '" preserveAspectRatio="none"><polyline fill="none" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" points="' + pts + '"/></svg>';
+    }
+
+    function renderSocialCapital() {
+      const sc = state.snapshot.social_capital;
+      if (!sc || !(sc.themes || []).length) {
+        return '<div class="empty">社会与资本可视化尚未生成。请先运行抓取流水线导出 snapshot。</div>';
+      }
+      const themes = sc.themes || [];
+      const current = themes.find(t => t.id === state.scThemeId) || themes[0];
+      state.scThemeId = current.id;
+      const summ = sc.summary || {};
+      const legend = (sc.legend || []).map(l =>
+        '<div class="sc-legend-item"><span class="sc-swatch ' + esc(l.status) + '"></span>' +
+        '<span><b>' + esc(l.label_zh) + '</b> · ' + esc(l.desc_zh) + '</span></div>'
+      ).join("");
+      const guide = '<ul class="sc-guide">' + (sc.reading_guide_zh || []).map(x => '<li>' + esc(x) + '</li>').join("") + '</ul>';
+      const summaryPills =
+        '<div class="sc-summary-row">' +
+          '<div class="sc-summary-pill"><div class="n">' + (summ.theme_count || 0) + '</div><div class="l">社会主题</div></div>' +
+          '<div class="sc-summary-pill"><div class="n">' + (summ.evidence_cells || 0) + '</div><div class="l">存证联结格</div></div>' +
+          '<div class="sc-summary-pill"><div class="n">' + (summ.contextual_cells || 0) + '</div><div class="l">语境配对格</div></div>' +
+          '<div class="sc-summary-pill"><div class="n">' + (summ.none_cells || 0) + '</div><div class="l">留空（无依据）格</div></div>' +
+          '<div class="sc-summary-pill"><div class="n">' + (summ.indicators_used || 0) + '</div><div class="l">动用指标数</div></div>' +
+          '<div class="sc-summary-pill"><div class="n">' + (summ.social_facts || 0) + '</div><div class="l">报告中提取的社会数字</div></div>' +
+        '</div>';
+
+      const strip = '<div class="sc-strip">' + (sc.key_strip || []).map(k =>
+        '<div class="sc-strip-card">' +
+          '<div class="lab">' + esc(k.label) + '</div>' +
+          '<div class="val">' + esc(k.value_text || "—") + '</div>' +
+          '<div class="delta">' + esc(k.delta_text || "") + ' · ' + esc(k.as_of || "") + '</div>' +
+          ((k.spark_display || []).length >= 2 ? scMiniSpark(k.spark_display) : '') +
+          (k.spark_note_zh ? '<div class="sc-mini-note">' + esc(k.spark_note_zh) + '</div>' : '') +
+        '</div>'
+      ).join("") + '</div>';
+
+      const cols = sc.matrix_columns || [];
+      const head = '<tr><th class="row-head">社会主题 \\ 市场侧</th>' +
+        cols.map(c => '<th>' + esc(c.name_zh) + '</th>').join("") + '</tr>';
+      const body = (sc.matrix_rows || []).map(row => {
+        const cells = cols.map(c => {
+          const cell = (row.cells || []).find(x => x.column_id === c.id) || { status: "none" };
+          if (cell.status === "none" || !(cell.readings || []).length) {
+            return '<td><div class="sc-cell none" title="无存储依据"></div></td>';
+          }
+          const rds = cell.readings.map(r =>
+            '<div class="rd"><span>' + esc(r.short) + '</span><b>' + esc(r.value_text || "—") + '</b></div>' +
+            (r.note_zh ? '<div class="rdn">' + esc(r.note_zh) + '</div>' : '')
+          ).join("");
+          return '<td><button class="sc-cell ' + esc(cell.status) + '" data-sc-theme="' + esc(row.theme_id) + '" title="' + esc(cell.label_zh) + '">' +
+            '<span class="mark"></span>' + rds + '</button></td>';
+        }).join("");
+        return '<tr><td class="row-head"><button class="sc-theme-tab ' + (row.theme_id === current.id ? 'active' : '') +
+          '" data-sc-theme="' + esc(row.theme_id) + '" style="margin:0">' + esc(row.name_zh) + '</button></td>' + cells + '</tr>';
+      }).join("");
+
+      const matrix = '<div class="card" style="margin-bottom:18px" id="sc-matrix"><div class="sc-legend">' + legend + '</div><div class="sc-matrix-wrap"><table class="sc-matrix"><thead>' +
+        head + '</thead><tbody>' + body + '</tbody></table></div>' +
+        '<p class="muted" style="font-size:12.5px;margin:8px 4px 0">格子里是站内存储的当前值；右上角圆点：绿色＝有存证联结，琥珀色＝语境配对。空白格表示站内没有依据。点击格子打开对应主题详页。</p></div>';
+
+      const overview = '<div class="section-heading"><span>总览图：社会直连读数与市场背景</span></div>' +
+        '<div class="sc-charts" id="sc-overview">' + (sc.overview_charts || []).map(renderScChart).join("") + '</div>';
+
+      const tabs = '<div class="sc-theme-tabs">' + themes.map(t =>
+        '<button class="sc-theme-tab ' + (t.id === current.id ? 'active' : '') + '" data-sc-theme="' + esc(t.id) + '">' +
+        esc(t.name_zh) + '</button>'
+      ).join("") + '</div>';
+
+      const facts = (current.social_facts || []).length
+        ? '<div class="sc-fact-grid">' + current.social_facts.map(f =>
+            '<div class="sc-fact"><div class="fl">' + esc(f.label_zh) + '</div><div class="fv">' + esc(f.value_text) + '</div>' +
+            '<div class="fn">' + esc(f.note_zh || "") + '</div><div class="fs">来源：' + esc(f.article_title || "") + '</div></div>').join("") + '</div>'
+        : '';
+
+      const secs = (current.demo_sections || []).map(s => {
+        const cls = s.title_zh.indexOf("意义") >= 0 ? " meaning" : (s.title_zh.indexOf("继续") >= 0 ? " watch" : "");
+        return '<div class="sc-sec' + cls + '"><h3>' + esc(s.title_zh) + '</h3>' +
+          s.paragraphs_zh.map(p => '<p>' + esc(p) + '</p>').join("") + '</div>';
+      }).join("");
+
+      const numRows = (current.shown_numbers || []).map(n =>
+        '<tr><td><span class="sc-tag ' + esc(n.link_type) + '">' +
+        (n.link_type === "evidence" ? "存证" : "语境") + '</span>' + esc(n.label) + '</td>' +
+        '<td><b>' + esc(n.value_text || "—") + '</b></td>' +
+        '<td>' + esc(n.delta_text || "—") + '</td>' +
+        '<td>' + esc(n.as_of || "—") + '</td></tr>'
+      ).join("");
+
+      const arts = (current.articles || []).length
+        ? '<ul class="sc-art-list">' + current.articles.map(a =>
+            '<li><b>' + esc(a.title || "") + '</b> <span class="muted">(' + esc(a.content_form || "") + (a.published_at ? ' · ' + esc(a.published_at) : '') + ')</span>' +
+            (a.guide_brief_zh ? '<span class="g">' + esc(a.guide_brief_zh) + '</span>' : '') + '</li>'
+          ).join("") + '</ul>'
+        : '<p class="muted" style="font-size:13px">本主题暂无匹配长文。</p>';
+
+      const tl = (current.timeline_nodes || []).length
+        ? '<ul class="sc-tl">' + current.timeline_nodes.map(n =>
+            '<li><b>' + esc(n.event_date || "") + '</b> ' + esc(n.title || "") + '</li>'
+          ).join("") + '</ul>'
+        : '<p class="muted" style="font-size:13px">本主题暂无相关时间线节点。</p>';
+
+      const detailCharts = (current.charts || []).map(renderScChart).join("");
+
+      const detail = '<div class="sc-detail" id="sc-detail">' +
+        '<h2>' + esc(current.name_zh) + ' · 社会证据、市场图与意义演示</h2>' +
+        '<div class="sc-demo-grid">' +
+          '<div class="sc-social-col">' +
+            '<div class="sc-col-title">社会侧存证数字</div>' + facts +
+            secs +
+          '</div>' +
+          '<div class="sc-market-col">' +
+            '<div class="sc-col-title">对应的市场与背景图</div>' + detailCharts +
+          '</div>' +
+        '</div>' +
+        '<div class="section-heading" style="margin-top:18px"><span>本主题用到的站内指标</span></div>' +
+        '<div class="table-wrap"><table class="sc-num-table"><thead><tr>' +
+          '<th>指标</th><th>当前值</th><th>变化说明</th><th>日期</th></tr></thead><tbody>' +
+          (numRows || '<tr><td colspan="4" class="muted">无挂接数字</td></tr>') +
+        '</tbody></table></div>' +
+        '<div class="sc-two-col">' +
+          '<div><div class="section-heading"><span>社会侧存证（长文与中文导读）</span></div>' + arts +
+            '<p class="muted" style="font-size:12px;margin-top:8px">' + esc(current.state_comparison_note_zh || "") + '</p></div>' +
+          '<div><div class="section-heading"><span>相关时间线</span></div>' + tl + '</div>' +
+        '</div>' +
+      '</div>';
+
+      return (
+        '<div class="page-header">' +
+          '<h1 class="page-title">' + esc(sc.title_zh || "社会与资本") + '</h1>' +
+          '<p class="page-desc">' + esc(sc.subtitle_zh || "") + '</p>' +
+        '</div>' +
+        '<div class="sc-hero">' +
+          '<h2>社会变化怎样进入资本观察</h2>' +
+          '<p>住房成本、就业、人口、福利、医疗和教育的变化，是融资成本、居民消费和财政供给的社会底座。本页用<strong>带数值的矩阵、修正后的图表和六个主题的长篇演示</strong>，把站内已存的社会记录与市场读数放在一起，展示联系在哪里、数据能说明到哪一步。</p>' +
+          summaryPills + guide +
+        '</div>' +
+        '<div class="section-heading"><span>关键读数条</span></div>' + strip +
+        '<div class="section-heading"><span>社会主题 × 市场指标矩阵</span></div>' + matrix +
+        overview +
+        '<div class="section-heading"><span>主题详页</span></div>' + tabs + detail
+      );
+    }
+
     function render() {
       if (!state.snapshot) return;
       renderSidebar();
@@ -1412,6 +2104,7 @@
       else if (state.view === "overview") el.innerHTML = renderOverview();
       else if (state.view === "weekly") el.innerHTML = renderWeeklyObservation();
       else if (state.view === "topics") el.innerHTML = renderTopics();
+      else if (state.view === "socialcapital") el.innerHTML = renderSocialCapital();
       else if (state.view === "localread") el.innerHTML = renderLocalReads();
       else if (state.view === "timelines") el.innerHTML = renderTimelines();
       else if (state.view === "communities") el.innerHTML = renderCommunities();
@@ -1438,6 +2131,15 @@
       });
       el.querySelectorAll("[data-topic-jump]").forEach(btn => {
         btn.onclick = () => { state.topicId = btn.dataset.topicJump; state.view = "topics"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+      });
+      el.querySelectorAll("[data-sc-theme]").forEach(btn => {
+        btn.onclick = () => {
+          state.scThemeId = btn.dataset.scTheme;
+          state.view = "socialcapital";
+          render();
+          const detail = document.getElementById("sc-detail");
+          if (detail) detail.scrollIntoView({ behavior: "smooth", block: "start" });
+        };
       });
       el.querySelectorAll("[data-view-jump]").forEach(btn => {
         btn.onclick = () => { state.view = btn.dataset.viewJump; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
@@ -1473,6 +2175,20 @@
       if (state.snapshot.generated_at) {
         document.getElementById("updated-stamp").textContent = "更新 " + state.snapshot.generated_at.slice(0, 10);
       }
+
+      /* SC_BOOT_HOOK */
+      try {
+        const sp = new URLSearchParams(location.search);
+        if (sp.get("view")) state.view = sp.get("view");
+        if (sp.get("scTheme")) state.scThemeId = sp.get("scTheme");
+        if (sp.get("scroll") === "detail") {
+          setTimeout(() => {
+            const d = document.getElementById("sc-detail");
+            if (d) d.scrollIntoView({ behavior: "instant", block: "start" });
+          }, 50);
+        }
+      } catch (_) {}
+
       render();
     }
 
