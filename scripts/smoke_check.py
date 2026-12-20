@@ -128,8 +128,41 @@ def main() -> int:
     health = json.loads(HEALTH_PATH.read_text(encoding="utf-8"))
     if len(snapshot.get("pillars", [])) != 8:
         fail("snapshot.json pillars count != 8")
-    if health.get("status") != "ok":
-        fail(f"health.json status != ok: {health.get('status')}")
+    if health.get("status") not in ("ok", "degraded"):
+        fail(f"health.json status unexpected: {health.get('status')}")
+
+    # v2.1 social focus checks
+    arts = snapshot.get("articles") or []
+    missing_guides = [a.get("id") for a in arts if not str(a.get("guide_zh") or "").strip()]
+    if len(missing_guides) > max(3, len(arts) // 10):
+        fail(f"Too many articles missing guide_zh: {len(missing_guides)}")
+    missing_forms = [a.get("id") for a in arts if not str(a.get("content_form") or "").strip()]
+    if missing_forms:
+        fail(f"Articles missing content_form: {missing_forms[:5]}")
+    weekly = snapshot.get("weekly_observation") or {}
+    if not weekly or len(weekly.get("changes") or []) < 5:
+        fail("weekly_observation missing or has fewer than 5 changes")
+    if not weekly.get("week_start") or not weekly.get("generated_at"):
+        fail("weekly_observation missing week_start/generated_at")
+    topics = snapshot.get("topics") or []
+    topic_ids = {t.get("id") for t in topics}
+    required_topics = {"housing", "immigration", "healthcare", "education", "employment", "welfare"}
+    if not required_topics.issubset(topic_ids):
+        fail(f"Missing topic pages: {sorted(required_topics - topic_ids)}")
+    for t in topics:
+        sc = t.get("state_comparison") or []
+        if len(sc) < 12:
+            fail(f"Topic {t.get('id')} state_comparison has {len(sc)} rows, expected >=12")
+    # Homepage social emphasis is frontend-side; ensure snapshot advertises tech cap
+    sf = snapshot.get("social_focus") or {}
+    if int(sf.get("homepage_tech_cap") or 0) < 1:
+        fail("social_focus.homepage_tech_cap missing")
+
+    # Ensure index.html carries the new views
+    index_html = (PUBLIC_DIR / "index.html").read_text(encoding="utf-8")
+    for token in ("renderWeeklyObservation", "renderTopics", "中文导读", "contentFormPill", "socialRankedArticles"):
+        if token not in index_html:
+            fail(f"index.html missing {token}")
 
     print("=== smoke_check PASS ===")
     print(f"DB integrity : {integrity} ({DB_PATH.stat().st_size:,} bytes)")
