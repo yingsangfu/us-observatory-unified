@@ -632,6 +632,23 @@
     .toast.show { opacity: 1; }
     .sparkline-svg { width: 100%; height: 28px; margin-top: 6px; display: block; }
 
+      .guide-box { background: #fff7ed; border: 1px solid #fdba74; color: var(--ink); padding: 12px 16px; border-radius: 14px; font-size: 13.5px; line-height: 1.65; margin: 10px 0 16px; white-space: pre-wrap; }
+    .guide-box b { color: #c2410c; }
+    .form-pill { display:inline-flex; align-items:center; gap:4px; padding:2px 8px; border-radius:999px; font-size:11px; font-weight:700; }
+    .form-pill.summary { background:#fee2e2; color:#991b1b; }
+    .form-pill.full { background:#dcfce7; color:#166534; }
+    .form-pill.dossier { background:#e0e7ff; color:#3730a3; }
+    .topic-chip-row { display:flex; flex-wrap:wrap; gap:8px; margin: 8px 0 18px; }
+    .topic-chip { border:1px solid var(--border); background:var(--card); border-radius:999px; padding:7px 12px; font-size:13px; cursor:pointer; }
+    .topic-chip.active, .topic-chip:hover { border-color: var(--accent); color: var(--accent); }
+    .weekly-card { background: linear-gradient(135deg, #fff7ed, #eff6ff); border:1px solid #fdba74; border-radius:18px; padding:18px 20px; margin-bottom:22px; }
+    .weekly-card h2 { margin:0 0 8px; font-size:18px; }
+    .weekly-meta { font-size:12.5px; color:var(--ink-muted); margin-bottom:10px; }
+    .weekly-item { margin:10px 0; padding-left:12px; border-left:3px solid #fb923c; font-size:13.5px; line-height:1.55; }
+    .state-table { width:100%; border-collapse:collapse; font-size:13px; }
+    .state-table th, .state-table td { border-bottom:1px solid var(--border); padding:8px 6px; text-align:left; vertical-align:top; }
+    .missing { color:#b45309; font-style:italic; }
+
   </style>
 </head>
 <body data-theme="light" data-accent="cobalt">
@@ -654,6 +671,8 @@
 
       <div class="nav-group">
         <div class="nav-label">延伸</div>
+        <button class="nav-btn" data-view="weekly"><span>每周观察</span></button>
+        <button class="nav-btn" data-view="topics"><span>社会主题</span></button>
         <button class="nav-btn" data-view="localread"><span>社会研究与长文</span></button>
         <button class="nav-btn" data-view="timelines"><span>专题时间线</span></button>
         <button class="nav-btn" data-view="communities"><span>社区</span></button>
@@ -740,7 +759,8 @@
       health: null,
       view: "overview",
       query: "",
-      regionFilter: "全部"
+      regionFilter: "全部",
+      topicId: "housing"
     };
 
     const COVER_PALETTES = {
@@ -914,6 +934,98 @@
         </svg>`;
     }
 
+        function contentFormPill(a) {
+      const form = a.content_form || ((a.tags || []).includes("摘要") ? "摘要" : (a.kind === "data_brief" ? "全文" : (a.kind === "dossier" ? "站内专题" : "")));
+      if (form === "摘要") return '<span class="form-pill summary">摘要</span>';
+      if (form === "全文") return '<span class="form-pill full">全文</span>';
+      if (form === "站内专题") return '<span class="form-pill dossier">站内专题</span>';
+      return '';
+    }
+
+    function socialRankedArticles(limit = 8, techCap = 2) {
+      const arts = (state.snapshot.articles || []).slice();
+      const preferred = ['demographics', 'finance', 'fiscal', 'states', 'energy', 'institutions', 'defense'];
+      arts.sort((a, b) => {
+        const ap = preferred.indexOf(a.pillar_id); const bp = preferred.indexOf(b.pillar_id);
+        const av = ap === -1 ? 50 : ap; const bv = bp === -1 ? 50 : bp;
+        if (av !== bv) return av - bv;
+        const ak = a.kind === 'data_brief' ? 0 : a.kind === 'dossier' ? 1 : 2;
+        const bk = b.kind === 'data_brief' ? 0 : b.kind === 'dossier' ? 1 : 2;
+        if (ak !== bk) return ak - bk;
+        return String(b.published_at || '').localeCompare(String(a.published_at || ''));
+      });
+      const out = [];
+      let tech = 0;
+      for (const a of arts) {
+        if (a.pillar_id === 'tech') {
+          if (tech >= techCap) continue;
+          tech += 1;
+        }
+        out.push(a);
+        if (out.length >= limit) break;
+      }
+      return out;
+    }
+
+    function renderWeeklyObservation() {
+      const w = state.snapshot.weekly_observation;
+      if (!w) return '<div class="empty">每周观察尚未生成。</div>';
+      const items = (w.changes || []).map((c, i) => (
+        '<div class="weekly-item"><b>' + (i + 1) + '. ' + esc(c.title_zh || '') + '</b><div>' + esc(c.detail_zh || '') + '</div></div>'
+      )).join('');
+      return (
+        '<div class="page-header">' +
+          '<h1 class="page-title">每周观察</h1>' +
+          '<p class="page-desc">用站内已存报告与指标串起本周五条变化；不含臆造数字。</p>' +
+        '</div>' +
+        '<div class="weekly-card">' +
+          '<h2>' + esc(w.title || '本周美国社会观察') + '</h2>' +
+          '<div class="weekly-meta">覆盖周次 ' + esc(w.week_start || '') + ' 至 ' + esc(w.week_end || '') + ' · 生成 ' + esc(w.generated_at || '') + '</div>' +
+          (items || '<div class="muted">暂无变化条目</div>') +
+        '</div>'
+      );
+    }
+
+    function renderTopics() {
+      const topics = state.snapshot.topics || [];
+      if (!topics.length) return '<div class="empty">主题页尚未生成。</div>';
+      const current = topics.find(t => t.id === state.topicId) || topics[0];
+      state.topicId = current.id;
+      const chips = topics.map(t => (
+        '<button class="topic-chip ' + (t.id === current.id ? 'active' : '') + '" data-topic="' + esc(t.id) + '">' + esc(t.name_zh) + '</button>'
+      )).join('');
+      const inds = (current.indicators || []);
+      const arts = (current.articles || []).slice(0, 12);
+      const tls = (current.timelines || []);
+      const stateRows = (current.state_comparison || []);
+      const tableHead = stateRows[0]
+        ? ('<tr><th>州</th>' + stateRows[0].cells.map(c => '<th>' + esc(c.label) + '</th>').join('') + '</tr>')
+        : '';
+      const tableBody = stateRows.map(s => (
+        '<tr>' +
+          '<td><b>' + esc(s.name_zh) + '</b> <span class="muted">' + esc(s.code) + '</span></td>' +
+          s.cells.map(c => '<td class="' + (c.missing ? 'missing' : '') + '">' + esc(String(c.value)) + '</td>').join('') +
+        '</tr>'
+      )).join('');
+      return (
+        '<div class="page-header">' +
+          '<h1 class="page-title">社会主题 · ' + esc(current.name_zh) + '</h1>' +
+          '<p class="page-desc">' + esc(current.desc || '') + ' 长文、时间线与州对照放在同一页；缺字段会标明暂缺。</p>' +
+        '</div>' +
+        '<div class="topic-chip-row">' + chips + '</div>' +
+        (inds.length ? renderIndicatorCards(inds) : '') +
+        '<div class="section-heading"><span>相关时间线</span></div>' +
+        (tls.length ? tls.map(tl => '<div class="card" style="margin-bottom:12px"><h3 class="card-title">' + esc(tl.title) + '</h3><p class="card-sub">' + esc(tl.summary || '') + '</p>' + ((tl.nodes || []).length ? '<ul style="margin:8px 0 0 18px;font-size:13px;line-height:1.7">' + tl.nodes.map(n => '<li><b>' + esc(n.event_date) + '</b> ' + esc(n.title) + '</li>').join('') + '</ul>' : '') + '</div>').join('') : '<div class="card muted" style="margin-bottom:12px">暂无相关时间线</div>') +
+        (inds.length ? '' : '<p class="muted" style="font-size:13px">本主题暂无站内指标。</p>') +
+        '<div class="section-heading"><span>主题长文与动态</span></div>' +
+        '<div class="article-grid">' + (arts.map(articleCardHTML).join('') || '<div class="empty">暂无匹配条目</div>') + '</div>' +
+        '<div class="section-heading"><span>12 州对照（住房 / 税制 / 人口）</span></div>' +
+        '<div class="card"><div class="table-wrap"><table class="state-table"><thead>' + tableHead + '</thead><tbody>' + tableBody + '</tbody></table></div>' +
+          '<p class="muted" style="margin-top:10px;font-size:12.5px">说明：州表只展示库内已有字段；住房等专项若无单独字段，会显示“暂缺”，不会编造。</p>' +
+        '</div>'
+      );
+    }
+
     function articleCardHTML(a) {
       const pillar = state.snapshot.pillars.find(p => p.id === a.pillar_id);
       const kindLabel = a.kind === "live_rss" ? "实时抓取" : "专题档案";
@@ -927,6 +1039,7 @@
               <span class="chip accent">${esc(a.published_at)}</span>
               <span class="chip">${esc(a.source_name)}</span>
               <span class="chip">${a.read_minutes || 3} 分钟</span>
+              ${contentFormPill(a)}
             </div>
           </div>
         </article>`;
@@ -1041,40 +1154,62 @@
         </div>`;
     }
 
-    function renderOverview() {
-      const topIds = ["sp500", "ust_10y", "kalshi_jan27", "fed_target", "ndaa_fy27", "us_gross_debt", "mortgage_30y", "dc_risk_gw"];
+        function renderOverview() {
+      const topIds = ['mortgage_30y', 'unemp_nov26', 'us_pop_growth', 'fed_target', 'hy_oas', 'us_gross_debt', 'sp500', 'ndaa_fy27'];
       const topInds = topIds.map(id => state.snapshot.market_indicators.find(x => x.id === id)).filter(Boolean);
-      const dossiers = state.snapshot.articles.filter(a => a.kind === "dossier").slice(0, 6);
-      return `
-        <div class="page-header">
-          <h1 class="page-title">总览</h1>
-          <p class="page-desc">2026 年 12 月 17 日基准 · 8 个结构维度 · ${state.snapshot.articles.length} 篇本地全文与实时动态</p>
-        </div>
-        ${renderIndicatorCards(topInds)}
-        <div class="viz-grid">
-          <div class="card">
-            <h3 class="card-title">美债收益率曲线</h3>
-            <p class="card-sub">2026-12-15 公开报价（StreetStats），10Y–2Y 利差 +15bp</p>
-            ${yieldCurveSVG(state.snapshot.market_indicators)}
-          </div>
-          <div class="card">
-            <h3 class="card-title">美联储利率路径与市场定价</h3>
-            <p class="card-sub">当前区间、Kalshi 隐含中枢与 2027/2028 点阵图对照</p>
-            ${fedRateBarsSVG()}
-          </div>
-        </div>
-        <div class="section-heading"><span>8 个观察维度</span></div>
-        <div class="pillar-grid">
-          ${state.snapshot.pillars.map(p => `
-            <div class="pillar-card" data-jump="${esc(p.id)}">
-              <div style="font-weight:680;font-size:15.5px;margin-bottom:6px">
-                <span class="pillar-dot" style="background:${p.accent_color}"></span>${esc(p.short_name)}
-              </div>
-              <div style="font-size:13px;color:var(--ink-secondary);line-height:1.55">${esc(p.summary)}</div>
-            </div>`).join("")}
-        </div>
-        <div class="section-heading"><span>近期专题档案</span></div>
-        <div class="article-grid">${dossiers.map(articleCardHTML).join("")}</div>`;
+      const techCap = (state.snapshot.social_focus && state.snapshot.social_focus.homepage_tech_cap) || 2;
+      const featured = socialRankedArticles(8, techCap);
+      const w = state.snapshot.weekly_observation;
+      const topics = state.snapshot.topics || [];
+      const techCount = (state.snapshot.articles || []).filter(a => a.pillar_id === 'tech').length;
+      const weeklyTeaser = w ? (
+        '<div class="weekly-card">' +
+          '<h2>' + esc(w.title || '本周美国社会观察') + '</h2>' +
+          '<div class="weekly-meta">覆盖 ' + esc(w.week_start || '') + ' 至 ' + esc(w.week_end || '') + ' · 生成 ' + esc(w.generated_at || '') + '</div>' +
+          (w.changes || []).slice(0, 3).map((c, i) => '<div class="weekly-item"><b>' + (i + 1) + '. ' + esc(c.title_zh || '') + '</b></div>').join('') +
+          '<div style="margin-top:10px"><button class="topic-chip" data-view-jump="weekly">阅读完整五条变化</button></div>' +
+        '</div>'
+      ) : '';
+      const topicChips = topics.length ? (
+        '<div class="section-heading"><span>社会主题入口</span></div>' +
+        '<div class="topic-chip-row">' +
+          topics.map(t => '<button class="topic-chip" data-topic-jump="' + esc(t.id) + '">' + esc(t.name_zh) + ' · ' + ((t.articles || []).length) + '</button>').join('') +
+        '</div>'
+      ) : '';
+      return (
+        '<div class="page-header">' +
+          '<h1 class="page-title">总览</h1>' +
+          '<p class="page-desc">重心回到住房、移民、医疗、教育、就业与福利 · ' + state.snapshot.articles.length + ' 篇（其中科技 ' + techCount + ' 篇，首页科技展示上限 ' + techCap + '）</p>' +
+        '</div>' +
+        weeklyTeaser +
+        renderIndicatorCards(topInds) +
+        topicChips +
+        '<div class="viz-grid">' +
+          '<div class="card">' +
+            '<h3 class="card-title">美债收益率曲线</h3>' +
+            '<p class="card-sub">公开报价快照，用于对照住房与信贷成本</p>' +
+            yieldCurveSVG(state.snapshot.market_indicators) +
+          '</div>' +
+          '<div class="card">' +
+            '<h3 class="card-title">美联储利率路径与市场定价</h3>' +
+            '<p class="card-sub">当前区间、Kalshi 隐含中枢与点阵图对照</p>' +
+            fedRateBarsSVG() +
+          '</div>' +
+        '</div>' +
+        '<div class="section-heading"><span>8 个观察维度</span></div>' +
+        '<div class="pillar-grid">' +
+          state.snapshot.pillars.map(p => (
+            '<div class="pillar-card" data-jump="' + esc(p.id) + '">' +
+              '<div style="font-weight:680;font-size:15.5px;margin-bottom:6px">' +
+                '<span class="pillar-dot" style="background:' + p.accent_color + '"></span>' + esc(p.short_name) +
+              '</div>' +
+              '<div style="font-size:13px;color:var(--ink-secondary);line-height:1.55">' + esc(p.summary) + '</div>' +
+            '</div>'
+          )).join('') +
+        '</div>' +
+        '<div class="section-heading"><span>社会优先 · 近期可读</span></div>' +
+        '<div class="article-grid">' + featured.map(articleCardHTML).join('') + '</div>'
+      );
     }
 
     function renderPillar(pid) {
@@ -1198,7 +1333,7 @@
       return `
         <div class="page-header">
           <h1 class="page-title">运行状态</h1>
-          <p class="page-desc">最近更新：${esc(h.generated_at)} · 批次 ${esc(s.run_id || "baseline")} · 版本 ${esc(h.version || "unified-v2.0")}</p>
+          <p class="page-desc">最近更新：${esc(h.generated_at)} · 批次 ${esc(s.run_id || "baseline")} · 版本 ${esc(h.version || "unified-v2.1-social")}</p>
         </div>
         <div class="kpi-grid">
           <div class="card"><div class="kpi-label">文章总数（零重复）</div><div class="kpi-val">${c.articles}</div><div class="kpi-delta">${c.dossiers} 专题 · ${c.live_rss} 实时 · ${c.wave_import || 0} 增量</div></div>
@@ -1227,10 +1362,15 @@
       const metricsHTML = (a.metrics || []).length
         ? `<div class="chip-row" style="margin:12px 0 18px">${a.metrics.map(m => `<span class="chip accent">${esc(m)}</span>`).join("")}</div>`
         : "";
+      const formLabel = a.content_form || ((a.tags || []).includes("摘要") ? "摘要" : "");
+      const formNote = formLabel === "摘要"
+        ? "本页展示的是摘要，不是全文。"
+        : (formLabel === "全文" ? "正文保存在本站，可直接阅读。" : "正文保存在本站。");
       document.getElementById("modal-body").innerHTML = `
         <h2 style="margin:0 0 8px;font-size:23px;line-height:1.35">${esc(a.title)}</h2>
         ${a.subtitle ? `<p style="margin:0 0 10px;color:var(--ink-secondary);font-size:15px">${esc(a.subtitle)}</p>` : ""}
-        <div class="muted" style="font-size:13px;margin-bottom:10px">${esc(a.source_name)} · ${esc(a.published_at)} · 正文保存在本站</div>
+        <div class="muted" style="font-size:13px;margin-bottom:10px">${esc(a.source_name)} · ${esc(a.published_at)} · ${formNote} ${contentFormPill(a)}</div>
+        ${a.guide_zh ? `<div class="guide-box"><b>中文导读</b>\n${esc(a.guide_zh)}</div>` : ""}
         ${a.key_takeaway ? `<div class="takeaway-box"><b>核心判断：</b>${esc(a.key_takeaway)}</div>` : ""}
         ${metricsHTML}
         <div class="modal-text">${esc(a.full_text)}</div>
@@ -1252,6 +1392,7 @@
               <span class="chip">${esc(a.source_name)}</span>
               <span class="chip">${Math.max(1, Math.round((a.full_text || "").length / 900))} 分钟</span>
               <span class="chip">${(a.full_text || "").length} 字</span>
+              ${contentFormPill(a)}
             </div>
           </div>
         </article>`).join("");
@@ -1269,6 +1410,8 @@
       const el = document.getElementById("content");
       if (state.query.trim()) el.innerHTML = renderSearchResults();
       else if (state.view === "overview") el.innerHTML = renderOverview();
+      else if (state.view === "weekly") el.innerHTML = renderWeeklyObservation();
+      else if (state.view === "topics") el.innerHTML = renderTopics();
       else if (state.view === "localread") el.innerHTML = renderLocalReads();
       else if (state.view === "timelines") el.innerHTML = renderTimelines();
       else if (state.view === "communities") el.innerHTML = renderCommunities();
@@ -1289,6 +1432,15 @@
           try { await navigator.clipboard.writeText(btn.dataset.copyUrl); showToast("已复制链接"); }
           catch (_) { showToast(btn.dataset.copyUrl); }
         };
+      });
+      el.querySelectorAll("[data-topic]").forEach(btn => {
+        btn.onclick = () => { state.topicId = btn.dataset.topic; state.view = "topics"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+      });
+      el.querySelectorAll("[data-topic-jump]").forEach(btn => {
+        btn.onclick = () => { state.topicId = btn.dataset.topicJump; state.view = "topics"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
+      });
+      el.querySelectorAll("[data-view-jump]").forEach(btn => {
+        btn.onclick = () => { state.view = btn.dataset.viewJump; render(); window.scrollTo({ top: 0, behavior: "smooth" }); };
       });
     }
 
