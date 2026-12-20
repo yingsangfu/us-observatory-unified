@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T15:08:31Z",
+  "generated_at": "2026-12-20T15:25:29Z",
   "version": "unified-v2.1-social",
-  "run_id": "run_20261220T150831Z",
+  "run_id": "run_20261220T152338Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 157,
-      "tech": 55,
+      "total": 158,
+      "tech": 56,
       "non_tech": 102,
-      "summary_labeled": 86,
+      "summary_labeled": 87,
       "fulltext_labeled": 38
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-14",
     "week_end": "2026-12-20",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-20T15:08:31Z",
+    "generated_at": "2026-12-20T15:25:29Z",
     "changes": [
       {
         "theme": "住房",
@@ -2549,7 +2549,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-17)",
       "as_of": "2026-12-17",
       "source_name": "FRED BAMLH0A0HYM2",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
       "status": "verified",
       "sparkline_json": "[3.28, 3.41, 3.56, 3.74, 3.91]"
     },
@@ -2654,7 +2654,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-16)",
       "as_of": "2026-12-16",
       "source_name": "FRED WALCL",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
       "status": "verified",
       "sparkline_json": "[6.92, 6.86, 6.81, 6.77, 6.743]"
     },
@@ -7226,6 +7226,34 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-20T15:06:06Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月20日发布的一条综合资讯内容。标题或摘要中出现的数字：50977377。本站暂未撰写该条的详细中文说明。（原文标题：Show HN: Open list of 51 direct cancellation links and refund dispute scripts）\n依据：Hacker News，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_ef6df3da0514",
+      "pillar_id": "tech",
+      "canonical_url": "https://asciipr0n.com/bonnie/art.html",
+      "title": "You Can Tell",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://asciipr0n.com/bonnie/art.html",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 134,
+      "summary": "Article URL: https://asciipr0n.com/bonnie/art.html Comments URL: https://news.ycombinator.com/item?id=50977413 Points: 3 # Comments: 1",
+      "key_takeaway": "",
+      "full_text": "Article URL: https://asciipr0n.com/bonnie/art.html Comments URL: https://news.ycombinator.com/item?id=50977413 Points: 3 # Comments: 1",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-20T15:25:14Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月20日发布的一条综合资讯内容。标题或摘要中出现的数字：50977413。本站暂未撰写该条的详细中文说明。（原文标题：You Can Tell）\n依据：Hacker News，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
