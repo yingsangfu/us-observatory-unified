@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T03:55:57Z",
+  "generated_at": "2026-12-21T14:14:41Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261221T035450Z",
+  "run_id": "run_20261221T141300Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 167,
-      "tech": 64,
-      "non_tech": 103,
-      "summary_labeled": 96,
+      "total": 171,
+      "tech": 67,
+      "non_tech": 104,
+      "summary_labeled": 100,
       "fulltext_labeled": 38
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-21T03:55:57Z",
+    "generated_at": "2026-12-21T14:14:41Z",
     "changes": [
       {
         "theme": "住房",
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-21T03:55:57Z",
+    "generated_at": "2026-12-21T14:14:41Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2469,7 +2469,7 @@
         "category": "credit",
         "pillar_id": "finance",
         "source_name": "FRED BAMLH0A0HYM2",
-        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+        "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
         "sparkline": [
           3.28,
           3.41,
@@ -3878,7 +3878,7 @@
             "category": "credit",
             "pillar_id": "finance",
             "source_name": "FRED BAMLH0A0HYM2",
-            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
             "sparkline": [
               3.28,
               3.41,
@@ -4563,7 +4563,7 @@
             "category": "credit",
             "pillar_id": "finance",
             "source_name": "FRED BAMLH0A0HYM2",
-            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
             "sparkline": [
               3.28,
               3.41,
@@ -7182,7 +7182,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-17)",
       "as_of": "2026-12-17",
       "source_name": "FRED BAMLH0A0HYM2",
-      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
+      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
       "status": "verified",
       "sparkline_json": "[3.28, 3.41, 3.56, 3.74, 3.91]"
     },
@@ -10662,6 +10662,34 @@
       "metrics": []
     },
     {
+      "id": "rss_10c224248a0a",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november",
+      "title": "EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 466,
+      "summary": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73% EV market share! This record achievement is thanks to a significant ICE (internal combustion engin",
+      "key_takeaway": "",
+      "full_text": "Thanks to high gas prices and a never-ending wave of new BEVs, electrification is sprinting forward every passing month, with November reaching a new record, 73% EV market share! This record achievement is thanks to a significant ICE (internal combustion engine) vehicle crash. The overall market dropped 23% year over ... [continued] The post EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T14:14:27Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月21日发布的一条综合资讯内容。标题或摘要中出现的数字：73%。本站暂未撰写该条的详细中文说明。（原文标题：EV Share Jumps to 73%(!) and Chinese Startups Shine — China EV Sales Report for November）\n依据：CleanTechnica，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_ac8681e4441d",
       "pillar_id": "demographics",
       "canonical_url": "https://npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
@@ -12733,6 +12761,90 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-21T03:55:50Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月21日发布的一条经济与金融内容。标题或摘要中出现的数字：1638661、50984976。本站暂未撰写该条的详细中文说明。（原文标题：Multiple Bangladeshi banks suspend digital services to address cyberattack risks）\n依据：Hacker News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_a56acb01c7dc",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/21/vurvey-labs-taps-yougovs-vast-market-research-data-to-build-simulated-audiences-that-think-more-like-real-people-do",
+      "title": "Vurvey Labs taps YouGov’s vast market research data to build simulated audiences that think more like real people do",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/21/vurvey-labs-taps-yougovs-vast-market-research-data-to-build-simulated-audiences-that-think-more-like-real-people-do/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 505,
+      "summary": "Vurvey Labs Inc., a startup that’s aiming to build artificial intelligence grounded in real, human experiences, says it will be able to get much closer to that goal after cementing a key partnership with the U.K.-based market research firm YouGov Plc. The coll",
+      "key_takeaway": "",
+      "full_text": "Vurvey Labs Inc., a startup that’s aiming to build artificial intelligence grounded in real, human experiences, says it will be able to get much closer to that goal after cementing a key partnership with the U.K.-based market research firm YouGov Plc. The collaboration will enable Vurvey to create more realistic simulations on behalf of its […] The post Vurvey Labs taps YouGov’s vast market research data to build simulated audiences that think more like real people do appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T14:14:27Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月21日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Vurvey Labs taps YouGov’s vast market research data to build simulated audiences that think more like real people do）\n依据：SiliconANGLE，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_e28c0645ad00",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "title": "Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/nearly-5000-fake-ai-agent-skills-flood.html",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 394,
+      "summary": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the ",
+      "key_takeaway": "",
+      "full_text": "Thousands of fake skills for AI coding agents have flooded skills.sh, a skill directory credited to Vercel, software supply chain security company JFrog said today. The campaign is built to install an information stealer on Windows machines, and it pushed the site's rankings up based on install counts that the researchers say look artificial. A coding agent that installs one of the skills is",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T14:14:27Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月21日发布的一条人工智能内容。标题或摘要中出现的数字：5,000。本站暂未撰写该条的详细中文说明。（原文标题：Nearly 5,000 Fake AI Agent Skills Flood skills.sh Rankings to Spread a Windows Infostealer）\n依据：The Hacker News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_43904163df8b",
+      "pillar_id": "tech",
+      "canonical_url": "https://cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "title": "Brain adapts to robotic 'Third Thumb' almost instantly, study finds",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 198,
+      "summary": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 42 # Comments: 8",
+      "key_takeaway": "",
+      "full_text": "Article URL: https://www.cam.ac.uk/research/news/brain-adapts-to-robotic-third-thumb-almost-instantly-study-finds Comments URL: https://news.ycombinator.com/item?id=50989948 Points: 42 # Comments: 8",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T14:14:27Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月21日发布的一条综合资讯内容。标题或摘要中出现的数字：50989948。本站暂未撰写该条的详细中文说明。（原文标题：Brain adapts to robotic 'Third Thumb' almost instantly, study finds）\n依据：Hacker News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
