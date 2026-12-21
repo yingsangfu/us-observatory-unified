@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T21:06:36Z",
+  "generated_at": "2026-12-21T03:55:57Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261220T210440Z",
+  "run_id": "run_20261221T035450Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,19 +32,19 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 163,
-      "tech": 61,
-      "non_tech": 102,
-      "summary_labeled": 92,
+      "total": 167,
+      "tech": 64,
+      "non_tech": 103,
+      "summary_labeled": 96,
       "fulltext_labeled": 38
     }
   },
   "weekly_observation": {
-    "id": "week_2026-12-14_2026-12-20",
-    "week_start": "2026-12-14",
-    "week_end": "2026-12-20",
+    "id": "week_2026-12-21_2026-12-27",
+    "week_start": "2026-12-21",
+    "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-20T21:06:36Z",
+    "generated_at": "2026-12-21T03:55:57Z",
     "changes": [
       {
         "theme": "住房",
@@ -87,7 +87,7 @@
         "evidence_title": "USDA’s December 2026 Proposed Rule to Update Nutrition Standards for Child Nutrition Programs"
       }
     ],
-    "body_zh": "覆盖周次：2026-12-14 至 2026-12-20。\n以下五条均依据本站已保存的指标、专题和国会研究服务处报告。有站内可比数据的写明变化；没有的注明暂无上周可比记录。\n\n1. 【住房】30 年期房贷利率仍在 7% 以上，一周内小幅回落：站内指标「30 年固定房贷利率」为 7.23%（房地美 PMMS，2026年12月10日），备注为「去年同期 6.22% (+101bp)」。站内 12 月 17 日专题记录 Mortgage Research Center 口径的 30 年期常规固定房贷均值为 7.095%，较一周前下降 13 个基点，去年同期约 6.22%。两处来源口径不同，但都显示利率比去年同期高约一个百分点，较一周前略有回落。\n\n2. 【就业】11 月失业率降至 4.0%：站内指标「11 月失业率 (U-3)」为 4.0%（BLS Table A，2026年12月10日），备注为「较 10 月 4.1% 微降 | 参与率 61.8%」。站内就业专题同时记录，康卡斯特宣布自 12 月 31 日起在四个州裁减 994 个岗位，说明总量失业率下降的同时仍有结构性裁员。\n\n3. 【人口与移民】2026 年全美人口仅增约 50.8 万，国际净移民降至历史低位：站内指标「2026 全美人口增量」为 +508k（Census / Business Insider，2026年12月17日），备注为「国际净移民创历史低位」。站内 Census 解读记录，加利福尼亚州 2026 年净国际移民为 -59,737 人。站内没有保存上一年的人口增量数值，因此这里只说明当前记录所显示的放缓。\n\n4. 【福利】儿童福利：2025 财年约 17.5 万名儿童和青少年进入寄养：依据站内保存的国会研究服务处报告《儿童福利：目标、联邦项目与资金》（原文 Child Welfare: Purposes, Federal Programs, and Funding，2026年12月18日 更新）：2024 财年儿童保护机构筛查了涉及 770 万名儿童的虐待或忽视指控；2025 财年约 17.5 万名儿童和青少年进入寄养，进入寄养的相关情形中，忽视占 55%，照料者药物滥用占 29%。站内没有该报告的上一版本，暂无可比的上周记录。\n\n5. 【福利】儿童营养项目：农业部 12 月 4 日提出更新学校餐营养标准：依据站内保存的国会研究服务处简报（2026年12月18日）：美国农业部 2026 年 12 月 4 日发布拟议规则，拟让全国学校午餐、早餐等儿童营养项目的营养标准与最新版《美国人膳食指南》对齐；评论期为 60 天，部分政策拟从 2027–2028 学年开始。规则尚在征求意见阶段，站内暂无上周可比记录。"
+    "body_zh": "覆盖周次：2026-12-21 至 2026-12-27。\n以下五条均依据本站已保存的指标、专题和国会研究服务处报告。有站内可比数据的写明变化；没有的注明暂无上周可比记录。\n\n1. 【住房】30 年期房贷利率仍在 7% 以上，一周内小幅回落：站内指标「30 年固定房贷利率」为 7.23%（房地美 PMMS，2026年12月10日），备注为「去年同期 6.22% (+101bp)」。站内 12 月 17 日专题记录 Mortgage Research Center 口径的 30 年期常规固定房贷均值为 7.095%，较一周前下降 13 个基点，去年同期约 6.22%。两处来源口径不同，但都显示利率比去年同期高约一个百分点，较一周前略有回落。\n\n2. 【就业】11 月失业率降至 4.0%：站内指标「11 月失业率 (U-3)」为 4.0%（BLS Table A，2026年12月10日），备注为「较 10 月 4.1% 微降 | 参与率 61.8%」。站内就业专题同时记录，康卡斯特宣布自 12 月 31 日起在四个州裁减 994 个岗位，说明总量失业率下降的同时仍有结构性裁员。\n\n3. 【人口与移民】2026 年全美人口仅增约 50.8 万，国际净移民降至历史低位：站内指标「2026 全美人口增量」为 +508k（Census / Business Insider，2026年12月17日），备注为「国际净移民创历史低位」。站内 Census 解读记录，加利福尼亚州 2026 年净国际移民为 -59,737 人。站内没有保存上一年的人口增量数值，因此这里只说明当前记录所显示的放缓。\n\n4. 【福利】儿童福利：2025 财年约 17.5 万名儿童和青少年进入寄养：依据站内保存的国会研究服务处报告《儿童福利：目标、联邦项目与资金》（原文 Child Welfare: Purposes, Federal Programs, and Funding，2026年12月18日 更新）：2024 财年儿童保护机构筛查了涉及 770 万名儿童的虐待或忽视指控；2025 财年约 17.5 万名儿童和青少年进入寄养，进入寄养的相关情形中，忽视占 55%，照料者药物滥用占 29%。站内没有该报告的上一版本，暂无可比的上周记录。\n\n5. 【福利】儿童营养项目：农业部 12 月 4 日提出更新学校餐营养标准：依据站内保存的国会研究服务处简报（2026年12月18日）：美国农业部 2026 年 12 月 4 日发布拟议规则，拟让全国学校午餐、早餐等儿童营养项目的营养标准与最新版《美国人膳食指南》对齐；评论期为 60 天，部分政策拟从 2027–2028 学年开始。规则尚在征求意见阶段，站内暂无上周可比记录。"
   },
   "topics": [
     {
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-20T21:06:36Z",
+    "generated_at": "2026-12-21T03:55:57Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2469,7 +2469,7 @@
         "category": "credit",
         "pillar_id": "finance",
         "source_name": "FRED BAMLH0A0HYM2",
-        "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
         "sparkline": [
           3.28,
           3.41,
@@ -3878,7 +3878,7 @@
             "category": "credit",
             "pillar_id": "finance",
             "source_name": "FRED BAMLH0A0HYM2",
-            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
             "sparkline": [
               3.28,
               3.41,
@@ -4563,7 +4563,7 @@
             "category": "credit",
             "pillar_id": "finance",
             "source_name": "FRED BAMLH0A0HYM2",
-            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
             "sparkline": [
               3.28,
               3.41,
@@ -7182,7 +7182,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-17)",
       "as_of": "2026-12-17",
       "source_name": "FRED BAMLH0A0HYM2",
-      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
       "sparkline_json": "[3.28, 3.41, 3.56, 3.74, 3.91]"
     },
@@ -10418,6 +10418,34 @@
       "metrics": []
     },
     {
+      "id": "rss_518854d3c12d",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice",
+      "title": "The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/20/the-2027-nissan-rogue-hybrid-brings-the-serial-hybrid-to-america-good-choice/",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 409,
+      "summary": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I’ll share my driving impressions below. ",
+      "key_takeaway": "",
+      "full_text": "I’ve been hearing about the Nissan e-POWER for close to 10 years, so when Nissan finally brought this e-POWER hybrid tech to the US in the 2027 Rogue Hybrid, I wanted to see it for myself. I recently test drove it, and I’ll share my driving impressions below. First, I’ll ... [continued] The post The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice? appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T03:55:49Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月20日发布的一条综合资讯内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：The 2027 Nissan Rogue Hybrid Brings The Serial Hybrid To America. Good Choice?）\n依据：CleanTechnica，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_18c16fb09342",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth",
@@ -12036,6 +12064,34 @@
       "metrics": []
     },
     {
+      "id": "rss_86a27474066a",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout",
+      "title": "Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/20/report-open-ai-lenders-demanding-shorter-repayment-periods-stricter-terms-to-fund-its-ai-infrastructure-buildout/",
+      "published_at": "Sun, 20 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 506,
+      "summary": "OpenAI Group PBC is reportedly having a much tougher time with lenders as it seeks further capital to fuel its ambitious artificial intelligence infrastructure bailout, with credit providers asking for stronger protections to front up any more cash. Among othe",
+      "key_takeaway": "",
+      "full_text": "OpenAI Group PBC is reportedly having a much tougher time with lenders as it seeks further capital to fuel its ambitious artificial intelligence infrastructure bailout, with credit providers asking for stronger protections to front up any more cash. Among other things, lenders want shorter repayment periods and more stringent rules regarding the settlement of any […] The post Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T03:55:49Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月20日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Report: Open AI lenders demanding shorter repayment periods, stricter terms to provide funding）\n依据：SiliconANGLE，2026年12月20日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_5a93a4e957c8",
       "pillar_id": "tech",
       "canonical_url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright",
@@ -12626,6 +12682,62 @@
       "tags": [
         "Hacker News",
         "RSS"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_b5bc40303c4e",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 9,
+      "word_count": 4360,
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "key_takeaway": "",
+      "full_text": "In India, astrology apps have overtaken dating apps, with a boost from AI Jagmeet Singh 5:00 PM PST · December 20, 2026 Astrology apps are having a breakout year in India, surpassing dating apps in downloads for the first time as digital fortune-telling becomes another avenue for artificial intelligence to enter consumers’ everyday lives.\n\nBetween January and November, astrology apps racked up more than 190 million downloads in India, up over 100% year over year, per a report by market intelligence firm Sensor Tower. Dating app downloads, meanwhile, fell 15% to 171 million, with astrology apps pulling ahead for the first time in June, according to additional data Sensor Tower shared with TechCrunch.\n\nAstrology has had a presence in India for ages, promising answers to questions about when people might get married, what their careers might look like, or what the future might hold. Over the past several years, companies including Astrotalk and AstroSage have made it possible to get such advice through chats and calls on their apps. Now, much like other consumer apps, astrology apps are increasingly embracing AI to offer more personalized readings and deliver them faster.\n\nHalf of India’s 10 most downloaded astrology apps this year were launched in 2025 or later, Sensor Tower said. Moreover, two AI-powered apps, Astro99 and Reva , alone accounted for more than 50% of the growth in astrology app downloads in India in Q3.\n\nAstro99, which shifted its focus to AI last year, was India’s fourth most popular astrology app by monthly active users in the first 11 months of this year, per Sensor Tower. Reva, an AI astrologer launched this year by Mohalla Tech, the startup behind Indian social network ShareChat, came in ninth. Astrotalk and AstroSage still held the top two spots.\n\nThe rise of these AI-powered apps does not appear to have come at the expense of established players, at least so far. Sensor Tower vice president of insights and press Seema Shah told TechCrunch that Astrotalk, AstroSage, Astroyogi , and InstaAstro collectively saw their monthly active users grow 10% year over year in the first 11 months of this year. Sensor Tower also found that no more than about 11% of users of either Astro99 or Reva also used any one of the four established apps.\n\n“AI-powered astrology apps are contributing to broader audience growth in the category, rather than simply redistributing existing active users,” Shah said.\n\nIndia already dominates the global market for astrology apps by downloads, accounting for 67% of the worldwide total in the first 11 months of this year. The crossover with dating apps also appears to be largely an Indian phenomenon, with Shah telling TechCrunch that the firm had not seen a similar trend in other major markets, including the U.S., U.K., Germany, and Japan.\n\nAstrology apps, for at least some Indians, are as much about finding reassurance as they are about predicting the future. Users have reportedly turned to these apps to cope with relationship troubles , uncertainty about their careers, and even loneliness .\n\nHowever, the business of offering advice on such deeply personal matters has also raised questions about user privacy and content moderation. Last year, Indian outlet Moneycontrol reported that a proposed investment of around $100 million in Astrotalk fell through, citing concerns over sexually explicit content flagged during due diligence as well as differences over valuation. Astrotalk disputed the report. The startup has since reached a $1 billion valuation through an employee stock buyback in August.\n\nWhile astrology apps are finding a growing audience in India, dating apps are looking for new ways to stay relevant in their market. This week, Tinder launched Tinder Events in India in partnership with event discovery platform District to help singles meet in person. The move comes as some users, particularly younger ones, are turning away from mainstream dating apps in favor of niche platforms or meeting people offline.\n\nNonetheless, dating apps are still making more money in India. Their net in-app purchase revenue grew 15% year over year to $40 million in the first 11 months of this year, per Sensor Tower data shared with TechCrunch. Astrology apps, by comparison, saw their net in-app purchase revenue fall from $881,000 to $544,000 over the same period.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T03:55:49Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月21日发布的一条人工智能内容。标题或摘要中出现的数字：100%、15%。本站暂未撰写该条的详细中文说明。（原文标题：In India, astrology apps have overtaken dating apps, with a boost from AI）\n依据：TechCrunch，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_9a731f6aa1b9",
+      "pillar_id": "tech",
+      "canonical_url": "https://tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "title": "Multiple Bangladeshi banks suspend digital services to address cyberattack risks",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 5,
+      "word_count": 2269,
+      "summary": "Article URL: https://www.tbsnews.net/economy/banking/multiple-banks-suspend-digital-services-address-cyberattack-risks-1638661 Comments URL: https://news.ycombinator.com/item?id=50984976 Points: 12 # Comments: 3",
+      "key_takeaway": "",
+      "full_text": "Collage: TBS Several banks in Bangladesh have temporarily suspended or restricted their digital banking services as a precaution against potential cyberattacks, disrupting online payments and other financial transactions.\n\nThe banks taking precautionary measures include Sonali Bank, Agrani Bank, Rupali Bank, Bangladesh Development Bank (BDBL), City Bank, United Commercial Bank (UCB), Prime Bank, Dutch-Bangla Bank, Eastern Bank, BRAC Bank and Bank Asia.\n\nBanks had already heightened their cybersecurity vigilance amid reports of attacks around the world. Despite the precautionary measures, at least one bank has reported the unauthorised withdrawal of money from a customer's account.\n\nOn 17 December, Sonali Bank issued a directive announcing the temporary suspension of all online payment-related services, including Real Time Gross Settlement (RTGS), Bangladesh Automated Clearing House (BACH), Bangladesh Electronic Funds Transfer Network (BEFTN), Retail Payment System (RPS) and Smart Payment Gateway (SPG).\n\nHowever, the bank's Core Banking System (CBS), Active Directory and internal corporate email services were to remain operational.\n\nThe directive instructed relevant officials and departments to take necessary precautions in handling payment transactions and related activities.\n\nSonali Bank Managing Director Shawkat Ali said that although several banks had experienced cybersecurity-related problems, Sonali Bank had remained unaffected so far.\n\nHe said some internet banking services had been temporarily restricted to minimise the risk of potential attacks and were being gradually restored.\n\nThe bank's CBS remained fully operational, and it had suffered no financial losses, while customers' deposits remained safe, he added.\n\nDescribing the situation as fully under control, he said there was no reason for customers to panic.\n\nAgrani Bank, in a directive sent to other banks, requested that stop-payment instructions be applied to all regular-value cheques drawn on the bank and presented for clearing on 20 December.\n\nRupali Bank said in a notice that it was temporarily restricting transactions through its Rupali e-Banking app in response to recent cybersecurity risks in the banking sector and to protect customers' financial transactions.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T03:55:50Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月21日发布的一条经济与金融内容。标题或摘要中出现的数字：1638661、50984976。本站暂未撰写该条的详细中文说明。（原文标题：Multiple Bangladeshi banks suspend digital services to address cyberattack risks）\n依据：Hacker News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
       ],
       "metrics": []
     },
