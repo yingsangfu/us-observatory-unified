@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T14:14:41Z",
+  "generated_at": "2026-12-21T22:22:42Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261221T141300Z",
+  "run_id": "run_20261221T222234Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 171,
-      "tech": 67,
-      "non_tech": 104,
-      "summary_labeled": 100,
+      "total": 181,
+      "tech": 71,
+      "non_tech": 110,
+      "summary_labeled": 110,
       "fulltext_labeled": 38
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-21T14:14:41Z",
+    "generated_at": "2026-12-21T22:22:42Z",
     "changes": [
       {
         "theme": "住房",
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-21T14:14:41Z",
+    "generated_at": "2026-12-21T22:22:42Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2460,16 +2460,16 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.71%",
-        "value_num": 3.71,
+        "value_text": "3.65%",
+        "value_num": 3.65,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-17)",
-        "as_of": "2026-12-17",
+        "delta_text": "FRED 实时 CSV (2026-12-18)",
+        "as_of": "2026-12-18",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
         "source_name": "FRED BAMLH0A0HYM2",
-        "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+        "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
         "sparkline": [
           3.28,
           3.41,
@@ -2487,7 +2487,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.71%（2026-12-17）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.65%（2026-12-18）"
       },
       {
         "id": "net_interest",
@@ -2638,9 +2638,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.71%",
-                "delta_text": "FRED 实时 CSV (2026-12-17)",
-                "as_of": "2026-12-17",
+                "value_text": "3.65%",
+                "delta_text": "FRED 实时 CSV (2026-12-18)",
+                "as_of": "2026-12-18",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2745,9 +2745,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.71%",
-                "delta_text": "FRED 实时 CSV (2026-12-17)",
-                "as_of": "2026-12-17",
+                "value_text": "3.65%",
+                "delta_text": "FRED 实时 CSV (2026-12-18)",
+                "as_of": "2026-12-18",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3366,14 +3366,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.71,
-              "value_text": "3.71%",
-              "as_of": "2026-12-17",
+              "value": 3.65,
+              "value_text": "3.65%",
+              "as_of": "2026-12-18",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-17)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.71%（2026-12-17，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-17)。"
+            "delta_text": "FRED 实时 CSV (2026-12-18)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.65%（2026-12-18，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-18)。"
           },
           {
             "id": "vix_history",
@@ -3727,7 +3727,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.71%（2026-12-17）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.65%（2026-12-18）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3869,16 +3869,16 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.71%",
-            "value_num": 3.71,
+            "value_text": "3.65%",
+            "value_num": 3.65,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-17)",
-            "as_of": "2026-12-17",
+            "delta_text": "FRED 实时 CSV (2026-12-18)",
+            "as_of": "2026-12-18",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
             "source_name": "FRED BAMLH0A0HYM2",
-            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
             "sparkline": [
               3.28,
               3.41,
@@ -4288,9 +4288,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.71%",
-            "delta_text": "FRED 实时 CSV (2026-12-17)",
-            "as_of": "2026-12-17",
+            "value_text": "3.65%",
+            "delta_text": "FRED 实时 CSV (2026-12-18)",
+            "as_of": "2026-12-18",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4383,9 +4383,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.71%",
-                "delta_text": "FRED 实时 CSV (2026-12-17)",
-                "as_of": "2026-12-17",
+                "value_text": "3.65%",
+                "delta_text": "FRED 实时 CSV (2026-12-18)",
+                "as_of": "2026-12-18",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4502,7 +4502,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.71%（2026-12-17），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.65%（2026-12-18），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4510,7 +4510,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.71%（2026-12-17）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.65%（2026-12-18）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4554,16 +4554,16 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.71%",
-            "value_num": 3.71,
+            "value_text": "3.65%",
+            "value_num": 3.65,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-17)",
-            "as_of": "2026-12-17",
+            "delta_text": "FRED 实时 CSV (2026-12-18)",
+            "as_of": "2026-12-18",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
             "source_name": "FRED BAMLH0A0HYM2",
-            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
             "sparkline": [
               3.28,
               3.41,
@@ -4809,14 +4809,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.71,
-                  "value_text": "3.71%",
-                  "as_of": "2026-12-17",
+                  "value": 3.65,
+                  "value_text": "3.65%",
+                  "as_of": "2026-12-18",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-17)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.71%（2026-12-17，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-17)。"
+                "delta_text": "FRED 实时 CSV (2026-12-18)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.65%（2026-12-18，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-18)。"
               },
               {
                 "id": "vix_history",
@@ -4959,9 +4959,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.71%",
-            "delta_text": "FRED 实时 CSV (2026-12-17)",
-            "as_of": "2026-12-17",
+            "value_text": "3.65%",
+            "delta_text": "FRED 实时 CSV (2026-12-18)",
+            "as_of": "2026-12-18",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5064,9 +5064,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.71%",
-                "delta_text": "FRED 实时 CSV (2026-12-17)",
-                "as_of": "2026-12-17",
+                "value_text": "3.65%",
+                "delta_text": "FRED 实时 CSV (2026-12-18)",
+                "as_of": "2026-12-18",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -5766,7 +5766,7 @@
             "category": "liquidity",
             "pillar_id": "fiscal",
             "source_name": "FRED WALCL",
-            "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+            "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
             "sparkline": [
               6.92,
               6.86,
@@ -7176,13 +7176,13 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.71%",
-      "value_num": 3.71,
+      "value_text": "3.65%",
+      "value_num": 3.65,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-17)",
-      "as_of": "2026-12-17",
+      "delta_text": "FRED 实时 CSV (2026-12-18)",
+      "as_of": "2026-12-18",
       "source_name": "FRED BAMLH0A0HYM2",
-      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
       "sparkline_json": "[3.28, 3.41, 3.56, 3.74, 3.91]"
     },
@@ -7287,7 +7287,7 @@
       "delta_text": "FRED 实时 CSV (2026-12-16)",
       "as_of": "2026-12-16",
       "source_name": "FRED WALCL",
-      "source_url": "https://alfred.stlouisfed.org/graph/alfredgraph.csv",
+      "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
       "sparkline_json": "[6.92, 6.86, 6.81, 6.77, 6.743]"
     },
@@ -10690,6 +10690,174 @@
       "metrics": []
     },
     {
+      "id": "rss_6a79377e088e",
+      "pillar_id": "fiscal",
+      "canonical_url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "title": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "subtitle": "实时抓取 · Federal Reserve Press",
+      "source_name": "Federal Reserve Press",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261221a.htm",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 2,
+      "word_count": 1166,
+      "summary": "Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect",
+      "key_takeaway": "",
+      "full_text": "Official websites use .gov A .gov website belongs to an official government organization in the United States.\n\nSecure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.\n\nThe Federal Reserve, the central bank of the United States, provides the nation with a safe, flexible, and stable monetary and financial system.\n\nReview of Monetary Policy Strategy, Tools, and Communications\n\nFor release at 4:00 p.m. EST Share --> --> --> --> --> --> The Federal Reserve Board on Monday announced that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect. While changes to this additional capital requirement were finalized earlier this month, they will become effective on January 1, 2028. This action will prevent unnecessary volatility in capital requirements.\n\nFor media inquiries, please email [email protected] or call 202-452-2955.\n\n20th Street and Constitution Avenue N.W., Washington, DC 20551",
+      "cover_style": "fiscal",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:34Z",
+      "guide_zh": "讲什么：这是Federal Reserve Press于2026年12月21日发布的一条经济与金融内容。标题或摘要中出现的数字：2026、31,、2027,。本站暂未撰写该条的详细中文说明。（原文标题：Federal Reserve Board announces that its additional capital requirement for the largest and most complex banks will be maintained at 2026 levels through December 31, 2027, until its final rule revising the requirement takes effect）\n依据：Federal Reserve Press，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Federal Reserve Press",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_cb813ef0c0c1",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4683035/us-aviation-brigade-integrates-air-assault-into-south-korean-exercise",
+      "title": "U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4683035/us-aviation-brigade-integrates-air-assault-into-south-korean-exercise/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 207,
+      "summary": "U.S. soldiers assigned to the 2nd Infantry Division/Republic of Korea-U.S. Combined Division supported a South Korean army exercise, integrating U.S. air assault capabilities with South Korean ground forces.",
+      "key_takeaway": "",
+      "full_text": "U.S. soldiers assigned to the 2nd Infantry Division/Republic of Korea-U.S. Combined Division supported a South Korean army exercise, integrating U.S. air assault capabilities with South Korean ground forces.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:35Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月21日发布的一条经济与金融内容。本站暂未撰写该条的详细中文说明。（原文标题：U.S. Aviation Brigade Integrates Air Assault Into South Korean Exercise）\n依据：U.S. DoD News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_92f2d1ed3999",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment",
+      "title": "Home for the Holidays: USS Oregon Returns from Maiden Deployment",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4683078/home-for-the-holidays-uss-oregon-returns-from-maiden-deployment/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 143,
+      "summary": "The USS Oregon returned to Naval Station Norfolk, Va., after completing its first deployment, bringing about 140 sailors home for the holidays.",
+      "key_takeaway": "",
+      "full_text": "The USS Oregon returned to Naval Station Norfolk, Va., after completing its first deployment, bringing about 140 sailors home for the holidays.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:35Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月21日发布的一条综合资讯内容。标题或摘要中出现的数字：140。本站暂未撰写该条的详细中文说明。（原文标题：Home for the Holidays: USS Oregon Returns from Maiden Deployment）\n依据：U.S. DoD News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_dbd21655e959",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026",
+      "title": "12 Stories That Defined America’s Solar & Storage Surge in 2026",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/21/12-stories-that-defined-americas-solar-storage-surge-in-2026/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 462,
+      "summary": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, a",
+      "key_takeaway": "",
+      "full_text": "From stories of local savings to supporting grid-wide reliability, American solar and storage made headlines throughout 2026. The industry opened new factories, energized new projects, put downward pressure on energy prices, and strengthened grid resilience, all while setting new records along the way. As the calendar turns over to 2027, ... [continued] The post 12 Stories That Defined America’s Solar & Storage Surge in 2026 appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:35Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月21日发布的一条能源内容。标题或摘要中出现的数字：2026。本站暂未撰写该条的详细中文说明。（原文标题：12 Stories That Defined America’s Solar & Storage Surge in 2026）\n依据：CleanTechnica，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_76fa2f3c2916",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world",
+      "title": "Recyclable Plastics From Carbon Dioxide Are Scientists’ Christmas Present To The World",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/21/recyclable-plastics-from-carbon-dioxide-are-scientists-christmas-present-to-the-world/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 434,
+      "summary": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics. Some are ",
+      "key_takeaway": "",
+      "full_text": "The building blocks for most plastics are carbon and oxygen. Those who took organic chemistry in college know those two molecules can be used, in combination with others, to form a dizzying array of materials, all of which can be considered plastics. Some are soft and clear enough to act ... [continued] The post Recyclable Plastics From Carbon Dioxide Are Scientists’ Christmas Present To The World appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:35Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月21日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Recyclable Plastics From Carbon Dioxide Are Scientists’ Christmas Present To The World）\n依据：CleanTechnica，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_f1310ff9aaff",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/21/eu-ministers-fail-to-agree-car-emission-and-made-in-europe-laws",
+      "title": "EU Ministers Fail to Agree Car Emission and Made in Europe Laws",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/21/eu-ministers-fail-to-agree-car-emission-and-made-in-europe-laws/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 441,
+      "summary": "The deal crashed after Germany, France and Italy rewrote the proposal to favour biofuels vehicles over affordable electric vehicles. EU governments failed today to reach a position on the revised CO2 standards for new cars and vans. This follows France, German",
+      "key_takeaway": "",
+      "full_text": "The deal crashed after Germany, France and Italy rewrote the proposal to favour biofuels vehicles over affordable electric vehicles. EU governments failed today to reach a position on the revised CO2 standards for new cars and vans. This follows France, Germany and Italy modifying the latest proposal over the weekend ... [continued] The post EU Ministers Fail to Agree Car Emission and Made in Europe Laws appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:35Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月21日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：EU Ministers Fail to Agree Car Emission and Made in Europe Laws）\n依据：CleanTechnica，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_ac8681e4441d",
       "pillar_id": "demographics",
       "canonical_url": "https://npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
@@ -11354,6 +11522,34 @@
         "10Y 峰值: 5.34% (9月)",
         "焦点: 每GW收入"
       ]
+    },
+    {
+      "id": "rss_dfc95b7439e7",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 394,
+      "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used a",
+      "key_takeaway": "",
+      "full_text": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the attack have been used against a limited number of customer environments, it said, and Nomios UK, a security firm and partner of the company, saw them used in",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:37Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月22日发布的一条综合资讯内容。标题或摘要中出现的数字：365。本站暂未撰写该条的详细中文说明。（原文标题：Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365）\n依据：The Hacker News，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
     },
     {
       "id": "rss_bf1d22588e66",
@@ -12845,6 +13041,90 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-21T14:14:27Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月21日发布的一条综合资讯内容。标题或摘要中出现的数字：50989948。本站暂未撰写该条的详细中文说明。（原文标题：Brain adapts to robotic 'Third Thumb' almost instantly, study finds）\n依据：Hacker News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_50c18b99e2fd",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 6,
+      "word_count": 3135,
+      "summary": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.",
+      "key_takeaway": "",
+      "full_text": "Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it Julie Bort 1:55 PM PST · December 21, 2026 Whatever technological goodness AI LLMs have ushered in, they have also indisputably become the world’s most capable hackers. The threat this poses is draining corporate chief security offers who fear the worst is yet to come.\n\nA surprising new voice has entered the battlefield to condemn the situation: Microsoft CEO Satya Nadella.\n\nIn an essay on his personal blog on Sunday, Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making.\n\n“Jamie Dimon recently compared paying frontier AI labs for cyber defense to ‘buying a fire extinguisher from the arsonists.’ I’ve been reflecting on that,” Nadella wrote. “In fact, it gets at one of my biggest concerns: As AI advances, are we breaking more things than we’re building?”\n\nNadella went even further: he wants the labs to stop treating the world’s cybersecurity like a mafia-esque protection racket.\n\n“I wish frontier labs put more of their effort into defensive advances, such as verification by design, rather than into finding exploits in binaries,” the CEO wrote. “We should all be wary of a world in which every time a frontier lab releases a more powerful model, a business has to pay more, just to be as secure as it was the day before.”\n\n“As offensive capability grows, more defenders are pulled onto the front lines, leaving fewer people to do the fundamental work: building new primitives from the ground up on a digital stack that is verifiable by design, operates at machine speed, and is self-healing. We need to invent them, invest in them, and make them the new standard for how software is built,” the CEO wrote.\n\nHe presented a couple of ideas for fixes including calling on those who provide the infrastructure these models run on, Microsoft included, to work together to detect and disrupt attacks originating from that infrastructure.\n\n“Those of us who provide the infrastructure on which these models run also have a responsibility to work together to detect and disrupt attacks originating from that infrastructure,” Nadella wrote.\n\nMost of the rest of Nadella’s solutions in this essay are of the wouldn’t-it-be-nice variety. For instance, he would like to see expensive tokens be replaced with cheap cloud-like billing while defenders still get access to the frontier models.\n\n“Just imagine if we had a cyber model system that could orchestrate and use all leading frontier models and was priced at the cost of compute (vs. tokens with high margins) for all defenders across the economy!” Nadella wrote. But he immediately admitted: “This requires industry standards and market incentives that force an outcome like this.”\n\nHis pleas to curtail the frontier AI labs are also growing increasingly dire. He compared the situation to the world being on fire. “The key tension is between the time we have and the time it will take to rearchitect the systems the world relies on. And right now we are losing time in a multiplicative way,” Nadella warned in this essay.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:36Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月21日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：Microsoft CEO blasts AI labs for creating a cybersecurity crises —then cashing in on it）\n依据：TechCrunch，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_86b5e889b321",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances",
+      "title": "OpenAI’s latest GPT-Ada model makes chip design, physics advances",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/21/openais-latest-gpt-ada-model-makes-chip-design-physics-advances/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 457,
+      "summary": "OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots. The algorithm is available through a new program called Voyager. It will give a limited group of companies and researchers a",
+      "key_takeaway": "",
+      "full_text": "OpenAI Group PBC today introduced GPT-Ada, a frontier model that can perform complex tasks such as designing chips and steering robots. The algorithm is available through a new program called Voyager. It will give a limited group of companies and researchers access to OpenAI’s best large language models. According to the company, “many” of the […] The post OpenAI’s latest GPT-Ada model makes chip design, physics advances appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:36Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月21日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：OpenAI’s latest GPT-Ada model makes chip design, physics advances）\n依据：SiliconANGLE，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_36e4185433d9",
+      "pillar_id": "tech",
+      "canonical_url": "https://pluto.security/blog/ai-ides-zero-click-rce",
+      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://pluto.security/blog/ai-ides-zero-click-rce/",
+      "published_at": "Mon, 21 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 148,
+      "summary": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0",
+      "key_takeaway": "",
+      "full_text": "Article URL: https://pluto.security/blog/ai-ides-zero-click-rce/ Comments URL: https://news.ycombinator.com/item?id=50997945 Points: 6 # Comments: 0",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-21T22:22:37Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月21日发布的一条网络安全内容。标题或摘要中出现的数字：50997945。本站暂未撰写该条的详细中文说明。（原文标题：Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open）\n依据：Hacker News，2026年12月21日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
