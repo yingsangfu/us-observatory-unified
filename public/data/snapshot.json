@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T13:28:40Z",
+  "generated_at": "2026-12-22T20:40:53Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261222T132835Z",
+  "run_id": "run_20261222T204037Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 192,
-      "tech": 77,
-      "non_tech": 115,
-      "summary_labeled": 121,
+      "total": 200,
+      "tech": 81,
+      "non_tech": 119,
+      "summary_labeled": 129,
       "fulltext_labeled": 38
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-22T13:28:40Z",
+    "generated_at": "2026-12-22T20:40:52Z",
     "changes": [
       {
         "theme": "住房",
@@ -2314,7 +2314,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-22T13:28:40Z",
+    "generated_at": "2026-12-22T20:40:53Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2460,11 +2460,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.65%",
-        "value_num": 3.65,
+        "value_text": "3.57%",
+        "value_num": 3.57,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-18)",
-        "as_of": "2026-12-18",
+        "delta_text": "FRED 实时 CSV (2026-12-21)",
+        "as_of": "2026-12-21",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2487,7 +2487,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.65%（2026-12-18）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.57%（2026-12-21）"
       },
       {
         "id": "net_interest",
@@ -2638,9 +2638,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.65%",
-                "delta_text": "FRED 实时 CSV (2026-12-18)",
-                "as_of": "2026-12-18",
+                "value_text": "3.57%",
+                "delta_text": "FRED 实时 CSV (2026-12-21)",
+                "as_of": "2026-12-21",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2745,9 +2745,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.65%",
-                "delta_text": "FRED 实时 CSV (2026-12-18)",
-                "as_of": "2026-12-18",
+                "value_text": "3.57%",
+                "delta_text": "FRED 实时 CSV (2026-12-21)",
+                "as_of": "2026-12-21",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3366,14 +3366,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.65,
-              "value_text": "3.65%",
-              "as_of": "2026-12-18",
+              "value": 3.57,
+              "value_text": "3.57%",
+              "as_of": "2026-12-21",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-18)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.65%（2026-12-18，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-18)。"
+            "delta_text": "FRED 实时 CSV (2026-12-21)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.57%（2026-12-21，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-21)。"
           },
           {
             "id": "vix_history",
@@ -3727,7 +3727,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.65%（2026-12-18）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.57%（2026-12-21）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3869,11 +3869,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.65%",
-            "value_num": 3.65,
+            "value_text": "3.57%",
+            "value_num": 3.57,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-18)",
-            "as_of": "2026-12-18",
+            "delta_text": "FRED 实时 CSV (2026-12-21)",
+            "as_of": "2026-12-21",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4288,9 +4288,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.65%",
-            "delta_text": "FRED 实时 CSV (2026-12-18)",
-            "as_of": "2026-12-18",
+            "value_text": "3.57%",
+            "delta_text": "FRED 实时 CSV (2026-12-21)",
+            "as_of": "2026-12-21",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4383,9 +4383,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.65%",
-                "delta_text": "FRED 实时 CSV (2026-12-18)",
-                "as_of": "2026-12-18",
+                "value_text": "3.57%",
+                "delta_text": "FRED 实时 CSV (2026-12-21)",
+                "as_of": "2026-12-21",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4502,7 +4502,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.65%（2026-12-18），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.57%（2026-12-21），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4510,7 +4510,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.65%（2026-12-18）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.57%（2026-12-21）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4554,11 +4554,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.65%",
-            "value_num": 3.65,
+            "value_text": "3.57%",
+            "value_num": 3.57,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-18)",
-            "as_of": "2026-12-18",
+            "delta_text": "FRED 实时 CSV (2026-12-21)",
+            "as_of": "2026-12-21",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4809,14 +4809,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.65,
-                  "value_text": "3.65%",
-                  "as_of": "2026-12-18",
+                  "value": 3.57,
+                  "value_text": "3.57%",
+                  "as_of": "2026-12-21",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-18)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.65%（2026-12-18，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-18)。"
+                "delta_text": "FRED 实时 CSV (2026-12-21)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.57%（2026-12-21，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-21)。"
               },
               {
                 "id": "vix_history",
@@ -4959,9 +4959,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.65%",
-            "delta_text": "FRED 实时 CSV (2026-12-18)",
-            "as_of": "2026-12-18",
+            "value_text": "3.57%",
+            "delta_text": "FRED 实时 CSV (2026-12-21)",
+            "as_of": "2026-12-21",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5064,9 +5064,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.65%",
-                "delta_text": "FRED 实时 CSV (2026-12-18)",
-                "as_of": "2026-12-18",
+                "value_text": "3.57%",
+                "delta_text": "FRED 实时 CSV (2026-12-21)",
+                "as_of": "2026-12-21",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -7176,11 +7176,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.65%",
-      "value_num": 3.65,
+      "value_text": "3.57%",
+      "value_num": 3.57,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-18)",
-      "as_of": "2026-12-18",
+      "delta_text": "FRED 实时 CSV (2026-12-21)",
+      "as_of": "2026-12-21",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -10151,6 +10151,118 @@
       "metrics": []
     },
     {
+      "id": "rss_a11c907adda5",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings",
+      "title": "Navy Researchers Discover Bacterial Resistance, Work to Improve Ship Coatings",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4684407/navy-researchers-discover-bacterial-resistance-work-to-improve-ship-coatings/",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 159,
+      "summary": "Navy researchers found copper-resistant bacteria on coated and untreated surfaces, a finding that could help improve ship hull coatings and reduce maintenance.",
+      "key_takeaway": "",
+      "full_text": "Navy researchers found copper-resistant bacteria on coated and untreated surfaces, a finding that could help improve ship hull coatings and reduce maintenance.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:38Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月22日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Navy Researchers Discover Bacterial Resistance, Work to Improve Ship Coatings）\n依据：U.S. DoD News，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_250cb9fc7c03",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/22/animal-oddballs-honeybees-colony-collapse-disorder",
+      "title": "Sometimes Survival Of The Fittest Needs A Helping Hand",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/22/animal-oddballs-honeybees-colony-collapse-disorder/",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 6,
+      "word_count": 3085,
+      "summary": "The new Animal Oddballs series from National Geographic spotlights unique survival strategies in a challenging world. The post Sometimes Survival Of The Fittest Needs A Helping Hand appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 22, 2026 1 hour Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. Holiday TV-viewers will get a look at the quirkiest survival adaptations ever recorded by National Geographic, as its new “Animal Oddballs” series unspools later this week. I’ll get to that in a minute, but first let’s take a look at some new developments involving honeybees, which have fallen down on the survival-of-the-fittest job of late. It’s not their fault, as bee experts draw attention to the heavy hand of human beings. However, the same hand can be helpful…\n\nIf you guessed the issue is Colony Collapse Disorder, run right out and buy yourself a cigar. Honeybees have begun surfacing more frequently on the CleanTechnica radar in recent years for their role in the agrivoltaic movement , where pollinator protection and biodoversity conservation meet solar power. Unfortunately, looming over all the good news is the grim reality of Colony Collapse Disorder.\n\nCCD refers to a situation in which worker bees jump ship, deserting their hive and leaving their queen with just a few attendants left behind to manage up-and-coming brood, often without success.\n\nHere in the US the rate of colony decline tailed off after peaking in 2006, but a fresh burst of concern emerged last year, when the University of California recapped the state of affairs.\n\n“2025 has been a rough year for the honey bees and their keepers. Reports of extreme colony mortality began in January, just before the almond bloom which requires the pollination services of an estimated 1.5 million colonies,” the school’s Agriculture and Natural Resources branch noted.\n\n“As of July, honey bee colonies have reportedly dwindled by over 60%, which is a significant increase from the average annual winter losses over the last few years. From rising costs per colony to no colony availability for their own pollination services, growers across California have no doubt felt the effects of these losses,” they explained.\n\nOn examination, ANR concluded that the Varroa destructor mite was most likely behind the losses, drawing attention to evidence that the mites have become resistant to amitraz, the leading pesticide used for mite control.\n\nMore broadly, Varroa destructor is not the only threat. The US Environmental Protection Agency offers a list of factors leading to colony loss including the varroa mite among others:\n\n— New or emerging diseases such as Israeli Acute Paralysis virus and the gut parasite Nosema.\n\n— Pesticide poisoning through exposure to pesticides applied to crops or for in-hive insect or mite control.\n\n— Stress bees experience due to management practices such as transportation to multiple locations across the country for providing pollination services.\n\n— Potential immune-suppressing stress on bees caused by one or a combination of factors identified above.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:38Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月22日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Sometimes Survival Of The Fittest Needs A Helping Hand）\n依据：CleanTechnica，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_17ba4ff4fb46",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/22/why-do-we-need-to-protect-natural-watersheds",
+      "title": "Why Do We Need To Protect Natural Watersheds?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/22/why-do-we-need-to-protect-natural-watersheds/",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 422,
+      "summary": "This week US Senator Alex Padilla (D-CA) announced that the Senate passed the Water Resources Development Act of 2026 (WRDA). It is legislation that would authorize flood risk management, navigation, and ecosystem restoration projects for the US Army Corps of ",
+      "key_takeaway": "",
+      "full_text": "This week US Senator Alex Padilla (D-CA) announced that the Senate passed the Water Resources Development Act of 2026 (WRDA). It is legislation that would authorize flood risk management, navigation, and ecosystem restoration projects for the US Army Corps of Engineers. Padilla’s bill is part of a larger paradigm in ... [continued] The post Why Do We Need To Protect Natural Watersheds? appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:38Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月22日发布的一条综合资讯内容。标题或摘要中出现的数字：2026。本站暂未撰写该条的详细中文说明。（原文标题：Why Do We Need To Protect Natural Watersheds?）\n依据：CleanTechnica，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_e8caf59bbe03",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/22/is-now-the-time-to-buy-rivian-stock",
+      "title": "Is Now The Time To Buy Rivian Stock?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/22/is-now-the-time-to-buy-rivian-stock/",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 350,
+      "summary": "I read an article this week about why Rivian stock might be “absurdly cheap” at the moment, and it piqued my interest. I don’t own Rivian stock, and I have no idea whether it would be a good or bad (or wonderful or disastrous) idea to buy Rivian stock at ... [",
+      "key_takeaway": "",
+      "full_text": "I read an article this week about why Rivian stock might be “absurdly cheap” at the moment, and it piqued my interest. I don’t own Rivian stock, and I have no idea whether it would be a good or bad (or wonderful or disastrous) idea to buy Rivian stock at ... [continued] The post Is Now The Time To Buy Rivian Stock? appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:38Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月22日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Is Now The Time To Buy Rivian Stock?）\n依据：CleanTechnica，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_657db3d308b5",
       "pillar_id": "fiscal",
       "canonical_url": "https://federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -11851,6 +11963,118 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-22T13:28:36Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月22日发布的一条人工智能内容。标题或摘要中出现的数字：51005287。本站暂未撰写该条的详细中文说明。（原文标题：A Language Model Built by Hand）\n依据：Hacker News，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_574296909e61",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time",
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 6,
+      "word_count": 3024,
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "key_takeaway": "",
+      "full_text": "SpaceX recovered Starship and its booster together for the first time Tim Fernholz 12:30 PM PST · December 22, 2026 SpaceX recovered both the first-stage booster and the spacecraft for its Starship launch vehicle, a key milestone on the company’s march toward a fully reusable rocket.\n\nStarship’s sixteenth test flight launched Monday and saw the rocket’s enormous booster stage, stuffed with 33 powerful Raptor engines, put the spacecraft on an orbital trajectory before landing safely back at the company’s Starbase launch facility near Brownsville, Texas.\n\nStarship flew around the planet overnight before flight controllers gave the okay to bring it back to Earth. Then, it survived its superheated plunge back into the atmosphere before flipping over and using its rocket engines to gently lower itself onto the same tower that had caught the booster the day before.\n\nThe first joint recovery of both stages of the vehicle sets up the company to push toward its goal of a fully and rapidly reusable rocket system. With the exception of the Space Shuttle, most rockets before SpaceX arrived on the scene were single-use. By reusing the booster stage of its Falcon 9 rocket and lowering the cost of access to orbit, SpaceX was able to change the economics of the space industry.\n\nStarship is intended to go one step further in driving down launch costs by also reusing the second stage of the rocket, which carries payloads, typically satellites, into space. The challenge is ensuring that the vehicle can survive the return into the atmosphere to be launched again.\n\n“Starship has officially entered its full and rapid reusability era,” SpaceX engineer Kate Tice said during the company’s livestream. “We have completed the holy grail of rocketry.”\n\nHowever, “full reusability” requires more than simply recovering both stages of the vehicle. We’ll need to see SpaceX actually launch a previously flown rocket.\n\nWhen NASA’s Space Shuttles were reflown, they required a complex and expensive refurbishment process between launches, and even Falcon 9 boosters require a week or more of preparation between launches. The promise of Starship is that it can be reused with minimal preparation — that’s the next hurdle for SpaceX’s engineers to leap.\n\nSpaceX hasn’t shared when it might reuse Starship, but CEO Elon Musk indicated it would happen.\n\n“Both ship and booster are in good shape and will be reflown,” Musk wrote in a post on X . “Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes, impossible to do so with expendable rockets.”\n\nIt’s also not clear exactly how much payload Starship can currently lift and whether it will meet its goal of launching 100 metric tons to low-earth orbit.\n\nA fully and rapidly reusable Starship promises low enough launch costs to make far-fetched businesses, like orbital data centers, a reality. In the meantime, a partially reusable or even expendable rocket can help SpaceX deploy its Starlink communications satellites.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:39Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月22日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：SpaceX recovered Starship and its booster together for the first time）\n依据：TechCrunch，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_68bc7d600906",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work",
+      "title": "Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 523,
+      "summary": "Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively smaller and designed a",
+      "key_takeaway": "",
+      "full_text": "Beijing Moonshot AI Technology Co. Ltd. today announced the launch of Kimi K3.2 Flash, the company’s first smaller, high-efficiency model designed for speed and cost for everyday tasks. Across the industry, Flash models are comparatively smaller and designed as a good fit for high-volume tasks such as summarization, document processing, information extraction, classification, small agentic […] The post Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:39Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月22日发布的一条人工智能内容。标题或摘要中出现的数字：3.2。本站暂未撰写该条的详细中文说明。（原文标题：Moonshot launches Kimi K3.2 Flash, the company’s first small model for everyday work）\n依据：SiliconANGLE，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_b0131a4859cc",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 390,
+      "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. ",
+      "key_takeaway": "",
+      "full_text": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organization said yesterday. The attacker got in late last week and moved through internal systems for 32 hours before being cut off. The attacker also read or",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:40Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月22日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes）\n依据：The Hacker News，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_cb810989b9de",
+      "pillar_id": "tech",
+      "canonical_url": "https://github.com/anthropics/crypto-notes",
+      "title": "Anthropic's Crypto-Notes",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/anthropics/crypto-notes",
+      "published_at": "Tue, 22 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 454,
+      "summary": "Article URL: https://github.com/anthropics/crypto-notes Comments URL: https://news.ycombinator.com/item?id=51012335 Points: 32 # Comments: 8",
+      "key_takeaway": "",
+      "full_text": "This repo contains rough notes and working ideas related to cryptography research. Unless otherwise specified, these notes are presented “as is”, without warranty of any kind. By sharing these unpolished working ideas, we hope to advance discussion of cryptography. Pull requests and issues will not be accepted.\n\nThe contents are dual-licensed under MIT or CC0 1.0 . Third-party material in a note, such as published test vectors, keeps its own license.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-22T20:40:40Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月22日发布的一条人工智能内容。标题或摘要中出现的数字：51012335。本站暂未撰写该条的详细中文说明。（原文标题：Anthropic's Crypto-Notes）\n依据：Hacker News，2026年12月22日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
