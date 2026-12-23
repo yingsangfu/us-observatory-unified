@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23T09:33:21Z",
+  "generated_at": "2026-12-23T18:39:17Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261223T093310Z",
+  "run_id": "run_20261223T183858Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 214,
-      "tech": 87,
-      "non_tech": 127,
-      "summary_labeled": 142,
+      "total": 221,
+      "tech": 91,
+      "non_tech": 130,
+      "summary_labeled": 149,
       "fulltext_labeled": 39
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-23T09:33:20Z",
+    "generated_at": "2026-12-23T18:39:17Z",
     "changes": [
       {
         "theme": "住房",
@@ -2323,7 +2323,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-23T09:33:21Z",
+    "generated_at": "2026-12-23T18:39:17Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2469,11 +2469,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.57%",
-        "value_num": 3.57,
+        "value_text": "3.58%",
+        "value_num": 3.58,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-21)",
-        "as_of": "2026-12-21",
+        "delta_text": "FRED 实时 CSV (2026-12-22)",
+        "as_of": "2026-12-22",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2496,7 +2496,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.57%（2026-12-21）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.58%（2026-12-22）"
       },
       {
         "id": "net_interest",
@@ -2647,9 +2647,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.57%",
-                "delta_text": "FRED 实时 CSV (2026-12-21)",
-                "as_of": "2026-12-21",
+                "value_text": "3.58%",
+                "delta_text": "FRED 实时 CSV (2026-12-22)",
+                "as_of": "2026-12-22",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2754,9 +2754,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.57%",
-                "delta_text": "FRED 实时 CSV (2026-12-21)",
-                "as_of": "2026-12-21",
+                "value_text": "3.58%",
+                "delta_text": "FRED 实时 CSV (2026-12-22)",
+                "as_of": "2026-12-22",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3375,14 +3375,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.57,
-              "value_text": "3.57%",
-              "as_of": "2026-12-21",
+              "value": 3.58,
+              "value_text": "3.58%",
+              "as_of": "2026-12-22",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-21)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.57%（2026-12-21，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-21)。"
+            "delta_text": "FRED 实时 CSV (2026-12-22)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.58%（2026-12-22，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-22)。"
           },
           {
             "id": "vix_history",
@@ -3736,7 +3736,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.57%（2026-12-21）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.58%（2026-12-22）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3878,11 +3878,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.57%",
-            "value_num": 3.57,
+            "value_text": "3.58%",
+            "value_num": 3.58,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-21)",
-            "as_of": "2026-12-21",
+            "delta_text": "FRED 实时 CSV (2026-12-22)",
+            "as_of": "2026-12-22",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4297,9 +4297,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.57%",
-            "delta_text": "FRED 实时 CSV (2026-12-21)",
-            "as_of": "2026-12-21",
+            "value_text": "3.58%",
+            "delta_text": "FRED 实时 CSV (2026-12-22)",
+            "as_of": "2026-12-22",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4392,9 +4392,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.57%",
-                "delta_text": "FRED 实时 CSV (2026-12-21)",
-                "as_of": "2026-12-21",
+                "value_text": "3.58%",
+                "delta_text": "FRED 实时 CSV (2026-12-22)",
+                "as_of": "2026-12-22",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4511,7 +4511,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.57%（2026-12-21），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.58%（2026-12-22），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4519,7 +4519,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.57%（2026-12-21）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.58%（2026-12-22）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4563,11 +4563,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.57%",
-            "value_num": 3.57,
+            "value_text": "3.58%",
+            "value_num": 3.58,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-21)",
-            "as_of": "2026-12-21",
+            "delta_text": "FRED 实时 CSV (2026-12-22)",
+            "as_of": "2026-12-22",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4826,14 +4826,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.57,
-                  "value_text": "3.57%",
-                  "as_of": "2026-12-21",
+                  "value": 3.58,
+                  "value_text": "3.58%",
+                  "as_of": "2026-12-22",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-21)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.57%（2026-12-21，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-21)。"
+                "delta_text": "FRED 实时 CSV (2026-12-22)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.58%（2026-12-22，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-22)。"
               },
               {
                 "id": "vix_history",
@@ -4976,9 +4976,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.57%",
-            "delta_text": "FRED 实时 CSV (2026-12-21)",
-            "as_of": "2026-12-21",
+            "value_text": "3.58%",
+            "delta_text": "FRED 实时 CSV (2026-12-22)",
+            "as_of": "2026-12-22",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5081,9 +5081,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.57%",
-                "delta_text": "FRED 实时 CSV (2026-12-21)",
-                "as_of": "2026-12-21",
+                "value_text": "3.58%",
+                "delta_text": "FRED 实时 CSV (2026-12-22)",
+                "as_of": "2026-12-22",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -7193,11 +7193,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.57%",
-      "value_num": 3.57,
+      "value_text": "3.58%",
+      "value_num": 3.58,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-21)",
-      "as_of": "2026-12-21",
+      "delta_text": "FRED 实时 CSV (2026-12-22)",
+      "as_of": "2026-12-22",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -10061,6 +10061,90 @@
       "metrics": []
     },
     {
+      "id": "rss_85785567f7ce",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes",
+      "title": "What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/23/what-1300-kilometres-across-the-alps-taught-me-about-solar-powered-e-bikes/",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 430,
+      "summary": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered e-bike, I built solar-powered cameras. For more than 20 years, ",
+      "key_takeaway": "",
+      "full_text": "A 61-kilogram cargo bike, 200 watts of fixed solar and a French heatwave turned a simple question into a real-world test of small-scale solar mobility. By Shawn Ryan Before I built a solar-powered e-bike, I built solar-powered cameras. For more than 20 years, I have worked as a photographer and ... [continued] The post What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:00Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月23日发布的一条能源内容。标题或摘要中出现的数字：1,300、200。本站暂未撰写该条的详细中文说明。（原文标题：What 1,300 Kilometres Across the Alps Taught Me About Solar-Powered E-Bikes）\n依据：CleanTechnica，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_fa940fd91b95",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/new-solar-panels-leave-the-electrolyzer-take-the-green-hydrogen",
+      "title": "New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/23/new-solar-panels-leave-the-electrolyzer-take-the-green-hydrogen/",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 417,
+      "summary": "The green hydrogen movement hit a roadblock here in the US last year, but signs of recovery have already begun to emerge. Last week California got the green light to move forward with its ARCHES renewable hydrogen network, and now word has dropped that a new c",
+      "key_takeaway": "",
+      "full_text": "The green hydrogen movement hit a roadblock here in the US last year, but signs of recovery have already begun to emerge. Last week California got the green light to move forward with its ARCHES renewable hydrogen network, and now word has dropped that a new cost-cutting green hydrogen system ... [continued] The post New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:00Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月23日发布的一条能源内容。本站暂未撰写该条的详细中文说明。（原文标题：New Solar Panels Leave The Electrolyzer, Take The Green Hydrogen）\n依据：CleanTechnica，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_7726d2749fbd",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch",
+      "title": "California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/23/california-745-mw-home-battery-vpp-dispatch/",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 12,
+      "word_count": 5686,
+      "summary": "California’s 745 MW battery dispatch and independent Massachusetts evidence show how virtual power plants become dependable grid services. The post California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 23, 2026 3 minutes Michael Barnard 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. On October 6, residential batteries across California delivered a combined 745 MW of peak power through programmes operated by Sunrun and Tesla. The previous evening they had reached 669 MW. Grid operators were managing a long spell of hot weather, and the state’s demand-side programme called on participating batteries after day-ahead electricity prices crossed $200/MWh. What would once have required a substantial conventional generating unit came from equipment distributed among thousands of homes, coordinated through customer agreements, communications and control systems. The dispatch record is a substantial achievement for virtual power plants.\n\nCalifornia has been laying the groundwork for such events for several years. The California Energy Commission’s status report counted more than 448,000 participants at the end of the 2025 season, with providers estimating more than 1 GW of enrolled load-reduction potential. Participants include batteries and other controllable loads under several programme designs. The October 2026 event shows what coordination can put onto the grid at a particular moment. The state’s broader enrolment demonstrates the supply of willing customers that made such dispatches possible.\n\nMassachusetts has gathered the kind of independent performance evidence that can turn a successful demonstration into a repeatable grid service. A Guidehouse evaluation of ConnectedSolutions found 6,760 unique batteries enrolled during summer 2023, representing 56.5 MW of seasonal potential. Across 29 called events, evaluated average demand relief was 24.5 MW under the study’s preferred baseline, with participation averaging 89% among devices included in the analysis. Guidehouse also calculated a 94.8% realization rate against vendors’ savings estimates. Each figure answers a different procurement question: how much equipment was recruited, how much relief arrived during events and how well vendor forecasts matched measured performance.\n\nHouseholds bought most of those batteries to do a job of their own. Among 426 Massachusetts survey respondents, 74% cited outage backup as the primary reason for buying storage. ConnectedSolutions offered a $275/kW incentive, and more than half of respondents who bought a battery while enrolling regarded the five-year incentive guarantee as critical or very important to their purchase decision. Customers will share equipment with the electricity system when compensation and control preserve what they bought it to accomplish. That shapes both the capacity a provider can contract and the economics of retaining customers over time.\n\nIn Vermont, the business arrangement looks different. Green Mountain Power developed a storage portfolio around its own utility customers and reported deploying 90 MW during an extreme-heat peak in July 2026. It estimated $6 million in customer savings associated with one critical peak hour, primarily reflecting the value of avoiding capacity-related costs. The utility’s wider portfolio includes batteries, controllable charging, commercial demand and hydropower. Massachusetts uses programme administrators and technology providers; California brings together commercial aggregators, utilities and state reliability arrangements. There are several ways to organize a valuable VPP service.\n\nThe network underneath those customer devices still matters. Imagine an aggregator instructing hundreds of batteries to charge during a cheap overnight wholesale period while nearby electric cars start charging too. A local transformer may encounter a peak that never appeared in the aggregator’s wholesale price model. Battery exports can cause similar trouble on feeders already carrying rooftop solar. Britain’s Elexon primacy rules give specified local network constraints priority over certain national dispatch instructions. The arrangement recognizes that a valuable action for one electricity market can be harmful at a particular electrical location.\n\nMarket access is developing alongside those operating rules. Britain’s Demand Flexibility Service now buys both upward and downward demand changes, uses zonal procurement and admits portfolios as small as 100 kW. From November 2026, ISO New England opened additional wholesale participation to distributed resource aggregations under seven models covering energy, storage and demand response. The platforms coordinating batteries are one part of these arrangements. Qualification, local permissions, performance measurement and payment rules give the delivered electricity service its commercial form.\n\nSunrun and Tesla’s California dispatch puts residential storage on the map as a large, practical source of peak support. Making that capability dependable across more places and more demanding conditions requires coordination with the customers who own the batteries, the utilities operating distribution networks and the system operators buying grid services. A VPP can recruit and dispatch the portfolio; the wider electricity system defines the job, the constraints and the evidence of delivery. That is where a growing aggregation industry will earn its place.\n\nMy TFIE Strategy Briefing assessment examines the operating evidence and the commercial and regulatory relationships beneath virtual power plants. The deeper architecture and investment analysis is for paid subscribers.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:00Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月23日发布的一条能源内容。标题或摘要中出现的数字：745。本站暂未撰写该条的详细中文说明。（原文标题：California’s 745 MW Home Battery Dispatch Shows VPPs Growing Up）\n依据：CleanTechnica，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_ff56113436ef",
       "pillar_id": "demographics",
       "canonical_url": "https://npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
@@ -12150,6 +12234,118 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-23T09:33:13Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月23日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?）\n依据：Hacker News，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c5422d67a938",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats",
+      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 4,
+      "word_count": 2221,
+      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
+      "key_takeaway": "",
+      "full_text": "Cybersecurity defense giant Palo Alto Networks said Wednesday it will buy Israeli startup Terra Security for an undisclosed sum. Tech outlet Calcalist reported that the price was $550 million.\n\nTerra Security provides cybersecurity products that allow companies to stress-test their networks and web apps, using both AI agents and humans to simulate cyberattacks aimed at identifying security weaknesses. The idea is that the company patches the flaw before it could otherwise be exploited by a malicious attacker.\n\nThe purchase is aimed at bolstering Palo Alto’s efforts to defend against increasingly AI-driven cyberattacks, which have risen in recent months thanks to the release and proliferation of open-source hacking tools . Palo Alto, which provides cybersecurity products and technologies for large companies, said it plans to integrate Terra’s software into its suite of products.\n\nPalo Alto CEO Nikesh Arora said Terra will “help organizations find and fix exploitable vulnerabilities before AI attackers can weaponize them.”\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nPalo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 9 seconds ago Security Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off Sarah Perez 1 hour ago Security US states secure $59M from AT&T after dual breaches exposed millions of customers’ data Zack Whittaker 2 days ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:01Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月23日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：Palo Alto Networks to acquire Terra Security to tackle AI security threats）\n依据：TechCrunch，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_7358ae05a463",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics",
+      "title": "Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/23/italian-startup-bionit-raises-7-2m-to-adapt-its-bionic-hands-for-robotics/",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 492,
+      "summary": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, around $7.2 million, in a Series A round to expand into robotics and develop its next generation of prosthetics. Back",
+      "key_takeaway": "",
+      "full_text": "BionIT Labs S.R.L., an Italian startup developing bionic hands for people with upper-limb differences, today announced it raised €6.7 million, around $7.2 million, in a Series A round to expand into robotics and develop its next generation of prosthetics. Backers included existing investors CDP Venture Capital, Simest, Sefea Impact, Fondo per la Ricerca e l’Innovazione […] The post Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:01Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月23日发布的一条综合资讯内容。标题或摘要中出现的数字：$7.2M、€6.7 million、$7.2 million。本站暂未撰写该条的详细中文说明。（原文标题：Italian startup BionIT raises $7.2M to adapt its bionic hands for robotics）\n依据：SiliconANGLE，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_8c199f247f37",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "title": "New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/new-wa-sync-malware-steals-whatsapp-web.html",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 393,
+      "summary": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat acto",
+      "key_takeaway": "",
+      "full_text": "Cybersecurity researchers have disclosed details of a large WhatsApp account-theft operation targeting small and medium businesses in the Asia-Pacific region, particularly in Southeast Asia. \"Via a single corrupted agent, a single or small group of threat actors are taking over corporate WhatsApp accounts, sending fake invoices to customers and stealing further email, cloud and bank account",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:01Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月23日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：New WA Sync Malware Steals WhatsApp Web Sessions, Browser Cookies, and Saved Passwords）\n依据：The Hacker News，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_2e81f23ff368",
+      "pillar_id": "tech",
+      "canonical_url": "https://adriankrebs.ch/hn-lab-sentiment",
+      "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+      "published_at": "Wed, 23 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 504,
+      "summary": "Article URL: https://www.adriankrebs.ch/hn-lab-sentiment/ Comments URL: https://news.ycombinator.com/item?id=51026332 Points: 8 # Comments: 1",
+      "key_takeaway": "",
+      "full_text": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.\n\nShare of the comments naming a lab that praise or criticize the company. The net score is positive minus negative.\n\nNet sentiment is the positive share minus the negative share, in percentage points. Scores can change during the first 45 days.\n\n21,846 comments rated models. Larger dots mean more ratings. Hollow dots mark early scores and dashed lines show lab averages.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-23T18:39:02Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月23日发布的一条人工智能内容。标题或摘要中出现的数字：51026332。本站暂未撰写该条的详细中文说明。（原文标题：Show HN: Tracking HN sentiment on AI labs and their models）\n依据：Hacker News，2026年12月23日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",

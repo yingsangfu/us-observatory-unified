@@ -1,15 +1,15 @@
 {
   "status": "ok",
   "version": "unified-v2.2-social-capital",
-  "generated_at": "2026-12-23T09:33:21Z",
+  "generated_at": "2026-12-23T18:39:17Z",
   "run_summary": {
-    "run_id": "run_20261223T093310Z",
+    "run_id": "run_20261223T183858Z",
     "feeds_total": 12,
     "ok": 12,
     "degraded": 0,
     "failed": 0,
-    "new_items": 8,
-    "skipped_dups": 16,
+    "new_items": 9,
+    "skipped_dups": 15,
     "fred": {
       "ok": 2,
       "failed": 0,
@@ -17,8 +17,8 @@
         {
           "name": "FRED HY OAS (CSV)",
           "status": "ok",
-          "as_of": "2026-12-21",
-          "value": 3.57,
+          "as_of": "2026-12-22",
+          "value": 3.58,
           "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
         },
         {
@@ -31,9 +31,9 @@
       ]
     },
     "mode": "live",
-    "local_reads_added": 1,
+    "local_reads_added": 0,
     "local_reads_updated": 0,
-    "guides_updated": 214,
+    "guides_updated": 221,
     "weekly_observation_id": "week_2026-12-21_2026-12-27"
   },
   "dedup_stats": {
@@ -71,10 +71,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 214,
-      "tech": 87,
-      "non_tech": 127,
-      "summary_labeled": 142,
+      "total": 221,
+      "tech": 91,
+      "non_tech": 130,
+      "summary_labeled": 149,
       "fulltext_labeled": 39
     }
   },
@@ -82,14 +82,14 @@
     "id": "week_2026-12-21_2026-12-27",
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
-    "generated_at": "2026-12-23T09:33:20Z",
+    "generated_at": "2026-12-23T18:39:17Z",
     "changes_count": 5
   },
   "counts": {
     "pillars": 8,
-    "articles": 214,
+    "articles": 221,
     "dossiers": 33,
-    "live_rss": 151,
+    "live_rss": 158,
     "wave_import": 0,
     "data_brief": 30,
     "market_indicators": 28,
@@ -100,7 +100,7 @@
     "timeline_nodes": 19,
     "communities": 11,
     "topics": 6,
-    "guides": 214
+    "guides": 221
   },
   "fred": {
     "ok": 2,
@@ -109,8 +109,8 @@
       {
         "name": "FRED HY OAS (CSV)",
         "status": "ok",
-        "as_of": "2026-12-21",
-        "value": 3.57,
+        "as_of": "2026-12-22",
+        "value": 3.58,
         "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2"
       },
       {
@@ -124,8 +124,8 @@
   },
   "ingest_runs": [
     {
-      "id": 293,
-      "run_id": "run_20261223T093310Z",
+      "id": 306,
+      "run_id": "run_20261223T183858Z",
       "source_name": "FRED HY OAS (CSV)",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2",
       "source_type": "csv",
@@ -133,13 +133,13 @@
       "status": "ok",
       "items_fetched": 1,
       "http_status": 200,
-      "latency_ms": 54,
+      "latency_ms": 283,
       "error_message": "series=BAMLH0A0HYM2",
-      "ran_at": "2026-12-23T09:33:10Z"
+      "ran_at": "2026-12-23T18:38:58Z"
     },
     {
-      "id": 294,
-      "run_id": "run_20261223T093310Z",
+      "id": 307,
+      "run_id": "run_20261223T183858Z",
       "source_name": "FRED WALCL (CSV)",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=WALCL",
       "source_type": "csv",
@@ -147,13 +147,13 @@
       "status": "ok",
       "items_fetched": 1,
       "http_status": 200,
-      "latency_ms": 41,
+      "latency_ms": 203,
       "error_message": "series=WALCL",
-      "ran_at": "2026-12-23T09:33:10Z"
+      "ran_at": "2026-12-23T18:38:59Z"
     },
     {
-      "id": 295,
-      "run_id": "run_20261223T093310Z",
+      "id": 308,
+      "run_id": "run_20261223T183858Z",
       "source_name": "Federal Reserve Press",
       "source_url": "https://www.federalreserve.gov/feeds/press_all.xml",
       "source_type": "rss",
@@ -161,13 +161,13 @@
       "status": "ok",
       "items_fetched": 0,
       "http_status": 200,
-      "latency_ms": 29,
+      "latency_ms": 73,
       "error_message": "skipped_dups=3;limit=3",
-      "ran_at": "2026-12-23T09:33:10Z"
+      "ran_at": "2026-12-23T18:38:59Z"
     },
     {
-      "id": 296,
-      "run_id": "run_20261223T093310Z",
+      "id": 309,
+      "run_id": "run_20261223T183858Z",
       "source_name": "NPR Economy",
       "source_url": "https://feeds.npr.org/1017/rss.xml",
       "source_type": "rss",
@@ -175,13 +175,13 @@
       "status": "ok",
       "items_fetched": 0,
       "http_status": 200,
-      "latency_ms": 363,
+      "latency_ms": 129,
       "error_message": "skipped_dups=3;limit=3",
-      "ran_at": "2026-12-23T09:33:10Z"
+      "ran_at": "2026-12-23T18:38:59Z"
     },
     {
-      "id": 297,
-      "run_id": "run_20261223T093310Z",
+      "id": 310,
+      "run_id": "run_20261223T183858Z",
       "source_name": "Calculated Risk",
       "source_url": "https://www.calculatedriskblog.com/feeds/posts/default?alt=rss",
       "source_type": "rss",
@@ -189,13 +189,13 @@
       "status": "ok",
       "items_fetched": 0,
       "http_status": 200,
-      "latency_ms": 307,
+      "latency_ms": 653,
       "error_message": "skipped_dups=3;limit=3",
-      "ran_at": "2026-12-23T09:33:11Z"
+      "ran_at": "2026-12-23T18:38:59Z"
     },
     {
-      "id": 298,
-      "run_id": "run_20261223T093310Z",
+      "id": 311,
+      "run_id": "run_20261223T183858Z",
       "source_name": "U.S. DoD News",
       "source_url": "https://www.defense.gov/DesktopModules/ArticleCS/RSS.ashx?max=10&ContentType=1&Site=945",
       "source_type": "rss",
@@ -203,13 +203,13 @@
       "status": "ok",
       "items_fetched": 0,
       "http_status": 200,
-      "latency_ms": 102,
+      "latency_ms": 335,
       "error_message": "skipped_dups=3;limit=3",
-      "ran_at": "2026-12-23T09:33:11Z"
+      "ran_at": "2026-12-23T18:39:00Z"
     },
     {
-      "id": 299,
-      "run_id": "run_20261223T093310Z",
+      "id": 312,
+      "run_id": "run_20261223T183858Z",
       "source_name": "CleanTechnica",
       "source_url": "https://cleantechnica.com/feed/",
       "source_type": "rss",
@@ -217,13 +217,13 @@
       "status": "ok",
       "items_fetched": 3,
       "http_status": 200,
-      "latency_ms": 83,
+      "latency_ms": 72,
       "error_message": "limit=3",
-      "ran_at": "2026-12-23T09:33:11Z"
+      "ran_at": "2026-12-23T18:39:00Z"
     },
     {
-      "id": 300,
-      "run_id": "run_20261223T093310Z",
+      "id": 313,
+      "run_id": "run_20261223T183858Z",
       "source_name": "LessWrong",
       "source_url": "https://www.lesswrong.com/feed.xml?view=curated-rss",
       "source_type": "rss",
@@ -231,27 +231,27 @@
       "status": "ok",
       "items_fetched": 0,
       "http_status": 200,
-      "latency_ms": 138,
+      "latency_ms": 230,
       "error_message": "skipped_dups=3;limit=3",
-      "ran_at": "2026-12-23T09:33:11Z"
+      "ran_at": "2026-12-23T18:39:01Z"
     },
     {
-      "id": 301,
-      "run_id": "run_20261223T093310Z",
+      "id": 314,
+      "run_id": "run_20261223T183858Z",
       "source_name": "TechCrunch",
       "source_url": "https://techcrunch.com/feed/",
       "source_type": "rss",
       "pillar_id": "tech",
       "status": "ok",
-      "items_fetched": 0,
+      "items_fetched": 1,
       "http_status": 200,
-      "latency_ms": 145,
-      "error_message": "skipped_dups=1;limit=1",
-      "ran_at": "2026-12-23T09:33:12Z"
+      "latency_ms": 70,
+      "error_message": "limit=1",
+      "ran_at": "2026-12-23T18:39:01Z"
     },
     {
-      "id": 302,
-      "run_id": "run_20261223T093310Z",
+      "id": 315,
+      "run_id": "run_20261223T183858Z",
       "source_name": "SiliconANGLE",
       "source_url": "https://siliconangle.com/feed/",
       "source_type": "rss",
@@ -259,13 +259,13 @@
       "status": "ok",
       "items_fetched": 1,
       "http_status": 200,
-      "latency_ms": 582,
+      "latency_ms": 288,
       "error_message": "limit=1",
-      "ran_at": "2026-12-23T09:33:12Z"
+      "ran_at": "2026-12-23T18:39:01Z"
     },
     {
-      "id": 303,
-      "run_id": "run_20261223T093310Z",
+      "id": 316,
+      "run_id": "run_20261223T183858Z",
       "source_name": "The Hacker News",
       "source_url": "https://feeds.feedburner.com/TheHackersNews",
       "source_type": "rss",
@@ -273,13 +273,13 @@
       "status": "ok",
       "items_fetched": 1,
       "http_status": 200,
-      "latency_ms": 98,
+      "latency_ms": 353,
       "error_message": "limit=1",
-      "ran_at": "2026-12-23T09:33:13Z"
+      "ran_at": "2026-12-23T18:39:01Z"
     },
     {
-      "id": 304,
-      "run_id": "run_20261223T093310Z",
+      "id": 317,
+      "run_id": "run_20261223T183858Z",
       "source_name": "Hacker News",
       "source_url": "https://hnrss.org/frontpage",
       "source_type": "rss",
@@ -287,23 +287,23 @@
       "status": "ok",
       "items_fetched": 1,
       "http_status": 200,
-      "latency_ms": 3164,
+      "latency_ms": 1553,
       "error_message": "limit=1",
-      "ran_at": "2026-12-23T09:33:13Z"
+      "ran_at": "2026-12-23T18:39:02Z"
     },
     {
-      "id": 305,
-      "run_id": "run_20261223T093310Z",
+      "id": 318,
+      "run_id": "run_20261223T183858Z",
       "source_name": "CRS local reads",
       "source_url": "https://www.everycrsreport.com/reports.csv",
       "source_type": "html",
       "pillar_id": "demographics",
       "status": "ok",
-      "items_fetched": 1,
+      "items_fetched": 0,
       "http_status": 200,
-      "latency_ms": 4411,
+      "latency_ms": 12852,
       "error_message": "",
-      "ran_at": "2026-12-23T09:33:16Z"
+      "ran_at": "2026-12-23T18:39:04Z"
     }
   ],
   "failed_sources": 0
