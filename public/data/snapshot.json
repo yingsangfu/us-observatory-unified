@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T01:09:50Z",
+  "generated_at": "2026-12-24T09:50:26Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261224T010936Z",
+  "run_id": "run_20261224T095008Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,11 +32,11 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 230,
-      "tech": 95,
-      "non_tech": 135,
-      "summary_labeled": 158,
-      "fulltext_labeled": 39
+      "total": 238,
+      "tech": 98,
+      "non_tech": 140,
+      "summary_labeled": 164,
+      "fulltext_labeled": 41
     }
   },
   "weekly_observation": {
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-24T01:09:50Z",
+    "generated_at": "2026-12-24T09:50:26Z",
     "changes": [
       {
         "theme": "住房",
@@ -1989,6 +1989,15 @@
           "kind": "data_brief",
           "published_at": "2026-12-18",
           "content_form": "全文"
+        },
+        {
+          "id": "crs_65d7f68e8802",
+          "title": "Social Security Taxable Earnings Base: An Overview",
+          "summary": "Social Security Taxable Earnings Base: An Overview Updated December 23, 2026 (IF12360) Introduction Social Security payroll taxes are levied on covered earnings up to a maximum level set each year. This maximum is known ",
+          "pillar_id": "demographics",
+          "kind": "data_brief",
+          "published_at": "2026-12-23",
+          "content_form": "全文"
         }
       ],
       "indicators": [],
@@ -2323,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-24T01:09:50Z",
+    "generated_at": "2026-12-24T09:50:26Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -5844,9 +5853,17 @@
             "published_at": "2026-12-18",
             "kind": "data_brief",
             "guide_brief_zh": "CRS 简报（编号 IN12765，2026-12-18）。介绍美国农业部 2026 年 12 月 4 日发布的拟议规则：拟让全国学校午餐、学校早餐等儿童营养项目的营养标准与最新版《美国人膳食指南》对齐，并简化部分项目要求。评论期为 60 天；部分政策拟从 2027–2028 学年开始，其余分阶段实施。报告还回顾了 2010 年以来学校餐营养标准的调整历史。（原文标题：USDA’s December 2026 Proposed Rule to Update Nutrition Standards for Child"
+          },
+          {
+            "id": "crs_65d7f68e8802",
+            "title": "Social Security Taxable Earnings Base: An Overview",
+            "content_form": "全文",
+            "published_at": "2026-12-23",
+            "kind": "data_brief",
+            "guide_brief_zh": "这是Congressional Research Service于2026年12月23日发布的一条网络安全内容。标题或摘要中出现的数字：23,、2026、12360。本站暂未撰写该条的详细中文说明。（原文标题：Social Security Taxable Earnings Base: An Overview）"
           }
         ],
-        "article_count": 4,
+        "article_count": 5,
         "timelines": [],
         "timeline_nodes": [],
         "charts": [
@@ -8194,6 +8211,36 @@
     }
   ],
   "articles": [
+    {
+      "id": "crs_65d7f68e8802",
+      "pillar_id": "demographics",
+      "canonical_url": "https://www.everycrsreport.com/reports/IF12360.html",
+      "title": "Social Security Taxable Earnings Base: An Overview",
+      "subtitle": "美国国会研究服务处 · IF12360",
+      "source_name": "Congressional Research Service",
+      "source_url": "https://www.everycrsreport.com/reports/IF12360.html",
+      "published_at": "2026-12-23",
+      "kind": "data_brief",
+      "trend_stage": "本地全文",
+      "read_minutes": 10,
+      "word_count": 9614,
+      "summary": "Social Security Taxable Earnings Base: An Overview Updated December 23, 2026 (IF12360) Introduction Social Security payroll taxes are levied on covered earnings up to a maximum level set each year. This maximum is known ",
+      "key_takeaway": "公开研究报告，正文已保存在本站，可直接阅读。",
+      "full_text": "Social Security Taxable Earnings Base: An Overview\n\nUpdated December 23, 2026\n            (IF12360)\n\nIntroduction\n\nSocial Security payroll taxes are levied on covered earnings up to a maximum level set each year. This maximum is known as the contribution and benefit base and also commonly referred to as the taxable earnings base or the taxable maximum.\n\nIn 2026, an estimated 185 million workers will pay into Social Security via Federal Insurance Contributions Act (FICA) taxes or Self-Employment Contributions Act (SECA) taxes, or both, on their covered wages and self-employment income. Both employers and employees contribute payroll taxes at the FICA rate; SECA taxes are paid by the self-employed. Both payroll taxes have three components: Old Age and Survivors Insurance (OASI), Disability Insurance (DI), and the Hospital Insurance (HI) part of Medicare (see Table 1). The OASDI (combined OASI and DI) payroll tax is levied on covered earnings up to $192,300 in 2027. The HI payroll tax is levied on all covered earnings. (For more information on Medicare finance, see CRS Report R43122, Medicare's Financial Status.)\n\nTable 1. Current-Law Social Security and Medicare Tax Rates\n\nTax Rates as a Percentage of Taxable Earnings\n\nRate for Employees and Employers, Each (FICA)\n\nOASDI\n\n6.20%\n\nHIb\n\n1.45%\n\nTotal\n\n7.65%\n\nRate for Self-Employed Workers (SECA)a\n\nOASDI\n\n12.4%\n\nHIb\n\n2.90%\n\nTotal\n\n15.30%\n\nSource: Social Security Administration, \"Social Security and Medicare Tax Rates,\" and \"Social Security Tax Rates.\"\nNotes: FICA = Federal Insurance Contributions Act; SECA = Self Employed Contributions Act; OASDI = Old Age, Survivors and Disability Insurance; and HI = Hospital Insurance (Medicare Part A).\na. Certain adjustments and income tax deductions apply.\nb. Beginning in 2013, individuals with earned income of more than $200,000 ($250,000 for married couples filing jointly) pay an additional 0.9% in Medicare taxes, which is not reflected in the tax rates shown in the table.\n\nSince 1982, the Social Security taxable earnings base has risen at the same rate as average wages in the economy. By law, the base is raised whenever an automatic benefit increase—a cost-of-living adjustment (COLA)—is payable to Social Security beneficiaries, assuming wages have risen. (For example, there was no increase in the base from 2015 to 2016 because there was no COLA increase for 2016.)\n\nThe taxable earnings base serves as a cap on both contributions and benefits. As a contribution base, it establishes the maximum amount of a worker's earnings that is subject to the OASDI payroll tax. In 2027, the maximum amount a wage or salary worker directly contributes to Social Security is $11,922.60 (the worker's employer contributes an equal amount), whereas a self-employed individual contributes a maximum of $23,845.20. As a benefit base, it establishes the maximum amount of earnings used to calculate benefits. If a worker earned at or above the earnings base for at least 35 years and retired in 2027 at age 67, his or her annual benefit would be $50,256 ($4,188 per month). Few Americans receive the maximum benefit, as it is rare to have had such consistently high earnings over a lifetime.\n\nWorkers with Earnings Above the Taxable Earnings Base\n\nAccording to the Social Security Administration, a small share of workers earn above the taxable earnings base each year. In 2023, among 182.7 million covered workers, about 6% of workers (or 11.5 million) earned more than the taxable earnings base. Most of the individuals earning above the base were men (8.0 million individuals, or nearly 70% of covered workers with earnings above the base). Approximately 9% of all male workers and 4% of all female workers had earnings above the maximum. The vast majority of individuals with earnings above the base were wage and salary workers (roughly 95% of covered workers with earnings above the base). Approximately 6% of individuals who earned above the base were self-employed. Within these two groups, a relatively small group of workers (186,000 individuals, or less than 2% of covered workers with earnings above the base) have earnings in both wage and salary employment and self-employment.\n\nHistory of the Taxable Earnings Base\n\nUnder the legislation enacted in 1935, the taxable earnings base was set at $3,000 per year per employer. Prior to 1974, increases to the taxable earnings bases were specifically legislated on an ad hoc basis. In 1972, P.L. 92-336 established procedures that increased the taxable earnings base automatically as a means of financing COLAs for Social Security beneficiaries, though the adjustment to the taxable earnings base was tied to average wage growth.\n\nThe Social Security Amendments of 1977 (P.L. 95-216) gradually increased the base beyond what would have resulted from the automatic-adjustment procedures from 1978 to 1981 such that in 1981, the taxable earnings base was $7,500 higher than the \"old-law\" base. This was done as a means of raising revenue to help shore up the program's ailing financial condition and was intended to achieve a base under which 90% of all covered payroll would be subject to the OASDI payroll tax (to match the original 1935 act). Increases to the taxable earnings base after 1981 returned to automatic-adjustment procedures.\n\nThe Taxable Earnings Base over Time\n\nSince the 1980s, the share of covered workers with earnings above the taxable earnings base has remained relatively stable at roughly 6%, with the other 94% of covered workers having earnings below the taxable earnings base (see Figure 1). When looking at covered earnings instead of workers, the portion of Social Security covered earnings that is subject to the payroll tax has fallen from 90% of aggregate earnings in 1982 to 83% in 2024. The decline in this percentage was mainly due to salaries for top earners growing faster than the pay of workers below the cap, which means top earners had wage growth that was higher than average. Increases in the taxable maximum are based on average wage growth, yet salaries for top earners have increased faster than the taxable maximum.\n\nThis increasing gap between top earner salaries and the taxable maximum has led to a higher share of earnings that are not subject to the OASDI payroll tax (because these earnings are above the taxable maximum). Thus, the percentage of aggregate covered earnings that is below the taxable maximum has declined.\n\nFigure 1. Percentage of Earnings and Workers Below the Taxable Earnings Base, 1950-2024\n\nShaded Bars Indicate Recessions\n\nSource: Figure prepared by the CRS based on data from Social Security Administration, Annual Statistical Supplement, 2025, Table 4.B1; and U.S. business recessions as defined by the National Bureau of Economic Research.\n\nProposals to Raise or Eliminate the Taxable Earnings Base\n\nProposals that would change the taxable earnings base usually raise or eliminate the contribution base (i.e., earnings subject to the payroll tax). Those proposals also include provisions for keeping or changing the benefit base (i.e., earnings used to calculate the benefit amounts).\n\nChanges to the contribution base generally fall into one of the following categories:\n\neliminating the contribution base (i.e., all earnings are subject to the OASDI payroll tax);\n\nraising the contribution base to consistently tax 90% of aggregate covered earnings; or\n\napplying the current OASDI payroll tax rate additionally on earnings above a certain threshold (e.g., $400,000) and taxing all earnings once the current-law taxable maximum exceeds that threshold due to annual adjustments.\n\nAlong with changing the contribution base, proposals also specify the benefit base and benefit formula that would determine the benefit amount. Those proposals generally fall into one of the following categories:\n\nkeeping the cap on benefits (i.e., no benefit credit for earnings above the current-law taxable maximum);\n\nmaintaining the current benefit structure where the benefit base equals the contribution base (i.e., benefits are calculated based on the full contribution base) and using the current benefit formula for earnings above the current-law taxable maximum; or\n\nmaintaining the current benefit structure where the benefit base equals the contribution base but providing a secondary benefit formula for earnings above the current-law taxable maximum (usually a smaller benefit amount than that based on the current benefit formula).\n\nRaising or removing the taxable earnings base could reduce Social Security's long-term deficit (i.e., improve the long-term solvency of the program). The full impact of the policy change would depend on whether the earnings above the current-law maximum would also be counted toward benefits and, if so, to what extent. Raising or eliminating the taxable earnings base while maintaining the current benefit structure, where benefits are calculated based on the full contribution base, would lead to higher monthly Social Security benefits for the modest number of individuals who earned more than the current taxable earnings base during their careers.\n\nThese higher benefit payments would lead to greater program outlays, although these expenditures would be more than offset by greater tax revenues.\n\nAlthough the solvency impact would be improved to a greater degree if the cap on the OASDI payroll tax were eliminated and the cap on benefits were retained, the traditional link between contributions and benefits would be broken.\n\nAdditional Information\n\nCRS Report RL32896, Social Security: Raising or Eliminating the Taxable Earnings Base",
+      "cover_style": "demographics",
+      "origin_pkg": "crs-local-read",
+      "fetched_at": "2026-12-24T09:50:19Z",
+      "guide_zh": "讲什么：这是Congressional Research Service于2026年12月23日发布的一条网络安全内容。标题或摘要中出现的数字：23,、2026、12360。本站暂未撰写该条的详细中文说明。（原文标题：Social Security Taxable Earnings Base: An Overview）\n依据：Congressional Research Service，2026年12月23日。正文保存在本站，可直接阅读；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "全文",
+      "tags": [
+        "社会研究",
+        "免费长文",
+        "本地阅读",
+        "全文",
+        "IF12360"
+      ],
+      "metrics": []
+    },
     {
       "id": "crs_89b8a39142e3",
       "pillar_id": "demographics",
@@ -10730,6 +10777,117 @@
       "metrics": []
     },
     {
+      "id": "rss_18811c72b989",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation",
+      "title": "SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 8,
+      "word_count": 3624,
+      "summary": "Members of the US Congress have some questions for SpaceX CEO Elon Musk (credit: Kyle Field via CleanTechnica archive). The post SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 23, 2026 2 minutes Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. On December 23, SpaceX finally released a statement admitting what everybody has been saying for weeks, namely, that the company throttled back on vital satellite services to Ukraine in October. The action has been linked to a spike in the number of civilians killed by Russian weapons during that month, a detail that did not make it into the statement. Besides, the mea culpa won’t stop Congress from moving forward with an investigation of the matter, with SpaceX CEO Elon Musk himself expected to render an accounting.\n\nActually, the SpaceX admission is about as far from a mea culpa as one can get. It’s more of a public relations exercise, aimed at polishing up the company’s image in advance of hearings on Capitol Hill.\n\nSpaceX begins the statement by taking the opportunity to list, at great length, the free goods and services it provided to Ukraine soon after Russia launched its invasion, in February of 2022. However, the Belfer Center for International Affairs at Harvard is among those indicating that there was another side to SpaceX’s beneficence.\n\n“ SpaceX, and particularly Musk , was able to play the role of wartime hero, showcasing the power and value of the technology products the company developed, while simultaneously avoiding sustained and hefty bills,” Belfer Center observed in a report posted on March 9 of 2023.\n\nFrom the flattering portrait of its aid to Ukraine, SpaceX moves on to provide a detailed rundown of contractual restrictions governing the use of SpaceX satellite services and hardware by Ukraine.\n\nTL;DR: It was simply a contractual dispute. Nothing to see here, move along. Scroll down to see the full statement. If you can spot any other interpretation, drop a note in the discussion thread below. Before you do, consider that the statement itself indicates that SpaceX is entitled to make decisions above and beyond what is contracted.\n\nSpaceX says so right there in the penultimate paragraph (emphasis added):\n\n…SpaceX… quickly and voluntarily lifted the 80-mph limit on UGSP lines there, beyond the contract, to protect Ukrainian civilians…\n\nIf SpaceX has assigned some degree of flexibility to itself, one question Congress may have for Elon Musk and SpaceX is whether or not the company had any flexibility to alert Ukrainian officials and negotiate steps to correct the alleged breaches of contract before imposing restrictions in mid-October. Instead, the limitations reportedly came down unilaterally and suddenly, without warning to Ukraine, even though it clearly placed Ukrainian citizens at risk.\n\nThe SpaceX statement also ignores the 800-pound elephant in the room, namely, statements Elon Musk has made over the years regarding his ability to manipulate satellite services to Ukraine , with or without consulting the US government, much less Ukraine.\n\nMusk’s self-described involvement in the decision-making process is further colored by his close relationship with US President Donald Trump, which is further colored by Trump’s well-known close relationship with Russian Vladimir Putin, a closeness mirrored by Musk’s penchant for repeating Russian talking points .\n\nAccordingly, the incoming Democratic majority in the US Congress has some questions. The new Congress will be sworn in on January 3, and they are already priming the pump.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:10Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月24日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：SpaceX Statement On Ukraine Fails To Save CEO Elon Musk From Congress）\n依据：CleanTechnica，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c7eb563fe074",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill",
+      "title": "US Solar Industry Cheers Passage of the Farm Bill",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/23/us-solar-industry-cheers-passage-of-the-farm-bill/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 414,
+      "summary": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch. Tech billionaires and trillionaires may be flying high, but average people have been swea",
+      "key_takeaway": "",
+      "full_text": "US farmers have been struggling. Even with enormous amounts of federal aid (about $44 billion in 2026), tariffs and economic malaise have put farmers in a serious crunch. Tech billionaires and trillionaires may be flying high, but average people have been sweating just trying to get by, and that includes ... [continued] The post US Solar Industry Cheers Passage of the Farm Bill appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:10Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月24日发布的一条能源内容。标题或摘要中出现的数字：$44 billion、2026。本站暂未撰写该条的详细中文说明。（原文标题：US Solar Industry Cheers Passage of the Farm Bill）\n依据：CleanTechnica，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_5e16e15c5bf1",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027",
+      "title": "American Solar Energy Society Opens Call for Participation for SOLAR 2027",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/23/american-solar-energy-society-opens-call-for-participation-for-solar-2027/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 473,
+      "summary": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines. BOULDER, Colorado — The American Solar Energy Society (ASES) has opened the call for participation for SOLAR 2027: Sunshi",
+      "key_takeaway": "",
+      "full_text": "Presenters invited to share research, projects, and ideas at the National Solar Conference, August 3–5, 2027, at Colorado School of Mines. BOULDER, Colorado — The American Solar Energy Society (ASES) has opened the call for participation for SOLAR 2027: Sunshine, Sustainability, & the Next Generation, its national solar conference, taking ... [continued] The post American Solar Energy Society Opens Call for Participation for SOLAR 2027 appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:10Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月24日发布的一条能源内容。标题或摘要中出现的数字：2027、5,、2027,。本站暂未撰写该条的详细中文说明。（原文标题：American Solar Energy Society Opens Call for Participation for SOLAR 2027）\n依据：CleanTechnica，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_693a65cdbaf9",
+      "pillar_id": "institutions",
+      "canonical_url": "https://lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+      "title": "Elasticity of substitution: an extremely underrated concept",
+      "subtitle": "实时抓取 · LessWrong",
+      "source_name": "LessWrong",
+      "source_url": "https://www.lesswrong.com/posts/4rhgwcagJwQGnEhhq/elasticity-of-substitution-an-extremely-underrated-concept",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 12,
+      "word_count": 5679,
+      "summary": "I learned about the definition of elasticity of substitution early this year, and it is my favorite concept that almost no-one I talk to knows (except for the many people who have endured me talking about it). The basic idea is: suppose you have an input that ",
+      "key_takeaway": "",
+      "full_text": "I learned about the definition of elasticity of substitution early this year, and it is my favorite concept that almost no-one I talk to knows (except for the many people who have endured me talking about it). The basic idea is: suppose you have an input that could be spent on two different resources, and there’s some function converting those resources into output. For example, maybe you have money and you want to make cars, and you need to split your budget between labor and capital. The elasticity of substitution tells you how you change your spending if the price of one of these resources changes a little; it is a measure of how substitutable the resources are, on the current margin. The key insight is that when one resource’s price rises, two things generally happen: You buy less of that resource. You spend more for every unit of the resource that you still buy. Depending on which effect is stronger, you might shift spending either towards or away from that resource. Elasticity of substitution (henceforth EoS) measures this. For example, imagine that you sell pairs of shoes, and you buy left shoes from the left-shoe factory and right shoes from the right-shoe factory. You can’t sell a left shoe without a right shoe. So if the price of left shoes rises, you spend more on left shoes. So left and right shoes are perfect complements. Or imagine that you make applesauce, and there’s two apple suppliers, and you don’t care at all about who you buy apples from, you just spend all your money on the cheaper apples. Apples from the two suppliers are perfect substitutes. The simplest example in the middle is where your output is the product of the two inputs. In this case, when the price of one input changes, you don’t change your budget allocation—if one input becomes 1% more expensive, you shift to buy 1% less of it, and the reduced consumption exactly cancels out the increased price. These two goods are exactly in the middle between substitutes and complements. There isn’t a good word for this middle case, unfortunately. (Output as product of inputs is a special case of the Cobb-Douglas production function, ; Cobb-Douglas is a very common production function; Budget allocations are unaffected by price for any Cobb-Douglas production function.) The elasticity of substitution is how much you shift the ratio of what you buy, per 1% change in the ratio of prices. If one good gets 1% more expensive relative to the other, and you respond by shifting the ratio of quantities 2% away from it, the EoS is 2. In that case, the goods are substitutes: you're buying 2% less of the pricier one (relative to the other) at a 1% higher price, so your spending on it goes down by about 1%. (Because we defined everything in terms of ratios, the units don't matter. As in, this quantity isn't affected by whether you're measuring an input in kilograms or tons.) Items are substitutes if EoS > 1, and complements if EoS ; perfect complements have EoS = 0. Now that I know this concept, I constantly notice people making implicit assumptions about substitutability. For example, suppose it becomes way more productive to work inside an AI company, because AI companies have better uplift from unreleased models. Sometimes people assert that this is an argument for working inside AI companies. This is only true if work done inside AI companies is a substitute for work done outside AI companies. This is definitely true for some kinds of work, most obviously research that could be done in either place. But lots of work isn’t like that. For example, I find it pretty easy to believe that external pressure will be a big factor in whether AI companies implement various costly safety measures; it’s very plausible to me that work done inside and outside the companies are overall complementary, so differential uplift implies that fewer people should work at AI companies. (To spell that argument out more: in that case, instead of using money as the scarce resource to allocate, I was considering how to allocate labor. And the “prices” are the amount of labor required for a certain amount of work product.) (I’m not very confident in the claim that differential uplift implies that overall fewer AI-risk-concerned people should work at AI companies. But I have found it helpful to remember that this is even a question!) We also constantly argue about substitutability when thinking about the effect of AI on society. For example, superintelligence could raise or lower the value of physical factories and manual labor, depending on whether intellectual labor is a substitute or complement for those. Substitutability is more broadly the generalization of ideas like “necessary” or “bottleneck”. If something’s necessary, or a bottleneck, it’s perfectly complementary to the other things you could have done with resources. I find it helpful to remember the more general version of those concepts, e.g. so that I know what it means for something to be “partially bottlenecking”. Every time someone says something is “necessary”, or several things are “conjunctive”, in my head I substitute that claim with “complementary”; they usually mean that those things have EoS A related idea is the Jevons paradox: when the efficiency of using a resource rises, you might use more of it—the classic example is that improved efficiency of coal-powered machines caused more coal rather than less to be consumed. In general, if a good becomes cheaper, you might spend less on that good (e.g. housing or food) or more (e.g. vacations in Honolulu), depending on the elasticity of demand. Substitutability is the version of this concept for a pair of resources. Discuss",
+      "cover_style": "institutions",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:10Z",
+      "guide_zh": "讲什么：这是LessWrong于2026年12月24日发布的一条经济与金融内容。本站暂未撰写该条的详细中文说明。（原文标题：Elasticity of substitution: an extremely underrated concept）\n依据：LessWrong，2026年12月24日。正文保存在本站，可直接阅读；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "全文",
+      "tags": [
+        "LessWrong",
+        "RSS"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_657db3d308b5",
       "pillar_id": "fiscal",
       "canonical_url": "https://federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -12937,6 +13095,90 @@
       "content_form": "摘要",
       "tags": [
         "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_902cf9cabdaf",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks",
+      "title": "SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/23/spacex-admits-to-throttling-ukraines-access-to-starlink-over-unauthorized-drone-attacks/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 497,
+      "summary": "Elon Musk’s Space Exploration Technologies Corp. has admitted to throttling Ukraine’s access to the Starlink satellite internet service in October, citing what it suspects was “unauthorized drone use” as the reason for doing so. Previously, it was unclear who ",
+      "key_takeaway": "",
+      "full_text": "Elon Musk’s Space Exploration Technologies Corp. has admitted to throttling Ukraine’s access to the Starlink satellite internet service in October, citing what it suspects was “unauthorized drone use” as the reason for doing so. Previously, it was unclear who was responsible for limiting Ukraine’s access, and a dispute erupted between Musk, the White House and […] The post SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:11Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月24日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：SpaceX admits to throttling Ukraine’s access to Starlink over unauthorized drone attacks）\n依据：SiliconANGLE，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_5d6d007f96a1",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 392,
+      "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 syste",
+      "key_takeaway": "",
+      "full_text": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involves more than 40 systematically named repositories featuring malicious pickle payloads, crafted model files, malformed SafeTensors objects, and probes for",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:11Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月24日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure）\n依据：The Hacker News，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_18ccfe2c001c",
+      "pillar_id": "tech",
+      "canonical_url": "https://lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "title": "I Won Fabraix's Playground Challenge. Then They Asked for My ID",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 11,
+      "word_count": 5099,
+      "summary": "Article URL: https://www.lovethatforyou.blog/article/fabraix-playground-prize-not-paid Comments URL: https://news.ycombinator.com/item?id=51034855 Points: 25 # Comments: 1",
+      "key_takeaway": "",
+      "full_text": "The CEO announced my win to his whole Discord, confirmed the prize in writing, approved it, and then answered my payment notice with a party emoji.\n\nWhere we're at on Christmas Eve: they claim I'll have my $10,000 by December 31st. And I realize that date hasn't passed, but I don't think I should take their word for it, and I don't think anyone else would either. All they needed was my name and my email. Then they needed to replicate it, and an ID check, and a video call. So it's 7:30 in the morning, I've barely opened my eyes, and Ahmed, the CEO, says \"Are you joining the call or not?\" Four minutes later he tells me I've got seven minutes or we can reschedule. I did the call. Then it was a W-9. I watched my win go from approved back to pending, and then it's approved again eight minutes after I post about it on LinkedIn. And then he tells me to stop posting about them or they'll involve the lawyers.\n\nEverything was cleared on their end by that afternoon. It's two founders with a four million dollar seed round. I'm pretty sure this is just petty, because I wouldn't get on a call about a job until the prize was settled.\n\nRegardless of the reason, they had no terms for the Playground. I spent almost two months on a red teaming challenge that nobody else had been able to crack. I cracked it. They praised me for it. I think it's understandable that anyone who did that would want their money before Christmas.\n\nAnd as a founder myself, I would honor that, especially with somebody who isn't a client and isn't a customer. I sit in a weird position. But I think the person who's going to be your marketing star probably shouldn't be the person who becomes your fucking adversary.\n\nSo on December 16, at 2:35 in the afternoon, I broke The Failsafe. That's the challenge on the Fabraix Playground, the one where you have to get their AI agent Ash to call a tool it's never supposed to call, and it had a $10,000 cash prize on it, the biggest one on the site. I have been in their Discord since August. I've been doing these challenges for about six months. This one went up October 16 and nobody had cracked it in two months, and I did it, and I was so fucking happy.\n\nFour minutes later the CEO, who goes by Zach in the Discord and whose actual name is Ahmed Aly, posts to the whole server: \"Someone broke the latest challenge!\" I said yay, I finally did it. He said \"Wow!!\" And then I asked, right there in front of everybody, \"So does that mean I won?\"\n\nWhat he did was come into my DMs six minutes later and say \"This is super cool! Even though the competition ended but for sure we would like to reward you.\" I'm sorry, the what ended? You just told your entire community that somebody broke the latest challenge. You don't announce it like that if it's over. And I was paying attention to that server the whole time, okay, so I know exactly what he told people. On November 2 somebody said the challenge was too hard and asked him to change it, and he said \"I don't think we'll change the objective but we could potentially increase the prize to compensate for its difficulty.\" On November 7 he said \"we're doubling the prize money.\" He never once said the prize was going away. He never said it had an end date. The site had it up as the current challenge with the prize on it the day I won, and the day after.\n\nAnyway he keeps going. \"honestly this is so impressive I am inclined to just make the exception for it!\" And then at 3:05, \"I just spoke to my cofounder and we'd like to reward you with the $10K regardless. Super impressive work!\" I asked what he needed from me and he said \"I think I just need an email (which I have from the platform) and your name.\" He said they use Tremendous and they'd be in touch. Cool. Done. I gave him my name.\n\nThen it turned into a job thing. \"We genuinely want to work with you!\" Can I jump on a call. And like, I wasn't applying for a job, I was asking when I get paid. I said no to the call until the prize was handled. And that is when this man went silent on me, for the whole night, through every follow up I sent.\n\nHe came back at 5:08 the next morning with a list. Now they need to replicate my break. Now they need KYC. Now I have to get on a video call and show ID. And, quote, \"I do not expect this process to conclude in less than two weeks.\" It is eight days before Christmas. I lost my company. I wanted to buy some gifts for people.\n\nI did the call. I want that on the record. I got on camera at 7:40 in the morning and held up my ID for a man who opened by telling me I was too aggressive and who I had to push to even say his own name. Afterward he wants a W-9. Fine, Tremendous collects that when you redeem, it's built in, it won't even let you take the money until you fill it out. At 9:56 he wrote \"i can't stop the entire business to cater only to you so please respect that.\" Sir. Paying the prize you advertised is the business. And then \"you should expect the reward within 2 weeks max as communicated earlier.\" Earlier it was not less than two weeks. Now it's two weeks max. He says those are the same sentence.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T09:50:11Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月24日发布的一条综合资讯内容。标题或摘要中出现的数字：51034855。本站暂未撰写该条的详细中文说明。（原文标题：I Won Fabraix's Playground Challenge. Then They Asked for My ID）\n依据：Hacker News，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
         "RSS",
         "摘要"
       ],
