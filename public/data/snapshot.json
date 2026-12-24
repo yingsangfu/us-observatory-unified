@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24T09:50:26Z",
+  "generated_at": "2026-12-24T18:17:49Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261224T095008Z",
+  "run_id": "run_20261224T181730Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 238,
-      "tech": 98,
-      "non_tech": 140,
-      "summary_labeled": 164,
+      "total": 246,
+      "tech": 101,
+      "non_tech": 145,
+      "summary_labeled": 172,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-24T09:50:26Z",
+    "generated_at": "2026-12-24T18:17:49Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-24T09:50:26Z",
+    "generated_at": "2026-12-24T18:17:49Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2478,11 +2478,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.58%",
-        "value_num": 3.58,
+        "value_text": "3.55%",
+        "value_num": 3.55,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-22)",
-        "as_of": "2026-12-22",
+        "delta_text": "FRED 实时 CSV (2026-12-23)",
+        "as_of": "2026-12-23",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2505,7 +2505,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.58%（2026-12-22）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.55%（2026-12-23）"
       },
       {
         "id": "net_interest",
@@ -2656,9 +2656,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.58%",
-                "delta_text": "FRED 实时 CSV (2026-12-22)",
-                "as_of": "2026-12-22",
+                "value_text": "3.55%",
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "as_of": "2026-12-23",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2763,9 +2763,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.58%",
-                "delta_text": "FRED 实时 CSV (2026-12-22)",
-                "as_of": "2026-12-22",
+                "value_text": "3.55%",
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "as_of": "2026-12-23",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3384,14 +3384,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.58,
-              "value_text": "3.58%",
-              "as_of": "2026-12-22",
+              "value": 3.55,
+              "value_text": "3.55%",
+              "as_of": "2026-12-23",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-22)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.58%（2026-12-22，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-22)。"
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.55%（2026-12-23，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
           },
           {
             "id": "vix_history",
@@ -3745,7 +3745,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.58%（2026-12-22）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.55%（2026-12-23）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3887,11 +3887,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.58%",
-            "value_num": 3.58,
+            "value_text": "3.55%",
+            "value_num": 3.55,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-22)",
-            "as_of": "2026-12-22",
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "as_of": "2026-12-23",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4306,9 +4306,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.58%",
-            "delta_text": "FRED 实时 CSV (2026-12-22)",
-            "as_of": "2026-12-22",
+            "value_text": "3.55%",
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "as_of": "2026-12-23",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4401,9 +4401,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.58%",
-                "delta_text": "FRED 实时 CSV (2026-12-22)",
-                "as_of": "2026-12-22",
+                "value_text": "3.55%",
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "as_of": "2026-12-23",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4520,7 +4520,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.58%（2026-12-22），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.55%（2026-12-23），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4528,7 +4528,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.58%（2026-12-22）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.55%（2026-12-23）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4572,11 +4572,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.58%",
-            "value_num": 3.58,
+            "value_text": "3.55%",
+            "value_num": 3.55,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-22)",
-            "as_of": "2026-12-22",
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "as_of": "2026-12-23",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4835,14 +4835,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.58,
-                  "value_text": "3.58%",
-                  "as_of": "2026-12-22",
+                  "value": 3.55,
+                  "value_text": "3.55%",
+                  "as_of": "2026-12-23",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-22)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.58%（2026-12-22，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-22)。"
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.55%（2026-12-23，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
               },
               {
                 "id": "vix_history",
@@ -4985,9 +4985,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.58%",
-            "delta_text": "FRED 实时 CSV (2026-12-22)",
-            "as_of": "2026-12-22",
+            "value_text": "3.55%",
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "as_of": "2026-12-23",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5090,9 +5090,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.58%",
-                "delta_text": "FRED 实时 CSV (2026-12-22)",
-                "as_of": "2026-12-22",
+                "value_text": "3.55%",
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "as_of": "2026-12-23",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -7210,11 +7210,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.58%",
-      "value_num": 3.58,
+      "value_text": "3.55%",
+      "value_num": 3.55,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-22)",
-      "as_of": "2026-12-22",
+      "delta_text": "FRED 实时 CSV (2026-12-23)",
+      "as_of": "2026-12-23",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -10888,6 +10888,146 @@
       "metrics": []
     },
     {
+      "id": "rss_0fba489e73ce",
+      "pillar_id": "demographics",
+      "canonical_url": "https://npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "title": "How this year's spending compares to previous years and predictions for the future",
+      "subtitle": "实时抓取 · NPR Economy",
+      "source_name": "NPR Economy",
+      "source_url": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 134,
+      "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "key_takeaway": "",
+      "full_text": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+      "cover_style": "demographics",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:31Z",
+      "guide_zh": "讲什么：这是NPR Economy于2026年12月24日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：How this year's spending compares to previous years and predictions for the future）\n依据：NPR Economy，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "NPR Economy",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_43388a1e644c",
+      "pillar_id": "demographics",
+      "canonical_url": "https://npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+      "title": "Economist discusses the record spending expected this holiday season",
+      "subtitle": "实时抓取 · NPR Economy",
+      "source_name": "NPR Economy",
+      "source_url": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 169,
+      "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+      "key_takeaway": "",
+      "full_text": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+      "cover_style": "demographics",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:31Z",
+      "guide_zh": "讲什么：这是NPR Economy于2026年12月24日发布的一条经济与金融内容。本站暂未撰写该条的详细中文说明。（原文标题：Economist discusses the record spending expected this holiday season）\n依据：NPR Economy，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "NPR Economy",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_35208d5c6a96",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power",
+      "title": "New Strategy Positions Cyber as Tool for National Power",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4685805/new-strategy-positions-cyber-as-tool-for-national-power/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 186,
+      "summary": "The War Department's 2026 Cyber Strategy calls for a bold transformation in how the department employs cyber power, said Katherine E. Sutton, assistant secretary of war for cyber policy.",
+      "key_takeaway": "",
+      "full_text": "The War Department's 2026 Cyber Strategy calls for a bold transformation in how the department employs cyber power, said Katherine E. Sutton, assistant secretary of war for cyber policy.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:32Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月24日发布的一条经济与金融内容。标题或摘要中出现的数字：2026。本站暂未撰写该条的详细中文说明。（原文标题：New Strategy Positions Cyber as Tool for National Power）\n依据：U.S. DoD News，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_08d3cfda442e",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit",
+      "title": "Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/24/fatal-crash-between-tesla-model-3-and-tractor-trailer-results-in-wrongful-death-lawsuit/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 408,
+      "summary": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continues to have trouble making its cars recognize 70 foot long, 8",
+      "key_takeaway": "",
+      "full_text": "SpaceX this week pulled off a stunning achievement — a “double catch” of its reusable rockets. So it is a source of confusion to many why Tesla — which is headed by the same person as SpaceX — continues to have trouble making its cars recognize 70 foot long, 80 ... [continued] The post Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:32Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月24日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Fatal Crash Between Tesla Model 3 And Tractor Trailer Results In Wrongful Death Lawsuit）\n依据：CleanTechnica，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_0991801a44b5",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans",
+      "title": "Germany’s CHP Reform Is a Warning for Its Hydrogen Plans",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/24/germany-chp-reform-warning-hydrogen-plans/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 432,
+      "summary": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller. The government describes its December 16 proposal as suppor",
+      "key_takeaway": "",
+      "full_text": "Germany still expects hydrogen to become the main fuel for decarbonizing much of its combined heat and power fleet. Its cabinet has just approved subsidy rules that make that market look much smaller. The government describes its December 16 proposal as supporting new CHP when renewables cannot meet electricity and ... [continued] The post Germany’s CHP Reform Is a Warning for Its Hydrogen Plans appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:32Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月24日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Germany’s CHP Reform Is a Warning for Its Hydrogen Plans）\n依据：CleanTechnica，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_657db3d308b5",
       "pillar_id": "fiscal",
       "canonical_url": "https://federalreserve.gov/newsevents/pressreleases/enforcement20261217a.htm",
@@ -13179,6 +13319,90 @@
       "content_form": "摘要",
       "tags": [
         "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_dd0bbc144275",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai",
+      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 11,
+      "word_count": 5013,
+      "summary": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
+      "key_takeaway": "",
+      "full_text": "Maven Pet tracks your dog’s vitals so you can chew them over with AI Ram Iyer 8:38 AM PST · December 24, 2026 I never really doubted the fact that health and activity trackers like Fitbits, Apple Watches, and Oura bands are useful, though only recently have I started noticing how much your own life’s context matters for making sense of all the data that is recorded and presented.\n\nIt seems an obvious point, but this observation gained particular weight during my time reviewing Maven Pet ‘s health tracker — a small, rectangular sensor that sits under your dog or cat’s collar and records heart rate, breathing, drinking, licking, physical activity, and other health data. People can usually tell if they’re sick, which may have affected their sleep or activity, but pets can’t tell you how they’re feeling, which leaves their caretakers guessing. And if something looks off, just getting to an answer can cost you time and money in vet visits, tests, and the like.\n\nMaven Pet’s health tracker is aimed at making that guesswork easier. It first builds a seven-day baseline of what your dog or cat’s usual day looks like, and then flags deviations from there. The sensor comes with an app, where you can see your pet’s vitals, a timeline of what they’ve been up to, a log of vet visits and other events you add yourself, charts and graphs of activity, breathing and heart rate trends, and more. Health alerts show up as an AI-generated explanation of what’s happening, which, while useful, felt quite generic to me.\n\nThe company, founded in 2021, seems to be building the app out to serve as a home for all your pet’s health tracking, letting you log vet visits, medications, symptoms, and any significant events. It can even generate a report of three months’ worth of health data, which is more useful than it sounds if your dog is getting examined for something.\n\nAll of this comes as a $168-per-year subscription (or $25 a month, for a six-month minimum), including the sensor.\n\nThe sensor itself is small, barely visible beneath the collar, and holds its charge for about a week. Notably, it doesn’t connect to your phone directly — it records and stores data periodically and uploads it over WiFi to Maven’s servers, from where it is downloaded to your phone. That design choice was ostensibly made to lower the sensor’s power usage, but it does limit data uploads, and therefore your visibility, to places where you’ve already connected the sensor to a WiFi connection. There’s no GPS sensor either, so you can’t track your critter if they’re out and about.\n\nSet-up was smooth: you charge the sensor, create an account, provide details about your pet, connect the sensor to your phone, then set up WiFi. After a week, the device will have collected enough data, which is when the dashboard opens up. You get an Activity tab with details about how active your pet’s been, charted out against a goal the app recommends according to your pet’s age, health, breed, current activity, and medical conditions.\n\nThere are also dedicated tabs for sleep, resting respiration, resting heart rate, drinking, head shaking, licking, and scratching. Heart rate is an important indicator, as variations can be a signal of big changes to health in the long term, as is respiration in breeds prone to breathing issues, like pugs or bullmastiffs. I liked that the sensor automatically tracks scratching and head shaking, as my 14-year-old pup, Bagheera, is prone to ear infections, and scratching and head shaking are common symptoms of those.\n\nOf course, there’s also an AI chatbot. Called Companion, it lets you ask questions about your pet’s health, recent alerts, medical history, upcoming events like vet visits, medication, and more. It can’t do anything more than just give you information, however, so you have to add events, symptoms, and the like yourself.\n\nThe AI implementation isn’t perfect, though that might be because it’s still in beta. The chatbot sometimes gets dates wrong; often forgets previous queries so you can’t have continuous conversations; needs you to be specific if you want it to find something that happened on a certain date; and hallucinates sometimes (when I asked it for details of a vet visit in January, it gave me a date five months ahead).\n\nThat said, Maven Pet worked quite well for keeping an eye on my senior dog’s health. Throughout the month I’ve been using it, Bagheera didn’t have any health issues, so a lot of the alerts — mostly about licking or waking up more than usual — weren’t actually quite useful, though they did make me pay more attention given he gets allergies due to dry skin in winter. I also appreciated how much more I now understand about him — he sleeps an average of 17 hours a day, apparently (what a life!).\n\nThe product proved most useful when I had to travel. I was out of town for five days and had to leave Bagheera at a boarding facility, where he was around unfamiliar people, dogs, and generally a somewhat more stressful environment than home.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:33Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月24日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Maven Pet tracks your dog’s vitals so you can chew them over with AI）\n依据：TechCrunch，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_628a14d8708f",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models",
+      "title": "AI-generated text detector Pangram releases improved system to catch newest frontier models",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/24/ai-generated-text-detector-pangram-releases-improved-system-to-catch-newest-frontier-models/",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 513,
+      "summary": "Pangram Labs Inc., an artificial intelligence research lab that develops AI detection software, Wednesday released Pangram 4.2, improving detection of frontier models, working with challenging writing types and reducing false reports. Pangram is best known for",
+      "key_takeaway": "",
+      "full_text": "Pangram Labs Inc., an artificial intelligence research lab that develops AI detection software, Wednesday released Pangram 4.2, improving detection of frontier models, working with challenging writing types and reducing false reports. Pangram is best known for its AI writing detection tools, which it claims can detect AI-generated text in natural language prose of 50 words […] The post AI-generated text detector Pangram releases improved system to catch newest frontier models appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:33Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月24日发布的一条经济与金融内容。标题或摘要中出现的数字：4.2。本站暂未撰写该条的详细中文说明。（原文标题：AI-generated text detector Pangram releases improved system to catch newest frontier models）\n依据：SiliconANGLE，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c56c5ab286a0",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+      "published_at": "Thu, 24 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 396,
+      "summary": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated mu",
+      "key_takeaway": "",
+      "full_text": "PaperCut has issued an advance warning that threat actors are using artificial intelligence (AI) tools to devise sophisticated attacks against internet-exposed PaperCut NG/MF servers. The software company said it has been made aware of \"complex AI-generated multi-step attacks\" that are being developed and used against NG/MF servers as part of \"targeted exploitation\" efforts, citing information",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-24T18:17:34Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月24日发布的一条经济与金融内容。本站暂未撰写该条的详细中文说明。（原文标题：PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers）\n依据：The Hacker News，2026年12月24日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
         "RSS",
         "摘要"
       ],
