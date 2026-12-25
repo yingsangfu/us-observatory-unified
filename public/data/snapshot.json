@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T01:03:58Z",
+  "generated_at": "2026-12-25T09:52:54Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261225T010351Z",
+  "run_id": "run_20261225T095238Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 250,
-      "tech": 104,
-      "non_tech": 146,
-      "summary_labeled": 176,
+      "total": 254,
+      "tech": 106,
+      "non_tech": 148,
+      "summary_labeled": 180,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-25T01:03:58Z",
+    "generated_at": "2026-12-25T09:52:54Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-25T01:03:58Z",
+    "generated_at": "2026-12-25T09:52:54Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11903,6 +11903,62 @@
       "metrics": []
     },
     {
+      "id": "rss_e63e573cfdcc",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week",
+      "title": "Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/24/two-months-later-is-teslas-robotaxi-still-compounding-at-20-a-week/",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 415,
+      "summary": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly ",
+      "key_takeaway": "",
+      "full_text": "Two months ago, on October 24, I wrote “If Tesla’s Robotaxi Miles Keep Compounding at 20% a Week, the Math Gets Interesting Fast.” Tesla’s unsupervised Robotaxi miles were running at about 558,000 a week, and I asked what would happen if the recent 20% weekly growth held. I said Tesla ... [continued] The post Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week? appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T09:52:39Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月25日发布的一条综合资讯内容。标题或摘要中出现的数字：20%、24,、558,000。本站暂未撰写该条的详细中文说明。（原文标题：Two Months Later, Is Tesla’s Robotaxi Still Compounding At 20% A Week?）\n依据：CleanTechnica，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_fc778d24e0be",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas",
+      "title": "Tesla Delivers 1st Customer Cybercab Just Before Christmas",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/24/tesla-delivers-1st-customer-cybercab-just-before-christmas/",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 425,
+      "summary": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s house. Now, of course, these Cybercabs have very limited ar",
+      "key_takeaway": "",
+      "full_text": "Tesla’s Cybercab is truly alive. The first customer Cybercab has been delivered to a buyer in Austin, Texas. Just a couple days before Christmas, the Cybercab reportedly drove itself to the customer’s house. Now, of course, these Cybercabs have very limited areas where they can operate. The car can’t drive ... [continued] The post Tesla Delivers 1st Customer Cybercab Just Before Christmas appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T09:52:39Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月25日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Tesla Delivers 1st Customer Cybercab Just Before Christmas）\n依据：CleanTechnica，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_ac8681e4441d",
       "pillar_id": "demographics",
       "canonical_url": "https://npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
@@ -15097,6 +15153,62 @@
       "content_form": "摘要",
       "tags": [
         "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_b7bd36802604",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design",
+      "title": "China’s MiniMax is using its most advanced frontier model to enhance domestic chip design",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/24/chinas-minimax-is-using-its-most-advanced-frontier-model-to-enhance-domestic-chip-design/",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 509,
+      "summary": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI. The move comes as China seeks ways to accelerat",
+      "key_takeaway": "",
+      "full_text": "Leading Chinese artificial intelligence model maker MiniMax Group Inc. said today it’s going to collaborate with four domestic electronic design automation software firms to try to enhance their software with AI. The move comes as China seeks ways to accelerate progress in its chipmaking industry amid the threat of stiffer U.S. semiconductor export controls. MiniMax said […] The post China’s MiniMax is using its most advanced frontier model to enhance domestic chip design appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T09:52:40Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月25日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：China’s MiniMax is using its most advanced frontier model to enhance domestic chip design）\n依据：SiliconANGLE，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_7c882282404a",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "title": "iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 394,
+      "summary": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026",
+      "key_takeaway": "",
+      "full_text": "A certificate flaw in iOS let a nearby attacker pose as an iPhone's owner via AirDrop and push a file that opened without a tap, even on phones set to receive only from contacts, security firm Calif reported yesterday. Apple fixed the flaw, tracked as CVE-2026-114015, on Monday in iOS 27.3.1. The advisory that accompanied the fix described only a risk of traffic interception. Research by the",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T09:52:41Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月25日发布的一条网络安全内容。标题或摘要中出现的数字：2026。本站暂未撰写该条的详细中文说明。（原文标题：iOS Certificate Flaw Could Let Nearby Attackers Force iPhones to Open AirDrop PDFs Without a Tap）\n依据：The Hacker News，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
         "RSS",
         "摘要"
       ],
