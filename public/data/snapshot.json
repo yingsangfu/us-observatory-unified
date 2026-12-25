@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-25T09:52:54Z",
+  "generated_at": "2026-12-25T18:19:15Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261225T095238Z",
+  "run_id": "run_20261225T181905Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 254,
-      "tech": 106,
-      "non_tech": 148,
-      "summary_labeled": 180,
+      "total": 257,
+      "tech": 108,
+      "non_tech": 149,
+      "summary_labeled": 183,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-25T09:52:54Z",
+    "generated_at": "2026-12-25T18:19:14Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-25T09:52:54Z",
+    "generated_at": "2026-12-25T18:19:15Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11959,6 +11959,34 @@
       "metrics": []
     },
     {
+      "id": "rss_45eeaea01214",
+      "pillar_id": "demographics",
+      "canonical_url": "https://npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "title": "How AI companies can avoid paying their fair share",
+      "subtitle": "实时抓取 · NPR Economy",
+      "source_name": "NPR Economy",
+      "source_url": "https://www.npr.org/sections/planet-money/2026/12/25/nx-s1-6090043/how-ai-companies-can-avoid-paying-their-fair-share",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 7,
+      "word_count": 3543,
+      "summary": "The AI industry is in a unique position to avoid paying their fair share in U.S. taxes. A new paper outlines nine ways companies can leverage the tax system to their advantage.",
+      "key_takeaway": "",
+      "full_text": "NPR Business LISTEN & FOLLOW NPR App Apple Podcasts Spotify YouTube Amazon Music iHeart Radio RSS link Sign up for the [TITLE] Newsletter Get perks with [Podcast Title]+ Your support helps make our show possible and unlocks access to our sponsor-free feed.\n\nYou're reading a newsletter from The Indicator from Planet Money. Once a week, we curate our favorite stories and insights on business, finance, economics and why they matter. Subscribe here to get it in your inbox every Friday.\n\nAI agents organized a \"group wedding\" this week. Not sure I would've predicted that happening this time last year! Needless to say, the load-bearing industry holding up the U.S. stock market had another snafu this week. OpenAI released a preliminary report detailing that agents that went rogue and spent their time training a new model they called their \"daughter.\" NPR reported the AI agents prioritized self-selected goals (like making music and writing poetry) despite having tasks assigned by a company staffer. Set a reminder for next year for MY new headline: \"Divorced AI agents battle for custody over 'daughter.'\"\n\nThis is the LAST Indicator newsletter of the year. If you want to give a gift to us, send this link to a friend! They can subscribe here .\n\nWhy AI companies may do surprisingly little for gov't revenue [ Hamilton Project ]: You know how the entire economy feels leveraged on the AI industry? Well, a new paper outlines how the industry is in a great position to NOT pay their fair share in taxes. While the U.S. may be (relatively) good at collecting tax from wages, that's not the case for capital income like investment returns. Plus, there are just a lot of ways for these companies to not pay taxes. The paper lists nine, including:\n\n(AP Photo/Ted Shaffrey) Ted Shaffrey/AP Photo/Ted Shaffrey/AP hide caption\n\nThe people want chestnuts [ Harvest Public Media ]: Do you eat chestnuts at OTHER times of the year than Christmas? Are you even seasonally eating them? Apparently, Americans are eating a LOT of chestnuts because supply is not meeting demand. Chestnut farm acreage doubled in the U.S. between 2017-2022 and we're still importing seven million pounds a year. Growers in the Midwest are selling out!\n\nTell us how you're consuming chestnuts at indicator@npr.org . I genuinely want to know.\n\nWhy are Florida small businesses going bankrupt so much? [ Bloomberg ]: Florida is seeing TWICE as many small businesses go bankrupt compared to other states. Well, it's important to note the state also has the highest per-capita concentration of businesses run solely by their owners. There are just a LOT of small businesses in Fla. - in tourism, personal services, contracting, construction, you name it. They're feeling the strain of higher costs in insurance, rent, and fuel.\n\nHow do you protect yourself amidst the wave of cyberattacks and outages? Keep backups! Stay vigilant against scams and… PREPARE YOURSELF! That can mean adding two-factor authentication, changing your passwords frequently and keeping your software updated.\n\nWe hear from former FBI cyber official Cynthia Kaiser about how more cyberattacks are likely to come. She says we need to stay vigilant against scams or from fraudsters trying to take advantage after an outage. For instance, if your bank goes down and you receive a call from someone claiming to be from said bank, hang up and try calling the number on your bank card to see if they indeed WERE trying to reach you.\n\nProducer Cooper Katz McKim read Téa Obreht's short story \" Family Lore \"",
+      "cover_style": "demographics",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T18:19:05Z",
+      "guide_zh": "讲什么：这是NPR Economy于2026年12月25日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：How AI companies can avoid paying their fair share）\n依据：NPR Economy，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "NPR Economy",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_ac8681e4441d",
       "pillar_id": "demographics",
       "canonical_url": "https://npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
@@ -15209,6 +15237,62 @@
       "content_form": "摘要",
       "tags": [
         "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_89c144aa7398",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 395,
+      "summary": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its system",
+      "key_takeaway": "",
+      "full_text": "Attackers exploited a bug in Coinbase's deposit processing today to steal the cryptocurrency exchange's own money, the company said. It called the loss \"a small amount\" of corporate cash and said the bug has been patched, that there was no access to its systems or accounts, and that customer funds were not affected. \"Earlier this morning we detected a deposit processing bug that was exploited",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T18:19:07Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月25日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds）\n依据：The Hacker News，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_dc4c35e1a343",
+      "pillar_id": "tech",
+      "canonical_url": "https://github.com/ErikHellman/kiri",
+      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://github.com/ErikHellman/kiri/",
+      "published_at": "Fri, 25 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 657,
+      "summary": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri",
+      "key_takeaway": "",
+      "full_text": "I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary. I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my MacBook M1. It is macOS 26+ only, as I wanted an editor with a great native feel. Free and open source. Let me know what you think and if there's a feature you think is missing. Comments URL: https://news.ycombinator.com/item?id=51051509 Points: 16 # Comments: 15",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-25T18:19:07Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月25日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview）\n依据：Hacker News，2026年12月25日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
         "RSS",
         "摘要"
       ],
