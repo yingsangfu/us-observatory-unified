@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T00:53:43Z",
+  "generated_at": "2026-12-26T09:25:31Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261226T005327Z",
+  "run_id": "run_20261226T092517Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 260,
-      "tech": 111,
-      "non_tech": 149,
-      "summary_labeled": 186,
+      "total": 264,
+      "tech": 113,
+      "non_tech": 151,
+      "summary_labeled": 190,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-26T00:53:43Z",
+    "generated_at": "2026-12-26T09:25:31Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-26T00:53:43Z",
+    "generated_at": "2026-12-26T09:25:31Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11491,6 +11491,62 @@
       "metrics": []
     },
     {
+      "id": "rss_847873a7980c",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch",
+      "title": "Japan-China Automotive Venture Sets EV Kei Car for 2027 launch",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/25/japan-china-automotive-venture-sets-ev-kei-car-for-2027-launch/",
+      "published_at": "Sat, 26 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 438,
+      "summary": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated ",
+      "key_takeaway": "",
+      "full_text": "Launched on Christmas Day, Chery-backed EMT prepares is dedicated electric kei car for Japan, targets gasoline-car pricing CHRISTMAS Day was specifically chosen by the automotive venture backed by Chery Automobile to tease the Japanese market with a dedicated electric kei car to be sold in spring 2027 but will come ... [continued] The post Japan-China Automotive Venture Sets EV Kei Car for 2027 launch appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-26T09:25:17Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月26日发布的一条综合资讯内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：Japan-China Automotive Venture Sets EV Kei Car for 2027 launch）\n依据：CleanTechnica，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_369c24de2c91",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight",
+      "title": "Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/25/regulator-eases-household-solar-requirements-in-the-philippines-but-tightens-installer-oversight/",
+      "published_at": "Sat, 26 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 521,
+      "summary": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulato",
+      "key_takeaway": "",
+      "full_text": "The Philippine Department of Energy encourages rooftop solar by increasing installer requirements for safety, service quality The Department of Energy (DOE) is simplifying requirements for households installing small solar power systems, removing some regulatory hurdles to encourage consumers to generate their own electricity. But as access expands, the agency is ... [continued] The post Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-26T09:25:17Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月26日发布的一条能源内容。本站暂未撰写该条的详细中文说明。（原文标题：Regulator Eases Household Solar Requirements in the Philippines but Tightens Installer Oversight）\n依据：CleanTechnica，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_18c16fb09342",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/19/japan-wants-to-beam-solar-power-from-orbit-its-already-curtailing-2-5-twh-on-earth",
@@ -14391,6 +14447,62 @@
       "content_form": "摘要",
       "tags": [
         "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_90da9cebf1c7",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "title": "WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/webrtc-skimmer-may-have-stolen-32000.html",
+      "published_at": "Sat, 26 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 386,
+      "summary": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the r",
+      "key_takeaway": "",
+      "full_text": "Australian fashion retailer Supré has disclosed that more than 32,000 customers may have had their credit card information stolen by threat actors as part of a skimming attack that recently came to light. According to ABC News, the skimmer was present on the retailer's checkout page from November 10 until December 24, 2026. In a statement shared with Australia's public broadcaster, a",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-26T09:25:18Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月26日发布的一条综合资讯内容。标题或摘要中出现的数字：32,000。本站暂未撰写该条的详细中文说明。（原文标题：WebRTC Skimmer May Have Stolen 32,000+ Supré Customers’ Credit Card Data）\n依据：The Hacker News，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_0d44edb5d5e5",
+      "pillar_id": "tech",
+      "canonical_url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "title": "SonicBoom-v0.2.0, Vulkan and compacted SBoM",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://hardenedvault.com/articles/sonicboom-v0-2-0",
+      "published_at": "Sat, 26 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 4,
+      "word_count": 2073,
+      "summary": "Article URL: https://hardenedvault.com/articles/sonicboom-v0-2-0 Comments URL: https://news.ycombinator.com/item?id=51058253 Points: 30 # Comments: 0",
+      "key_takeaway": "",
+      "full_text": "SonicBoom v0.2.0 marks our first cross-vendor Vulkan 1.2+ compute release. The focus is straightforward: let non-CUDA hardware run real models today, shrink the binary until it embeds cleanly into any existing software system — including mobile devices — and push further toward a fully free-software, auditable AI stack.\n\nThis is the first tuning pass on Vulkan — deeper shader optimization is only beginning.\n\ntest_vulkan_ops : 1,094 / 1,094 PASS (Zero failures) on both NVIDIA RTX 3050 and Intel Arc (MTL).\n\nWith -ffunction-sections -fdata-sections -Wl,--gc-sections -Wl,--exclude-libs,ALL , we stripped dead transitive backends and internal static-archive symbols while keeping the full Boom IR / MLIR compiler stack intact:\n\nOne shared library lets you embed complete LLM inference — and full 7-modality AI on CUDA — directly into any existing C, C++, or Guile application. Zero Python environment. Zero container overhead.\n\nOfficial v0.2.0 binaries target linux-x86_64 . The architecture is built to travel further: a 14.5 MiB Zero-CUDA shared library, a stable pure C ABI ( boom_* ), portable Vulkan 1.2 shaders without warp-32 assumptions, and UMA zero-copy match the constraints of smartphones and edge SoCs. We welcome developers and integrators linking or porting libsonicboom.so directly into Android / ARM64 applications for on-device inference (Adreno / Mali).\n\nOn Vulkan + open-source Mesa (Intel / AMD), SonicBoom runs end-to-end on a fully free-software runtime and GPU driver stack — GPLv3+ compiler and runtime, Zero Python, Zero PyTorch, Zero proprietary CUDA blobs.\n\nWe are actively working toward a verifiable Libre SBOM : a minimal, auditable bill of materials paired with reproducible same-device inference. In an era of opaque cloud APIs and sprawling hundred-package Python dependency trees, keeping the entire stack small, open, and inspectable is our contribution to individual sovereignty and compute democracy . Your hardware, your weights, your rules.\n\nFor full comparison tables and reproducible benchmark scripts, see the SonicBoom README .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-26T09:25:19Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月26日发布的一条综合资讯内容。标题或摘要中出现的数字：0.2、0,、51058253。本站暂未撰写该条的详细中文说明。（原文标题：SonicBoom-v0.2.0, Vulkan and compacted SBoM）\n依据：Hacker News，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
         "RSS",
         "摘要"
       ],
