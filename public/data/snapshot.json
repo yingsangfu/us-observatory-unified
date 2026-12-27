@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T12:39:50Z",
+  "generated_at": "2026-12-27T19:25:34Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261227T123939Z",
+  "run_id": "run_20261227T192517Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 280,
-      "tech": 122,
-      "non_tech": 158,
-      "summary_labeled": 206,
+      "total": 283,
+      "tech": 124,
+      "non_tech": 159,
+      "summary_labeled": 209,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-27T12:39:50Z",
+    "generated_at": "2026-12-27T19:25:34Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-27T12:39:50Z",
+    "generated_at": "2026-12-27T19:25:34Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11438,6 +11438,34 @@
       "metrics": []
     },
     {
+      "id": "rss_7edb5e07ee25",
+      "pillar_id": "demographics",
+      "canonical_url": "https://npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+      "title": "The price of oil and gas saw wild fluctuations in 2026",
+      "subtitle": "实时抓取 · NPR Economy",
+      "source_name": "NPR Economy",
+      "source_url": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 196,
+      "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+      "key_takeaway": "",
+      "full_text": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and economic.",
+      "cover_style": "demographics",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T19:25:17Z",
+      "guide_zh": "讲什么：这是NPR Economy于2026年12月27日发布的一条综合资讯内容。标题或摘要中出现的数字：2026、2026,。本站暂未撰写该条的详细中文说明。（原文标题：The price of oil and gas saw wild fluctuations in 2026）\n依据：NPR Economy，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "NPR Economy",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_a1ebd455108a",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras",
@@ -14282,6 +14310,62 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-27T12:39:42Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条综合资讯内容。标题或摘要中出现的数字：512、2026、3595、51072633。本站暂未撰写该条的详细中文说明。（原文标题：New Collision Attacks on SHA-512 (37- and 38-step practical collisions)）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_fd570beb6c83",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers",
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 4,
+      "word_count": 2003,
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "key_takeaway": "",
+      "full_text": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers,” according to The Guardian .\n\nFewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.\n\n“Our investigation confirmed that an unauthorised third party accessed limited information about some customers,” the company said. “We notified affected customers directly about the incident, the information that may have been accessed, our response and steps they can take to protect themselves.”\n\nThe company also said that it notified law enforcement and regulators, and that it has “detected no further suspicious activity since the incident.”\n\nThe U.K. has faced a growing wave of AI-driven cyberattacks in recent months, while the Asia-Pacific region also seems to be dealing with a holiday surge .\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nVodafone says cyberattack affected ‘limited information about some customers’ Anthony Ha 2 hours ago Security Asia-Pacific ends 2026 on high cyber alert Kate Park 2 hours ago In Brief North Korean crypto hacks are reportedly powered by AI and social engineering Anthony Ha 22 hours ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T19:25:20Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Vodafone says cyberattack affected ‘limited information about some customers’）\n依据：TechCrunch，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_21c0b61adaeb",
+      "pillar_id": "tech",
+      "canonical_url": "https://sciencedaily.com/releases/2026/12/261220230524.htm",
+      "title": "New stool test detects 90% of colorectal cancer cases",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 9,
+      "word_count": 4106,
+      "summary": "Article URL: https://www.sciencedaily.com/releases/2026/12/261220230524.htm Comments URL: https://news.ycombinator.com/item?id=51076855 Points: 9 # Comments: 0",
+      "key_takeaway": "",
+      "full_text": "A simple stool sample could offer a new way to detect colorectal cancer almost as effectively as a colonoscopy. Researchers at the University of Geneva (UNIGE) have used machine learning to create an unprecedentedly detailed catalog of human gut bacteria, revealing subtle differences between microbial subgroups that could help identify cancer.\n\nColorectal cancer, which develops in the colon or rectum, is the second leading cause of cancer death worldwide. Although treatment can be highly effective when the disease is caught early, the expense and discomfort associated with colonoscopy can discourage screening and delay diagnosis.\n\nBy analyzing the bacteria found in stool samples, researchers hope to make cancer screening more affordable, accessible, and less invasive. Their approach could also help detect other forms of cancer and deepen our understanding of how the trillions of microorganisms living in the gut influence human health. The findings were published in Cell Host & Microbe .\n\nColorectal cancer is frequently discovered after it has reached an advanced stage, when fewer treatment options are available. The need for more accessible screening methods has become increasingly urgent as cases continue to rise among young adults for reasons that remain poorly understood.\n\nScientists have long recognized a connection between the gut microbiota, the community of microorganisms inhabiting the digestive tract, and colorectal cancer. However, turning that knowledge into a reliable diagnostic tool has proven difficult. Even bacteria belonging to the same species can behave very differently. Some may contribute to cancer development, while others may have no such effect.\n\nTo overcome this problem, the Geneva researchers focused on bacterial subspecies. These are distinct groups within a species that can share important biological characteristics while remaining genetically and functionally different from other members of the same species.\n\n\"Instead of relying on the analysis of the various species composing the microbiota, which does not capture all meaningful differences, or of bacterial strains, which vary greatly from one individual to another, we focused on an intermediate level of the microbiota, the subspecies,\" explains Mirko Trajkovski, full professor in the Department of Cell Physiology and Metabolism and in the Diabetes Centre at the UNIGE Faculty of Medicine, who led this research. \"The subspecies resolution is specific and can capture the differences in how bacteria function and contribute to diseases including cancer, while remaining general enough to detect these changes among different groups of individuals, populations, or countries.\"\n\nCreating a detailed inventory of human gut bacteria required the researchers to process enormous quantities of biological data. To accomplish this, they turned to machine learning, a branch of artificial intelligence that can recognize complex patterns in large datasets.\n\n\"As a bioinformatician, the challenge was to come up with an innovative approach for mass data analysis,\" recalls Matija Trickovic, PhD student in the laboratory of Mirko Trajkovski and first author of this study. \"We successfully developed the first comprehensive catalogue of human gut microbiota subspecies, together with a precise and efficient method to use it both for research and in the clinic.\"\n\nThe researchers then combined their bacterial catalog with existing clinical data to train a computer model capable of identifying signatures of colorectal cancer. Remarkably, the model needed only information about the bacteria present in a patient's stool sample.\n\n\"Although we were confident in our strategy, the results were striking,\" enthuses Matija Trickovic. \"Our method detected 90% of cancer cases, a result very close to the 94% detection rate achieved by colonoscopies and better than all current non-invasive detection methods.\"\n\nThe researchers believe that incorporating additional clinical data could further improve the model's performance, potentially bringing its detection rate in line with that of colonoscopy.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T19:25:21Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条综合资讯内容。标题或摘要中出现的数字：90%、2026、261220230524、51076855。本站暂未撰写该条的详细中文说明。（原文标题：New stool test detects 90% of colorectal cancer cases）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
