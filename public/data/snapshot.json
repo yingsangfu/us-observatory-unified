@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-26T21:23:23Z",
+  "generated_at": "2026-12-27T04:16:26Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261226T212318Z",
+  "run_id": "run_20261227T041613Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 272,
-      "tech": 119,
-      "non_tech": 153,
-      "summary_labeled": 198,
+      "total": 276,
+      "tech": 121,
+      "non_tech": 155,
+      "summary_labeled": 202,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-26T21:23:23Z",
+    "generated_at": "2026-12-27T04:16:25Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-26T21:23:23Z",
+    "generated_at": "2026-12-27T04:16:26Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11326,6 +11326,34 @@
       "metrics": []
     },
     {
+      "id": "rss_c672ac7aad23",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate",
+      "title": "SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/26/spacex-is-building-data-centers-faster-than-anyone-are-they-helping-or-hurting-the-climate/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 442,
+      "summary": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona de",
+      "key_takeaway": "",
+      "full_text": "SpaceX has become the biggest builder of AI data centers in the country, and maybe the world. It started with xAI’s Colossus in Memphis, and in less than three years the buildout has spread into Mississippi, down to Starbase in Texas, and out to the Arizona desert, with solar-powered data ... [continued] The post SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate? appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T04:16:14Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：SpaceX Is Building Data Centers Faster Than Anyone — Are They Helping Or Hurting The Climate?）\n依据：CleanTechnica，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_a1ebd455108a",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras",
@@ -11594,6 +11622,34 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-26T21:23:18Z",
       "guide_zh": "讲什么：这是CleanTechnica于2026年12月26日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Super El Niño Could End “Climate Hushing” In The US）\n依据：CleanTechnica，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_d8b4f112376d",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor",
+      "title": "12 Months Of Climate Stories For You To Savor",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/26/12-months-of-climate-stories-for-you-to-savor/",
+      "published_at": "Sat, 26 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 391,
+      "summary": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a doze",
+      "key_takeaway": "",
+      "full_text": "As 2026 comes to a close, it would be easy to dismiss climate stories due to the stormy, fierce political climate in the United States. Yet, even though it was often interrupted, climate progress became much more evident as the year progressed. Here are a dozen climate stories that may ... [continued] The post 12 Months Of Climate Stories For You To Savor appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T04:16:14Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月26日发布的一条综合资讯内容。标题或摘要中出现的数字：2026。本站暂未撰写该条的详细中文说明。（原文标题：12 Months Of Climate Stories For You To Savor）\n依据：CleanTechnica，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "CleanTechnica",
@@ -14095,6 +14151,34 @@
       "metrics": []
     },
     {
+      "id": "rss_af9ca7a55eaa",
+      "pillar_id": "tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=51069669",
+      "title": "Ask HN: How Would AI Smell?",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51069669",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 283,
+      "summary": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Po",
+      "key_takeaway": "",
+      "full_text": "If we're trying to achieve omnimodal ASI, how would it know what smells are in a room? Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology? Comments URL: https://news.ycombinator.com/item?id=51069669 Points: 27 # Comments: 36",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T04:16:16Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条人工智能内容。标题或摘要中出现的数字：51069669。本站暂未撰写该条的详细中文说明。（原文标题：Ask HN: How Would AI Smell?）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_63cf05c9cb3f",
       "pillar_id": "tech",
       "canonical_url": "https://compute.cheap/models/deepseek-v4-1-flash",
@@ -14727,6 +14811,34 @@
       "content_form": "摘要",
       "tags": [
         "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_91b43cc492d4",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "published_at": "Sat, 26 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 5,
+      "word_count": 2464,
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "key_takeaway": "",
+      "full_text": "Even before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had compromised the computers of at least five workers at the crypto exchange, according to a new report in The Wall Street Journal .\n\nThe WSJ says it reviewed data from servers tied to a North Korean operation that the Federal Bureau of Investigation has dubbed “FaceStealer.” It seems the operation goes far beyond Binance employees — the data reportedly includes information stolen from more than 1,400 victims, and the FBI says FaceStealer has resulted in more than $400 million in stolen crypto.\n\nThe data reportedly reveals that the hackers used a variety of AI tools developed by American companies, including Google’s Gemini, Anthropic’s Claude, OpenAI’s, ChatGPT, and xAI’s Grok. But while AI is involved in “nearly every stage” of the hacks, the perpetrators also rely on classic social engineering.\n\nFor example, one crypto founder described being tricked into a video meeting, during which his computer was compromised and his face was recorded; he subsequently heard from contacts who believed they’d had video calls with him that also resulted in compromised computers and stolen crypto.\n\nBinance told the WSJ that it was aware of the breaches and had addressed them at the time.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nNorth Korean crypto hacks are reportedly powered by AI and social engineering Anthony Ha 7 hours ago Security Dutch court bans sale of Meta ‘pervert glasses,’ citing public privacy risks Zack Whittaker 3 days ago In Brief Palo Alto Networks to acquire Terra Security to tackle AI security threats Zack Whittaker 3 days ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T04:16:15Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月26日发布的一条网络安全内容。标题或摘要中出现的数字：$6.3 billion。本站暂未撰写该条的详细中文说明。（原文标题：North Korean crypto hacks are reportedly powered by AI and social engineering）\n依据：TechCrunch，2026年12月26日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
         "RSS",
         "摘要"
       ],
