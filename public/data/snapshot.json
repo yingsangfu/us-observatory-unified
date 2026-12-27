@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T04:16:26Z",
+  "generated_at": "2026-12-27T12:39:50Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261227T041613Z",
+  "run_id": "run_20261227T123939Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 276,
-      "tech": 121,
-      "non_tech": 155,
-      "summary_labeled": 202,
+      "total": 280,
+      "tech": 122,
+      "non_tech": 158,
+      "summary_labeled": 206,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-21",
     "week_end": "2026-12-27",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-27T04:16:25Z",
+    "generated_at": "2026-12-27T12:39:50Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-27T04:16:26Z",
+    "generated_at": "2026-12-27T12:39:50Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11354,6 +11354,90 @@
       "metrics": []
     },
     {
+      "id": "rss_4d885984d391",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers",
+      "title": "Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/26/climate-has-won-electricity-transportation-the-next-phase-needs-more-doers-fewer-talkers/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 480,
+      "summary": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current admin",
+      "key_takeaway": "",
+      "full_text": "I’ve been driving electric for 15 years, and lately I’ve been thinking about an idea that sounds strange at first: climate has won transportation and electricity generation, but no longer motivates voters. It sounds especially strange because the current administration has slowed many clean energy initiatives here. But I think ... [continued] The post Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T12:39:41Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Climate Has Won Electricity & Transportation, The Next Phase Needs More Doers, Fewer Talkers）\n依据：CleanTechnica，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_407e4edff7bb",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service",
+      "title": "XPENG YoYo Offers Business Class Level Robotaxi Service",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/26/xpeng-yoyo-offers-business-class-robotaxi-service/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 411,
+      "summary": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully ",
+      "key_takeaway": "",
+      "full_text": "Last month, I had the opportunity to take a test ride in an XPENG YoYo Robotaxi near their headquarters in Guangzhou, ahead of its recent public launch. I was accompanied by my friend Dan Caesar of Electric Vehicles Global, who you may remember from the Fully Charged Show/Everything Electric. In ... [continued] The post XPENG YoYo Offers Business Class Level Robotaxi Service appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T12:39:41Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：XPENG YoYo Offers Business Class Level Robotaxi Service）\n依据：CleanTechnica，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_1d669699558d",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger",
+      "title": "Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/26/green-hydrogen-beats-natural-gas-brickworks-uk-wienerberger/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 10,
+      "word_count": 4546,
+      "summary": "A brickworks in the UK plans to replace its gas-fired kilns with green hydrogen, laying the groundwork to decarbonize other facilities around the world The post Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too) appeared first o",
+      "key_takeaway": "",
+      "full_text": "December 26, 2026 4 minutes Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. Green hydrogen was a newly emerging industry back in 2014, when Russian President Vladimir Putin annexed Crimea. Since then, Russia has provided Europe with ample reasons to stop buying its fossil fuel products. In addition to launching a full scale war against Ukraine in 2022, over the past several weeks Putin has indicated plans for a wider war. If there ever was a time to cut energy trade with Russia, now would be it, and the green hydrogen industry is finally beginning to meet the moment.\n\nCurrently, the primary source of the global hydrogen supply is natural gas, with coal also contributing a lesser amount. The green alternative consists of pushing hydrogen from water in electrolyzer systems with the aid of a catalyst. Ideally the electricity to run the system comes from wind, solar, or other renewables. Biogenic resources and waste plastics are also in play, but to date much of the activity has focused on water electrolysis, if not more so.\n\nWith high costs deterring off-takers, energy planners in Europe and the UK have spent many years, and many public dollars, struggling to support a green hydrogen ecosystem. On the plus side, electrolyzer costs have fallen since 2014 and, in addition to Putin’s rising aggression, Trump’s war in Iran has added renewed momentum to the global decarbonization movement.\n\nMuch of the media attention has focused on the use of hydrogen in fuel cell electric vehicles , but converting industrial energy users to renewable hydrogen for process heat is an equally critical area of effort.\n\nWith that in mind, take a look at the global-facing US firm Plug Power, which has been fulfilling a three-project, 55-megawatt electrolyzer supply agreement with the Green Hydrogen Energy Company joint venture. So far Plug Power has signed agreements for all but 10 megawatts of the total.\n\nThe latest round consists of 15 megawatts assigned to the Trafford Green Hydrogen project, aimed at decarbonizing the wienerberger brickworks in Denton, Greater Manchester. Earlier this year wienerberger announced plans to transition its Denton operations from natural gas kilns to 100% green hydrogen.\n\n“This breakthrough will make Denton the first commercial scale hydrogen fired brick plant in the world, firmly establishing wienerberger as a pioneer of low carbon industrial heat innovation,” the company notes, so keep an eye out for more where that came from. Wienerberger is based in Austria and it has more than 200 other production sites spanning more than two dozen countries.\n\n“Denton brickworks now stand as the flagship deployment for the UK ceramics sector, providing a replicable blueprint for future decarbonisation across wienerberger’s wider manufacturing network,” the firm emphasizes.\n\nOf course, US natural gas stakeholders are eager to pump their LNG (liquified natural gas) into any holes left by Russia. However, the holes will close as Europe grows its supply of green hydrogen. The Trafford trio of projects is just one exampe. Among other activities in Europe, Plug Power also has a 280-megawatt electrolyzer agreement with the Danish firm Acadia in the works.\n\nAnother US startup, Electric Hydrogen , is also active in Europe. Home-grown firms are also keeping up their share of activity. On December 11, for example, the French firm Lhyfe announced the final touches on a 10-year supply agreement with the world’s largest industrial and specialty gas firm, Messer. The agreement calls for Messer to put up €21 million to acquire a 30% stake in four Lhyfe production sites in France and Germany.\n\nIn other recent news, last week officials in Germany announced a €350 million grant to kickstart a new green hydrogen project aimed at producing green hydrogen for SAF (Sustainable Aviation Fuel). “Brandenburg eSAF will produce more than 30,000 tonnes of eSAF annually from 2030 at the PCK refinery in Schwedt. The plant uses green hydrogen produced via electrolysis powered by renewable electricity, combined with biogenic CO₂,” the parties explained in a press statement.\n\n“The resulting fuel delivers lifecycle greenhouse gas reductions of more than 90% compared to conventional kerosene and is ASTM-certified for immediate use in existing aircraft,” they added.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T12:39:41Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Europe’s Little Green Hydrogen Engine Keeps Trying, Because Russia (And Iran, Too)）\n依据：CleanTechnica，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_a1ebd455108a",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras",
@@ -14170,6 +14254,34 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-27T04:16:16Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条人工智能内容。标题或摘要中出现的数字：51069669。本站暂未撰写该条的详细中文说明。（原文标题：Ask HN: How Would AI Smell?）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_9544241178be",
+      "pillar_id": "tech",
+      "canonical_url": "https://eprint.iacr.org/2026/3595",
+      "title": "New Collision Attacks on SHA-512 (37- and 38-step practical collisions)",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://eprint.iacr.org/2026/3595",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 3,
+      "word_count": 1690,
+      "summary": "Article URL: https://eprint.iacr.org/2026/3595 Comments URL: https://news.ycombinator.com/item?id=51072633 Points: 81 # Comments: 16",
+      "key_takeaway": "",
+      "full_text": "SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In this paper, we present the first practical standard-IV collision attacks on 37- and 38-step SHA-512, together with an improved theoretical collision attack on 39-step SHA-512. First, for 37 and 38 steps, we construct new message-difference structures that end one step earlier than previous work. We pair them with a SAT-based characteristic search that fixes early $A$-word differences to zero and controls the step-12--17 conditions at 38 steps. Second, we design dedicated message-modification and table-matching algorithms for both step counts: fast early-abort filtering on $CV[0]$ at 37 steps, and cache-grouped window-bitmap matching at 38 steps. These methods reduce the collision search complexity to $2^{52.39}$ compressions ($99.29\\text{ MiB}$) at 37 steps and $2^{53.58}$ compressions ($7.06\\text{ GiB}$) at 38 steps, verified by concrete colliding message pairs. Finally, for 39-step SHA-512, we extend two-word ($W_{16}, W_{17}$) pinning to 64-bit words by pairing a targeted SAT characteristic search with a free $A_3$ choice and a bucketed bit-by-bit search, reducing the collision complexity to $2^{93.01}$ compressions ($40\\text{ MiB}$, zero precomputation), verified by a concrete 39-step semi-free-start collision matching the exact fixed intermediate state of our attack.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-27T12:39:42Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条综合资讯内容。标题或摘要中出现的数字：512、2026、3595、51072633。本站暂未撰写该条的详细中文说明。（原文标题：New Collision Attacks on SHA-512 (37- and 38-step practical collisions)）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
