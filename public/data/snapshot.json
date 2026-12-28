@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-28T10:50:48Z",
+  "generated_at": "2026-12-28T21:57:58Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261228T105034Z",
+  "run_id": "run_20261228T215751Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 295,
-      "tech": 130,
-      "non_tech": 165,
-      "summary_labeled": 221,
+      "total": 304,
+      "tech": 134,
+      "non_tech": 170,
+      "summary_labeled": 230,
       "fulltext_labeled": 41
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-28T10:50:48Z",
+    "generated_at": "2026-12-28T21:57:58Z",
     "changes": [
       {
         "theme": "住房",
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-28T10:50:48Z",
+    "generated_at": "2026-12-28T21:57:58Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2478,11 +2478,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.55%",
-        "value_num": 3.55,
+        "value_text": "3.53%",
+        "value_num": 3.53,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-23)",
-        "as_of": "2026-12-23",
+        "delta_text": "FRED 实时 CSV (2026-12-24)",
+        "as_of": "2026-12-24",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2505,7 +2505,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.55%（2026-12-23）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.53%（2026-12-24）"
       },
       {
         "id": "net_interest",
@@ -2656,9 +2656,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.55%",
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "as_of": "2026-12-23",
+                "value_text": "3.53%",
+                "delta_text": "FRED 实时 CSV (2026-12-24)",
+                "as_of": "2026-12-24",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2763,9 +2763,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.55%",
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "as_of": "2026-12-23",
+                "value_text": "3.53%",
+                "delta_text": "FRED 实时 CSV (2026-12-24)",
+                "as_of": "2026-12-24",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3000,9 +3000,9 @@
               {
                 "id": "fed_walcl",
                 "short": "美联储资产",
-                "value_text": "$6.750T",
-                "delta_text": "FRED 实时 CSV (2026-12-16)",
-                "as_of": "2026-12-16",
+                "value_text": "$6.758T",
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "as_of": "2026-12-23",
                 "note_zh": ""
               }
             ]
@@ -3384,14 +3384,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.55,
-              "value_text": "3.55%",
-              "as_of": "2026-12-23",
+              "value": 3.53,
+              "value_text": "3.53%",
+              "as_of": "2026-12-24",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.55%（2026-12-23，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
+            "delta_text": "FRED 实时 CSV (2026-12-24)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.53%（2026-12-24，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-24)。"
           },
           {
             "id": "vix_history",
@@ -3561,14 +3561,14 @@
         ],
         "history_change": -0.177,
         "current": {
-          "value": 6.75,
-          "value_text": "$6.750T",
-          "as_of": "2026-12-16",
+          "value": 6.758,
+          "value_text": "$6.758T",
+          "as_of": "2026-12-23",
           "source_name": "FRED WALCL",
-          "mismatch": false
+          "mismatch": true
         },
-        "delta_text": "FRED 实时 CSV (2026-12-16)",
-        "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-16)。"
+        "delta_text": "FRED 实时 CSV (2026-12-23)",
+        "caveat_zh": "存储历史序列的末点是 6.743，而站内当前值是 $6.758T（2026-12-23，FRED WALCL）。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
       },
       {
         "id": "education_funding",
@@ -3745,7 +3745,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.55%（2026-12-23）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.53%（2026-12-24）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3887,11 +3887,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.55%",
-            "value_num": 3.55,
+            "value_text": "3.53%",
+            "value_num": 3.53,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "as_of": "2026-12-23",
+            "delta_text": "FRED 实时 CSV (2026-12-24)",
+            "as_of": "2026-12-24",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4306,9 +4306,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.55%",
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "as_of": "2026-12-23",
+            "value_text": "3.53%",
+            "delta_text": "FRED 实时 CSV (2026-12-24)",
+            "as_of": "2026-12-24",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4401,9 +4401,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.55%",
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "as_of": "2026-12-23",
+                "value_text": "3.53%",
+                "delta_text": "FRED 实时 CSV (2026-12-24)",
+                "as_of": "2026-12-24",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4520,7 +4520,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.55%（2026-12-23），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.53%（2026-12-24），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4528,7 +4528,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.55%（2026-12-23）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.53%（2026-12-24）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4572,11 +4572,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.55%",
-            "value_num": 3.55,
+            "value_text": "3.53%",
+            "value_num": 3.53,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "as_of": "2026-12-23",
+            "delta_text": "FRED 实时 CSV (2026-12-24)",
+            "as_of": "2026-12-24",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4835,14 +4835,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.55,
-                  "value_text": "3.55%",
-                  "as_of": "2026-12-23",
+                  "value": 3.53,
+                  "value_text": "3.53%",
+                  "as_of": "2026-12-24",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.55%（2026-12-23，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
+                "delta_text": "FRED 实时 CSV (2026-12-24)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.53%（2026-12-24，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-24)。"
               },
               {
                 "id": "vix_history",
@@ -4985,9 +4985,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.55%",
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "as_of": "2026-12-23",
+            "value_text": "3.53%",
+            "delta_text": "FRED 实时 CSV (2026-12-24)",
+            "as_of": "2026-12-24",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5090,9 +5090,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.55%",
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "as_of": "2026-12-23",
+                "value_text": "3.53%",
+                "delta_text": "FRED 实时 CSV (2026-12-24)",
+                "as_of": "2026-12-24",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -5700,13 +5700,13 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "财政：联邦总债务 >$40.0T，FY26 赤字 $2.0T，净利息 >$1.0T（史上首次破万亿 (+8% YoY)）。流动性：美联储资产负债表 $6.750T（2026-12-16）。利率：10Y 美债 4.84%。"
+              "财政：联邦总债务 >$40.0T，FY26 赤字 $2.0T，净利息 >$1.0T（史上首次破万亿 (+8% YoY)）。流动性：美联储资产负债表 $6.758T（2026-12-23）。利率：10Y 美债 4.84%。"
             ]
           },
           {
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
-              "美联储资产负债表的存储序列为 [6.92, 6.86, 6.81, 6.77, 6.743]，逐点下降，当前值 $6.750T。序列各点日期未逐点保存。",
+              "美联储资产负债表的存储序列为 [6.92, 6.86, 6.81, 6.77, 6.743]，逐点下降，当前值 $6.758T。序列各点日期未逐点保存。",
               "福利项目金额来自不同年份口径的报告，站内没有它们的逐年序列，因此只能看规模，不能看变化速度。"
             ]
           },
@@ -5783,11 +5783,11 @@
           {
             "id": "fed_walcl",
             "label": "美联储资产负债表",
-            "value_text": "$6.750T",
-            "value_num": 6.75,
+            "value_text": "$6.758T",
+            "value_num": 6.758,
             "unit": "万亿美元",
-            "delta_text": "FRED 实时 CSV (2026-12-16)",
-            "as_of": "2026-12-16",
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "as_of": "2026-12-23",
             "status": "verified",
             "category": "liquidity",
             "pillar_id": "fiscal",
@@ -5985,14 +5985,14 @@
             ],
             "history_change": -0.177,
             "current": {
-              "value": 6.75,
-              "value_text": "$6.750T",
-              "as_of": "2026-12-16",
+              "value": 6.758,
+              "value_text": "$6.758T",
+              "as_of": "2026-12-23",
               "source_name": "FRED WALCL",
-              "mismatch": false
+              "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-16)",
-            "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-16)。"
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "caveat_zh": "存储历史序列的末点是 6.743，而站内当前值是 $6.758T（2026-12-23，FRED WALCL）。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
           }
         ],
         "shown_numbers": [
@@ -6026,9 +6026,9 @@
           {
             "id": "fed_walcl",
             "label": "美联储资产负债表",
-            "value_text": "$6.750T",
-            "delta_text": "FRED 实时 CSV (2026-12-16)",
-            "as_of": "2026-12-16",
+            "value_text": "$6.758T",
+            "delta_text": "FRED 实时 CSV (2026-12-23)",
+            "as_of": "2026-12-23",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -6119,9 +6119,9 @@
               {
                 "id": "fed_walcl",
                 "short": "美联储资产",
-                "value_text": "$6.750T",
-                "delta_text": "FRED 实时 CSV (2026-12-16)",
-                "as_of": "2026-12-16",
+                "value_text": "$6.758T",
+                "delta_text": "FRED 实时 CSV (2026-12-23)",
+                "as_of": "2026-12-23",
                 "note_zh": ""
               }
             ],
@@ -7210,11 +7210,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.55%",
-      "value_num": 3.55,
+      "value_text": "3.53%",
+      "value_num": 3.53,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-23)",
-      "as_of": "2026-12-23",
+      "delta_text": "FRED 实时 CSV (2026-12-24)",
+      "as_of": "2026-12-24",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -7315,11 +7315,11 @@
       "pillar_id": "fiscal",
       "category": "liquidity",
       "label": "美联储资产负债表",
-      "value_text": "$6.750T",
-      "value_num": 6.75,
+      "value_text": "$6.758T",
+      "value_num": 6.758,
       "unit": "万亿美元",
-      "delta_text": "FRED 实时 CSV (2026-12-16)",
-      "as_of": "2026-12-16",
+      "delta_text": "FRED 实时 CSV (2026-12-23)",
+      "as_of": "2026-12-23",
       "source_name": "FRED WALCL",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -12155,6 +12155,146 @@
       "metrics": []
     },
     {
+      "id": "rss_b18c1d8dbb49",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4686162/coast-guard-rescues-two-teenagers-from-disabled-vessel-in-ohio",
+      "title": "Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4686162/coast-guard-rescues-two-teenagers-from-disabled-vessel-in-ohio/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 178,
+      "summary": "A Coast Guard helicopter crew hoisted two teenagers from a disabled vessel in Ohio's Sandusky Bay and flew them to Port Clinton for medical evacuation. No injuries were reported.",
+      "key_takeaway": "",
+      "full_text": "A Coast Guard helicopter crew hoisted two teenagers from a disabled vessel in Ohio's Sandusky Bay and flew them to Port Clinton for medical evacuation. No injuries were reported.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:52Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月28日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Coast Guard Rescues Two Teenagers From Disabled Vessel in Ohio）\n依据：U.S. DoD News，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_5ea9cb46d8c7",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat",
+      "title": "Trump: Precision Strike 'Successful' Against Cuban Drone Threat",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4686145/trump-precision-strike-successful-against-cuban-drone-threat/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 187,
+      "summary": "A precision strike early this morning at the Port of Havana successfully destroyed the \"mother lode\" of targets related to Cuba's uncrewed weapons program, President Donald J. Trump said.",
+      "key_takeaway": "",
+      "full_text": "A precision strike early this morning at the Port of Havana successfully destroyed the \"mother lode\" of targets related to Cuba's uncrewed weapons program, President Donald J. Trump said.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:52Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月28日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Trump: Precision Strike 'Successful' Against Cuban Drone Threat）\n依据：U.S. DoD News，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_47435296eac4",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage",
+      "title": "BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/28/baaja-ders-distributed-energy-resources-solar-storage/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 7,
+      "word_count": 3557,
+      "summary": "Stakeholders in the rooftop solar field are among those anticipating a good outcome from the new BAAJA federal permitting reform law. The post BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 28, 2026 1 minute Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. According to some political analysts, US President has just launched a proxy war against Minnesota through Cuba. Regardless, the President has also been doing other things of late, and that includes signing the new BAAJA federal permitting bill into law. Environmental organizations are concerned that the new law gives the fossil fuel industry carte blanche to build more power plants . Still, advocates in the solar industry have drawn a different conclusion.\n\nC arte blanche or not, public policy, local politics, and market forces will ultimately have a say in who builds what where. The Sierra Club, for example, is also among those taking the matter to court in regards to BAAJA provisions that protect ratepayers from the expense of new gas power plants built for AI data centers.\n\nIn the field of utility-scale power plants, fossil energy stakeholders also have to beat back competition from wind and solar (especially solar), as well as four other domestic resources specifically supported under the President’s “American Energy Dominance” policy, namely, nuclear, biomass, hydropower, and geothermal energy.\n\nAdditionally, when the topic turns to the exploding field of DERs (distributed energy resources) , nothing holds a candle to solar power in terms of scalability, affordability, abundance, and accessibility.\n\nThe US Department of Energy began promoting DERs in the early 2000’s as part of a soup-to-nuts grid modernization effort, assisted by the falling cost of solar power and, to a lesser but still significant degree, wind power. DERs refers mainly to small-scale energy resources including rooftop solar and energy storage, though it can include larger power sources earmarked for on-site or nearby use.\n\nDERs also encompasses hot water heaters, household electrical appliances, EVs, and any other device that can contribute to a managed supply-and-demand system that improves grid stability and avoids the need to build new power plants (see more DERs background here ).\n\nAs for what BAAJA means for stakeholders in the DERs field, the Florida-based solar and storage installer Zeo Energy has provided a helpful outline from the solar and storage perspective.\n\nIf Zeo is news to you, join the club. The firm is a new face on the pages of CleanTechnica . Nevertheless, Zeo has been in business since 2005 and they have plenty to say about BAAJA.\n\n“Zeo believes the law strengthens the value proposition of residential solar paired with battery storage in its core markets and improves the outlook for its commercial energy-storage and power-development initiatives,” Zeo summarizes, citing particulars that apply to the DERs field:\n\n— New revenue pathways for home batteries. Behind-the-meter batteries, fuel cells and generators gain a statutory right to participate in wholesale energy, capacity and ancillary-services markets through aggregations of at least 100 kW.\n\n— Individual devices from 5 kW to 5 MW qualify if they can deliver electricity within 15 minutes.\n\n— Distribution utilities in organized markets must interconnect eligible resources, and grid operators may not require utility-owned meters, allowing device-level metering with after-the-fact verification, with FERC enforcing those obligations.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:52Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月28日发布的一条能源内容。本站暂未撰写该条的详细中文说明。（原文标题：BAAJA Explained By A Solar Industry Insider We’ve Never Heard Of Before）\n依据：CleanTechnica，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_8d34a9ce59a9",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market",
+      "title": "Hope Springs Eternal For Tesla Rival Lucid Motors",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/28/lucid-motors-affordable-evs-cosmos-earth-us-market/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 9,
+      "word_count": 4292,
+      "summary": "Lucid Motors is banking on its new Atlas family of 800V+ electric drive units to help drive down the cost of its forthcoming Cosmos and Earth EVs. The post Hope Springs Eternal For Tesla Rival Lucid Motors appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 28, 2026 22 minutes Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. The headline for this piece should be “Demented US President Hides Epstein Ties Behind Unprovoked, Unwarranted, and Likely Illegal Attack on Cuba, Making Himself Look Even More Guilty Than Ever,” but hey, I didn’t vote for that guy. If you did, how about calling your Representatives in Congress and letting them know what you think. Maybe that’ll help you feel better. Here’s the phone number lookup.\n\nAnd now back to our regular scheduled program. It’s been a rough year for Lucid Motors, but the US-based, Saudi-backed luxury EV maker is still in there pitching. Over the summer Lucid indicated that it plans to earn a slot in the hotly competitive robotaxi field , and now comes word that Lucid plans to drop two new, more affordable EVs into the US market, which is still reeling from the loss of the $7,500 federal tax credit. Good luck with that…\n\nTake a quick dip into the Lucid website and you’ll see the Model Year 2027 Touring edition of the Lucid Gravity SUV, which nominally retails for $84,000. Likewise, the Air sedan will set you back $72,400 before incentives.\n\nThat high price point could explain why Lucid has failed to make much of a dent in the US market, despite having roots that go back almost 20 years ago under the name Atieva. A rebrand to Lucid Motors in 2016 did not do much to alter the course. While Tesla was busy racking up sales during the ‘teens, Lucid did not make its first customer deliveries until October of 2021. Year-on-year sales have grown since then, but the end result is not particularly impressive. Last year the company delivered a grand total of 15,841 EVs .\n\nHaving seen the writing on the wall, Lucid has now announced two new models starting under $50,000. At that price point, Lucid EVs still hover far above the $30,000 ceiling of the forthcoming Slate Auto and Ford Fathom electric pickup trucks, though it does compare more favorably with the least costly Tesla and up-and-comer Rivian’s R2 SUV , which clocks in at $44,990.\n\nLucid has earned a reputation for A-list engineering, so it’s fair to ask how many corners the automaker cut to knock something in the neighborhood of $20,000-$30,000 off the cost of its EVs.\n\nNot many, according to Lucid. Somewhat akin to Ford’s new “Universal EV” cost-shaving strategy, Lucid has developed an economical new platform it calls “Midsize,” aimed at conserving performance while reducing manufacturing costs.\n\nLucid formally unveiled the new platform on December 8 — though not the new vehicles, which remain under wraps. “ Lucid’s Midsize vehicle architecture is designed to support multiple vehicles using common components and manufacturing processes. Building on the efficiency advances developed for Lucid Air and Lucid Gravity, the architecture enables smaller battery packs while preserving the range, performance, and interior space customers expect from Lucid,” the company says of its new platform.\n\nAnother cost-shaving element is a modular architecture composed of both aluminum and steel, intended to reduce weight while providing for structural durability.\n\nLucid also points out that the new architecture will deliver savings beyond the point of sale. “Together with energy-absorbing, bolt-in front and rear crash structures, the platform is designed to benefit consumers with superior safety test results and a reduction in repair costs and expected insurance costs,” the company explains.\n\nLucid is also banking on its new Atlas family of 800V+ electric drive units to drive down costs compared to the Zeus drive unit deployed in the company’s Gravity and Air models. “Designed and manufactured in-house, Atlas integrates the motor, inverter, gearbox, and high-speed differential into a compact package that reduces weight, parts count, and manufacturing complexity,” Lucid recounts.\n\n“Advanced thermal management, including in-rotor coolant microchannels and heat recovery, further improves efficiency and reduces energy consumption,” the automaker adds.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:52Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月28日发布的一条综合资讯内容。标题或摘要中出现的数字：800。本站暂未撰写该条的详细中文说明。（原文标题：Hope Springs Eternal For Tesla Rival Lucid Motors）\n依据：CleanTechnica，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_bc4c3617d509",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance",
+      "title": "New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/28/new-england-19-day-freeze-grid-flexibility-endurance/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 13,
+      "word_count": 5928,
+      "summary": "New England’s 19-day cold spell shows why grid reliability depends on energy inventories, replenishment and dependable reserves alongside fast flexibility. The post New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test appeared first on CleanTe",
+      "key_takeaway": "",
+      "full_text": "December 28, 2026 43 seconds Michael Barnard 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. For 19 days last winter, New England had to keep meeting elevated electricity demand through freezing weather. From January 23 to February 10, 2026, the region used 7.67 TWh of electricity, an average load of 16.8 GW around the clock. Its winter peak reached 20.2 GW, only slightly above the grid operator’s forecast for an ordinary winter. The challenge was sustaining production and delivery through successive days while fuel supplies, neighbouring power systems and customer needs were under pressure. ISO New England’s account provides a useful record of what that required.\n\nNatural gas pipelines into the region are contracted primarily to heat homes and businesses, leaving electricity generators competing for what remains during extreme cold. Many switched to oil as gas prices climbed. Oil-fired units provided roughly 40% of New England’s net generation during one demanding hour on January 25, while snow disrupted deliveries needed to replenish fuel supplies. Solar panels remained covered for extended periods, and imports averaged 2.4 GW as neighbouring regions faced similar weather. The grid stayed reliable, but the episode exposed how generating capacity depends on fuel inventories, delivery rights and the conditions beyond a utility’s own territory.\n\nISO New England’s answer was to look weeks ahead. During the cold spell, staff issued daily 21-day energy assessments covering generation, anticipated demand, fuel stocks and weather. Market participants used the information to secure supplies and adjust operations. As electric heating and transportation expand, the ability to maintain output matters more. A generator capable of delivering 1 GW tonight may have little fuel left two weeks later.\n\nBatteries, controlled vehicle charging and flexible industrial demand remain valuable parts of that response. They can manage sharp evening peaks, absorb surplus renewable electricity and relieve overloaded equipment at precise network locations. Across a sustained shortfall, stored electricity must be replenished and deferred activity eventually resumes. Vehicles have to travel, buildings need heat and businesses need to produce goods. Customers can often shift their electricity use for several hours; the available flexibility can become narrower with each successive day of cold weather. When that happens, the next available megawatt depends on how the previous megawatt was supplied.\n\nGermany’s December 2024 low-renewables episode illustrates another part of the answer. On December 12, wind and solar output totalled 55 GWh, against an average of about 570 GWh a day that year. German demand was about 1,400 GWh. The country imported a net 325 GWh across its borders, while neighbouring systems contributed through different generating fleets and reservoir conditions. France’s nuclear and hydroelectric generation and Norway’s stored water helped across that three-day period. The episode also demonstrates why interconnected grids need geographic diversity: regional weather can be correlated without every system having the same generation, demand or fuel availability.\n\nWater stored in reservoirs gives hydroelectric operators a different form of flexibility from household batteries. Norway’s system has more than 87 TWh of reservoir storage capacity, managed across seasons as rainfall, snowmelt, demand and prices evolve. Pumped storage can provide similar energy-shifting services where suitable sites exist, while larger transmission networks can move electricity from places with available production. Building insulation and efficient heat pumps reduce the energy a cold spell demands in the first place. Together, these investments change how much reserve energy a region needs to carry through a difficult winter.\n\nDuring 2050 electricity-system scenario work with the Dutch transmission operator TenneT in 2025, I explored another layer: make biomethane from appropriate agricultural and organic waste streams, store part of the sustainable residual supply in existing gas infrastructure, and retain compatible turbines and greenhouse combined heat and power units for rare low-wind, low-solar emergencies. TenneT’s Emiel van Druten discussed the scenario with Paul Martin and me . The equipment types and gas-storage methods are familiar. For a rare emergency, keeping existing equipment available can avoid building an entirely new generation fleet, though stored fuel, maintenance and readiness still need to be paid for. The workshop was a modelling exercise, however, not proof that a fully integrated biomethane reserve has been contracted and tested.\n\nThat reserve would need certified sustainable fuel volumes, control of methane leakage, storage and withdrawal rights, tested starting performance, and clear limits on use. Biomethane also has competing industrial claims, so the reserve must be sized against the shortfall left after efficiency, thermal storage, batteries, hydro, interconnection and selective industrial curtailment. New England’s cold spell shows why an electricity system needs both economical everyday flexibility and a smaller layer of fuel-backed insurance for rare events. The final test is whether the whole portfolio can still deliver late in a difficult week, after the easy flexibility has already been used.\n\nThe full TFIE Strategy Briefing assessment examines sustained shortages and the economics of dependable reserves. The underlying open Flexibility Mesh report and interactive explorer show how those resources, their operating limits and their commercial arrangements fit into the wider electricity system.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:52Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月28日发布的一条能源内容。本站暂未撰写该条的详细中文说明。（原文标题：New England’s 19-Day Freeze Put Grid Flexibility to an Endurance Test）\n依据：CleanTechnica，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_10c224248a0a",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/20/ev-share-jumps-to-73-and-chinese-startups-shine-china-ev-sales-report-for-november",
@@ -15962,6 +16102,118 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-28T10:50:37Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月28日发布的一条人工智能内容。标题或摘要中出现的数字：51084404。本站暂未撰写该条的详细中文说明。（原文标题：The Fault Lines Under the AI Boom）\n依据：Hacker News，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_0b23b08d87a7",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots",
+      "title": "Can a word-guessing game keep AI under control?",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 6,
+      "word_count": 2932,
+      "summary": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "key_takeaway": "",
+      "full_text": "Can a word-guessing game keep AI under control? Aditya Mehta 1:27 PM PST · December 28, 2026 When OpenAI released o1 in 2024, the model was noticeably better than GPT-4o at working through complex math and coding problems.\n\nYet the two models looked identical by one measure OpenAI now wants to use to pace AI development.\n\nThat measure, known as perplexity, tracks how well an AI model predicts what comes next in a passage of text. According to a preliminary analysis by the AI evaluation group METR, the base models behind GPT-4o and o1 finished their first stage of training with the exact same perplexity score, despite their marked difference in reasoning capabilities.\n\nIt’s a baffling result, and just one of the odd blind spots that has emerged as researchers start to take the concept seriously as an AI safety tool.\n\nSince OpenAI chief scientist Jakub Pachocki proposed using it to pace AI development in November, perplexity has already become one of the most exciting and misunderstood ideas in AI safety. At its best, perplexity offers a way to accurately measure the capabilities of frontier AI models — and maybe limit them enough to keep humans in control. But as researchers explore how that might work in practice, they’re grappling with serious weaknesses in the measure itself.\n\nUnder Pachocki’s proposal, AI companies could agree on shared limits based on perplexity, effectively binding them to a collective limit on the pace of research. It’s the kind of thing both OpenAI and Anthropic have been hoping for, as the companies look for a way to pace the frontier without giving up their own position at the cutting edge.\n\nAlongside the proposal, OpenAI released years of internal measurements. CEO Sam Altman called Pachocki’s post “the most important thing OpenAI has published in a while.” Less than two weeks later, Anthropic published its own figures .\n\nTaken together, the disclosures offer one of the most detailed looks yet at how quickly AI is advancing inside two of the world’s leading labs. But they also illustrate just how difficult it would be to get both companies to agree on where to draw the line.\n\nSay you’re reading a sentence that starts with “Jane wants an.” You probably wouldn’t bat an eye if the next word was “apple” or “iPhone.” You might be a little more perplexed by “astrolabe.”\n\nAI models run a similar calculation, assigning probabilities to whatever might come next. Perplexity measures how surprised a model is, on average, by what actually follows across a large body of text. The less surprised it is, the lower the score.\n\nThat guessing game is how today’s large language models get their start in a process called pretraining. OpenAI tracks how well they do using a logarithmic version of perplexity, also known as pretraining loss.\n\nOver the years, as those scores have fallen, OpenAI’s models have gotten better at everything from writing code to solving math problems.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:53Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月28日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Can a word-guessing game keep AI under control?）\n依据：TechCrunch，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_025d873f23a2",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot",
+      "title": "Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/28/understanding-openais-skydive-its-a-co-pilot-seat-not-an-autopilot/",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 423,
+      "summary": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The s",
+      "key_takeaway": "",
+      "full_text": "OpenAI Group PBC recently made artificial intelligence news not with a new model but by launching Skydive, an AI agent fast enough to watch. Though the news made a lot of headlines, it’s important to understand what Skydive is good for and what it’s not. The short version is that Skydive is a new interface […] The post Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:53Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月28日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Understanding OpenAI’s Skydive: It’s a copilot seat, not an autopilot）\n依据：SiliconANGLE，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_7eaa7eb58abd",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 396,
+      "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in tha",
+      "key_takeaway": "",
+      "full_text": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or that a break-in that reached customers' databases started with a tool developers use to keep an eye on software builds? It works the other way around, too.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:54Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月28日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More）\n依据：The Hacker News，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_d8e08ad530be",
+      "pillar_id": "tech",
+      "canonical_url": "https://cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "title": "Federal law enforcement is trying to unmask anonymous online critics of ICE",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media",
+      "published_at": "Mon, 28 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 7,
+      "word_count": 3275,
+      "summary": "Article URL: https://www.cnn.com/2026/12/28/politics/federal-law-enforcement-tries-to-unmask-ice-critics-social-media Comments URL: https://news.ycombinator.com/item?id=51094527 Points: 21 # Comments: 2",
+      "key_takeaway": "",
+      "full_text": "Immigration and Customs Enforcement (ICE) agents run out of Delaney Hall Immigration Detention Center as they protect vehicles during a shift change on June 7, 2026 in Newark, New Jersey. Adam Gray/Getty Images Federal agencies Donald Trump Freedom of speech Human rights See all topics Email Copy link Post to X Post to Facebook Post to Threads Link Copied! Download app Follow Add CNN on Google Federal law enforcement is trying to unmask dozens of anonymous online critics of the Department of Homeland Security and its immigration efforts by using grand jury subpoenas to demand their account details from major social media companies.\n\nThe ongoing investigation appears to look at possible threats toward federal agents and is referred to in court papers and by a DC grand jury as “Investigation 18,” according to filings in federal court in Washington, DC.\n\nIt has already prompted several court challenges from the social media users that raise major questions about free speech, anonymity of users online, and the approaches the Trump administration has taken in law enforcement. The critics of Investigation 18 say it’s far too aggressive, both in the wide swath of people across the country whose information it seeks and in its use of criminal investigative tools rather than other approaches that would not involve a grand jury.\n\nYet so far, the investigation has been allowed to continue, with the courts declining to block grand jury subpoenas to the social media companies about their users.\n\nThe Justice Department has said little publicly in court about the substance of the investigation, though it has defended the subpoenas that originated from the prosecutors’ office of DC US Attorney Jeanine Pirro in recent months.\n\nThe DOJ didn’t immediately respond to a request for comment for this story.\n\nSome of the online posts that prompted the grand jury subpoenas are known, and described in court records.\n\n“Burn ICE to the ground. Burn DHS to the ground. Salt the earth,” one anonymous poster wrote on the platform Bluesky in October. Another Bluesky poster in June used the words “I want to kill ICE.”\n\nThe social media companies received the grand jury subpoenas in recent months, seeking the users’ identities, and then notified the users, prompting lawsuits and more information becoming available about the criminal investigation.\n\nAt a court hearing in Washington, DC, last week, The American Civil Liberties Union challenged the investigation, calling it a “bad faith dragnet” — an effort by the Trump administration to gather intrusive details about its critics.\n\n“Defendants have issued—and continue to issue—grand jury subpoenas not to investigate crime, but to retaliate against those who speak out against the Administration,” lawyers from the ACLU, representing the social media users, wrote to the court.\n\nBut Judge James Boasberg — who as chief of the DC District Court reviews challenged grand jury subpoenas — said he believed several of the subpoenas he’s seen had probable cause to collect the account information. He disclosed that, in addition to the ACLU challenging the investigation on the whole, several people had come to the court in attempts to block individual subpoenas to social media companies, and he had declined to do so.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T21:57:54Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月28日发布的一条经济与金融内容。标题或摘要中出现的数字：2026、51094527。本站暂未撰写该条的详细中文说明。（原文标题：Federal law enforcement is trying to unmask anonymous online critics of ICE）\n依据：Hacker News，2026年12月28日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
