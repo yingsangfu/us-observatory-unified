@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T19:25:34Z",
+  "generated_at": "2026-12-28T00:34:50Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261227T192517Z",
+  "run_id": "run_20261228T003441Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,19 +32,19 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 283,
-      "tech": 124,
-      "non_tech": 159,
-      "summary_labeled": 209,
+      "total": 288,
+      "tech": 127,
+      "non_tech": 161,
+      "summary_labeled": 214,
       "fulltext_labeled": 41
     }
   },
   "weekly_observation": {
-    "id": "week_2026-12-21_2026-12-27",
-    "week_start": "2026-12-21",
-    "week_end": "2026-12-27",
+    "id": "week_2026-12-28_2027-01-03",
+    "week_start": "2026-12-28",
+    "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-27T19:25:34Z",
+    "generated_at": "2026-12-28T00:34:50Z",
     "changes": [
       {
         "theme": "住房",
@@ -87,7 +87,7 @@
         "evidence_title": "USDA’s December 2026 Proposed Rule to Update Nutrition Standards for Child Nutrition Programs"
       }
     ],
-    "body_zh": "覆盖周次：2026-12-21 至 2026-12-27。\n以下五条均依据本站已保存的指标、专题和国会研究服务处报告。有站内可比数据的写明变化；没有的注明暂无上周可比记录。\n\n1. 【住房】30 年期房贷利率仍在 7% 以上，一周内小幅回落：站内指标「30 年固定房贷利率」为 7.23%（房地美 PMMS，2026年12月10日），备注为「去年同期 6.22% (+101bp)」。站内 12 月 17 日专题记录 Mortgage Research Center 口径的 30 年期常规固定房贷均值为 7.095%，较一周前下降 13 个基点，去年同期约 6.22%。两处来源口径不同，但都显示利率比去年同期高约一个百分点，较一周前略有回落。\n\n2. 【就业】11 月失业率降至 4.0%：站内指标「11 月失业率 (U-3)」为 4.0%（BLS Table A，2026年12月10日），备注为「较 10 月 4.1% 微降 | 参与率 61.8%」。站内就业专题同时记录，康卡斯特宣布自 12 月 31 日起在四个州裁减 994 个岗位，说明总量失业率下降的同时仍有结构性裁员。\n\n3. 【人口与移民】2026 年全美人口仅增约 50.8 万，国际净移民降至历史低位：站内指标「2026 全美人口增量」为 +508k（Census / Business Insider，2026年12月17日），备注为「国际净移民创历史低位」。站内 Census 解读记录，加利福尼亚州 2026 年净国际移民为 -59,737 人。站内没有保存上一年的人口增量数值，因此这里只说明当前记录所显示的放缓。\n\n4. 【福利】儿童福利：2025 财年约 17.5 万名儿童和青少年进入寄养：依据站内保存的国会研究服务处报告《儿童福利：目标、联邦项目与资金》（原文 Child Welfare: Purposes, Federal Programs, and Funding，2026年12月18日 更新）：2024 财年儿童保护机构筛查了涉及 770 万名儿童的虐待或忽视指控；2025 财年约 17.5 万名儿童和青少年进入寄养，进入寄养的相关情形中，忽视占 55%，照料者药物滥用占 29%。站内没有该报告的上一版本，暂无可比的上周记录。\n\n5. 【福利】儿童营养项目：农业部 12 月 4 日提出更新学校餐营养标准：依据站内保存的国会研究服务处简报（2026年12月18日）：美国农业部 2026 年 12 月 4 日发布拟议规则，拟让全国学校午餐、早餐等儿童营养项目的营养标准与最新版《美国人膳食指南》对齐；评论期为 60 天，部分政策拟从 2027–2028 学年开始。规则尚在征求意见阶段，站内暂无上周可比记录。"
+    "body_zh": "覆盖周次：2026-12-28 至 2027-01-03。\n以下五条均依据本站已保存的指标、专题和国会研究服务处报告。有站内可比数据的写明变化；没有的注明暂无上周可比记录。\n\n1. 【住房】30 年期房贷利率仍在 7% 以上，一周内小幅回落：站内指标「30 年固定房贷利率」为 7.23%（房地美 PMMS，2026年12月10日），备注为「去年同期 6.22% (+101bp)」。站内 12 月 17 日专题记录 Mortgage Research Center 口径的 30 年期常规固定房贷均值为 7.095%，较一周前下降 13 个基点，去年同期约 6.22%。两处来源口径不同，但都显示利率比去年同期高约一个百分点，较一周前略有回落。\n\n2. 【就业】11 月失业率降至 4.0%：站内指标「11 月失业率 (U-3)」为 4.0%（BLS Table A，2026年12月10日），备注为「较 10 月 4.1% 微降 | 参与率 61.8%」。站内就业专题同时记录，康卡斯特宣布自 12 月 31 日起在四个州裁减 994 个岗位，说明总量失业率下降的同时仍有结构性裁员。\n\n3. 【人口与移民】2026 年全美人口仅增约 50.8 万，国际净移民降至历史低位：站内指标「2026 全美人口增量」为 +508k（Census / Business Insider，2026年12月17日），备注为「国际净移民创历史低位」。站内 Census 解读记录，加利福尼亚州 2026 年净国际移民为 -59,737 人。站内没有保存上一年的人口增量数值，因此这里只说明当前记录所显示的放缓。\n\n4. 【福利】儿童福利：2025 财年约 17.5 万名儿童和青少年进入寄养：依据站内保存的国会研究服务处报告《儿童福利：目标、联邦项目与资金》（原文 Child Welfare: Purposes, Federal Programs, and Funding，2026年12月18日 更新）：2024 财年儿童保护机构筛查了涉及 770 万名儿童的虐待或忽视指控；2025 财年约 17.5 万名儿童和青少年进入寄养，进入寄养的相关情形中，忽视占 55%，照料者药物滥用占 29%。站内没有该报告的上一版本，暂无可比的上周记录。\n\n5. 【福利】儿童营养项目：农业部 12 月 4 日提出更新学校餐营养标准：依据站内保存的国会研究服务处简报（2026年12月18日）：美国农业部 2026 年 12 月 4 日发布拟议规则，拟让全国学校午餐、早餐等儿童营养项目的营养标准与最新版《美国人膳食指南》对齐；评论期为 60 天，部分政策拟从 2027–2028 学年开始。规则尚在征求意见阶段，站内暂无上周可比记录。"
   },
   "topics": [
     {
@@ -2332,7 +2332,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-27T19:25:34Z",
+    "generated_at": "2026-12-28T00:34:50Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -11466,6 +11466,62 @@
       "metrics": []
     },
     {
+      "id": "rss_34b0338e3e9b",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia",
+      "title": "Solaris to Deliver 20 Electric Buses to Gdynia",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/27/solaris-to-deliver-20-electric-buses-to-gdynia/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 523,
+      "summary": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year of signing the contracts. GKM also plans to expand its fleet ",
+      "key_takeaway": "",
+      "full_text": "Gdyńska Komunikacja Miejska has selected Solaris as the supplier of 20 electric buses. The order includes buses in three lengths: 10.5, 12 and 18 metres. Deliveries will be completed within one year of signing the contracts. GKM also plans to expand its fleet by a further 20 electric buses. The purchase will depend on securing funding, with a decision expected in the coming weeks. Gdyńska Komunikacja Miejska (GKM) ... [continued] The post Solaris to Deliver 20 Electric Buses to Gdynia appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T00:34:42Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月27日发布的一条能源内容。标题或摘要中出现的数字：10.5。本站暂未撰写该条的详细中文说明。（原文标题：Solaris to Deliver 20 Electric Buses to Gdynia）\n依据：CleanTechnica，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_b9c111abc9bb",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal",
+      "title": "It’s Game On For Big Power Vs. Little Power",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/27/ders-distributed-energy-resources-baaja-solar-storage-coal/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 11,
+      "word_count": 4950,
+      "summary": "The new BAAJA reforms have propelled the distributed energy resources (DERs) movement into center stage, shutting down the window for a coal power revival in the US. The post It’s Game On For Big Power Vs. Little Power appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 27, 2026 2 minutes Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. The US Department of Energy has been issuing a series of so-called “emergency” orders that force large, centralized coal power plants to operate past their scheduled retirement dates, which is a rather primitive response to the energy demands of the 21st century. Then again, what else is US President Donald Trump all about, if not primitive responses? Be that as it may, Trump himself signed the new BAAJA permitting reform bill into law. If all goes according to plan, the reforms open up new opportunities for the distributed energy resources of the 21st century, pulling the rug right out from Energy Secretary Chris Wright and his emergency orders.\n\nThe era of large, centralized power plants has been been giving way to a powerful tide of new technologies that leverage small-scale, down-to-the-household distributed energy resources. This DERs (Distributed Energy Resources) movement was already gathering steam alongside the falling cost of wind, solar, and energy storage throughout the early 2000’s. Now here come the new BAAJA permitting reforms to add a jolt of federal energy policy to the movement.\n\nTo be fair, centralized power plants were an essential element in the federal anti-poverty programs of the 20th century Great Depression. At the time of the Rural Electrification Act of 1936, only about one in 10 rural households had electricity. Eighty years later, look at them now.\n\nCentralized power plants continue to hold the pole position, but much water has passed under the bridge since 1936. By the time former US President Barack Obama promoted an “all of the above” energy policy during his tenure, the technology pieces were in place to coordinate ratepayers with the aim of smoothing out spikes in electricity demand on a day-to-day basis, thus eliminating the expense of building new centralized gas “peaker” plants to handle those relatively brief periods.\n\nThese demand-response systems are dubbed “virtual power plants,” though some industry insiders prefer “distributed power plants” to emphasize the fact that hardware is the foundational element.\n\nOn the down side, the economic benefits of DERs are yet to be fully realized due to the persistence of policy barriers. The research institution Pew Charitable Trusts is among those calculating the potential economic benefits of a comprehensive reworking of DERs policy. In a report issued on November 5 Pew reported that a full realization of DERs potential would avoid an estimated $614 billion in power system costs for residential, commercial, and industrial ratepayers through 2050, taking into account solar, energy storage, and managed EV charging among other resources.\n\n“The authors conclude that removing key policy barriers to DER deployment would more than quadruple U.S. DER capacity, adding over 400 gigawatts (GW) by 2050—the equivalent of nearly one-third of the country’s entire power generation fleet today,” Pew noted.\n\nOf note, the Pew report was prepared by the global consulting firm Brattle Group, which has extensive experience in DERs and DERs-related fields though its work with the US Department of Energy, among other clients.\n\nOne particularly relevant example is a 2021 report exploring the potential for demand-flexible buildings to avoid electricity costs. Prepared by Brattle in collaboration with Lawrence Berkeley National Laboratory, the “National Roadmap for Grid-Interactive Efficient Buildings ” found that buildings with grid connections could deliver $100-200 billion in savings while cutting CO 2 emissions by 80 million tons per year by 2030. At 6% of total power sector CO 2 emissions, 80 million tons was equivalent to the annual emissions of 50 medium-sized coal plants or 17 million cars, according to the Roadmap.\n\nMuch water has also passed under the bridge in the 10 years since Obama left office, particularly in the areas of rooftop solar and home energy storage. A visit to the 2026 “DERVOS” (a play on “Davos”) summit in Brooklyn last fall confirmed that the field of distributed energy resources has blossomed into a significant force in the US power profile, despite the policy hurdles.\n\nState and local bottlenecks aside, DERs could blossom even harder with an assist from federal energy policy, and that is exactly what happened on December 3, when US President Donald Trump signed the new BAAJA (Bipartisan Bipartisan American Affordability and Jobs Act) into law.\n\nThe bill received a mixed response, to say the least. The Conservation Law Foundation , for example, described its take on BAJAA under the headline, “A Trojan Horse for Dirty Energy and Weaker Environmental Protections.”",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T00:34:42Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：It’s Game On For Big Power Vs. Little Power）\n依据：CleanTechnica，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_a1ebd455108a",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/19/hyundai-motor-group-to-donate-battery-research-equipment-to-support-joint-research-at-iit-bombay-and-iit-madras",
@@ -14366,6 +14422,90 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-27T19:25:21Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条综合资讯内容。标题或摘要中出现的数字：90%、2026、261220230524、51076855。本站暂未撰写该条的详细中文说明。（原文标题：New stool test detects 90% of colorectal cancer cases）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_d8e8d9067c21",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable",
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 4,
+      "word_count": 2230,
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+      "key_takeaway": "",
+      "full_text": "A message sent on behalf of President Donald Trump warned congressional Republicans that new chip export controls “could end up, literally, in World War III,” according to Axios .\n\nThe message to lawmakers was reportedly sent over the holidays and strikes a very different tone than Trump’s statement Thursday that he would sign the bill after reading it that evening. Following Trump’s statement, China said it would respond with “resolute countermeasures.”\n\nTrump’s message to Republicans reportedly complained that the two countries have gone “from Peace, Harmony, Friendship, and Success, like we have never had with China before, to a Warlike setting, all within a matter of minutes.”\n\nHe also said that where there had previously been no way China was “ever going to consider, as long as I am President, an attack on Taiwan — Now that attack is inevitable!”\n\nWith China’s access to advanced AI chips in the spotlight due to Nvidia’s Jensen Huang scandal, the House and Senate recently passed the new export controls ; both votes were unanimous. The bill will become law unless Trump vetoes it before the end of the year.\n\nGet an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nEvery weekday and Sunday, you can get the best of TechCrunch’s coverage.\n\nTechCrunch Mobility is your destination for transportation news and insight.\n\nStartups are the core of TechCrunch, so get our best coverage delivered weekly.\n\nProvides movers and shakers with the info they need to start their day.\n\nBy submitting your email, you agree to our Terms and Privacy Notice .\n\nTrump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’ Anthony Ha 2 hours ago AI 2026 was the year AI pace-quitting became a thing Rebecca Bellan 2 days ago Gaming Roblox to pay $75M to settle Texas child safety lawsuit Aisha Malik 3 days ago X LinkedIn Facebook Instagram youTube Mastodon Threads Bluesky TechCrunch Staff Contact Us Advertise Site Map Terms of Service Privacy Policy RSS Terms of Use Code of Conduct Anthropic Nvidia Google Titanium Tesla Robotaxi Tech Layoffs ChatGPT © 2026 TechCrunch Media LLC.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T00:34:43Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’）\n依据：TechCrunch，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_cfd7ae8a0e75",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law",
+      "title": "Trump flip-flops on chip export bill, says he won’t sign it after all, but will allow it to become law",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/27/trump-flip-flops-on-chip-export-bill-says-he-wont-sign-it-after-all-but-will-allow-it-to-become-law/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 466,
+      "summary": "U.S. President Donald Trump said on Sunday he won’t sign a bill cutting off China’s access to America’s most advanced semiconductors after all. But he doesn’t plan to veto the bill either, which means it’s still on track to become law on January 1 regardless. ",
+      "key_takeaway": "",
+      "full_text": "U.S. President Donald Trump said on Sunday he won’t sign a bill cutting off China’s access to America’s most advanced semiconductors after all. But he doesn’t plan to veto the bill either, which means it’s still on track to become law on January 1 regardless. “I am not going to sign the Export Controls Modernization […] The post Trump flip-flops on chip export bill, says he won’t sign it after all, but will allow it to become law appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T00:34:43Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月27日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Trump flip-flops on chip export bill, says he won’t sign it after all, but will allow it to become law）\n依据：SiliconANGLE，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_776e5623c75e",
+      "pillar_id": "tech",
+      "canonical_url": "https://hackerdude.tech/vault/Anubis",
+      "title": "Everything Wrong With Anubis('s default configuration)",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://hackerdude.tech/vault/Anubis/",
+      "published_at": "Sun, 27 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 5,
+      "word_count": 2646,
+      "summary": "Article URL: https://hackerdude.tech/vault/Anubis/ Comments URL: https://news.ycombinator.com/item?id=51078422 Points: 45 # Comments: 15",
+      "key_takeaway": "",
+      "full_text": "Anubis is a self-hosted alternative to existing server protection systems such as Cloudflare Turnstile . Anubis is notable as it advertises itself to be specifically against AI companies and scrapers:\n\nAt the time of writing, Anubis is in-use by a lot of notable projects, including but not limited to:\n\nThis seems like a pretty cool project, so what’s wrong with it?\n\nimport requests response = requests . get( \"https://lore.kernel.org/\" , headers = { \"user-agent\" : \"curl\" }) print (response . text) And for websites which are configured to indiscriminately challenge clients (making the “heuristics” aspect USELESS): from selenium import webdriver import time driver = webdriver . Chrome() driver . get( 'https://anubis.techaro.lol/' ) while \"id= \\\" anubis_challenge \\\" \" in driver . page_source: time . sleep( 0.25 ) print (driver . page_source) # Anubis token cookie is now set so you can start doing your rapid scraping here since it doesn't implement a ratelimit # You can even extract the cookie from the browser and feed it to your standard run-of-the-mill massively parallel scraper Let that sink in, Anubis’s default configuration is so bad that the official site makes it challenge regardless of “heuristics” The challenge is so bad, a headless browser with NO MODIFICATIONS , the very thing they are trying to block, can pass it within seconds The Question After all this, I am left only with a single question, what does Anubis actually block? According to the data presented by Konstantin Ryabitsev 3 , the default configuration no longer works as scrapers have adapted, the same goes for increasing the difficulty to 5. That said, increasing the difficulty to 6 does work (which takes the average device 10-40 seconds to pass).\n\nThis interesting as the type of scraper described uses a multitude of residential IPs and only uses them for a handful of requests, and never again, this indicates a genuine investment into this scraper infastructure and some level of skill, however, the current 2 inability to solve difficulty 6, and the insistence of using a browser-based scraper indicates a lack of technical skill.\n\nSo I’m left only with the question, who is running such a strangely designed scraper? Why do they not simply pull the git repositories from kernel.org? Why do they insist on pretending to be a browser and giving up when it takes more than 30 seconds to scrape a page? If anyone knows, do let me know…\n\nhttps://people.kernel.org/monsieuricon/creepy-crawlies ↩︎ ↩︎\n\nhttps://anubis.techaro.lol/docs/developer/ai-coding-policy ↩︎\n\nhttps://github.com/TecharoHQ/anubis/commit/3e9a93f629e9c5a69bd7fcd6613d27ce9f5231f9 ↩︎",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-28T00:34:44Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月27日发布的一条综合资讯内容。标题或摘要中出现的数字：51078422。本站暂未撰写该条的详细中文说明。（原文标题：Everything Wrong With Anubis('s default configuration)）\n依据：Hacker News，2026年12月27日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
