@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-29T14:32:11Z",
+  "generated_at": "2026-12-29T21:43:34Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261229T143200Z",
+  "run_id": "run_20261229T214324Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 317,
-      "tech": 140,
-      "non_tech": 177,
-      "summary_labeled": 242,
+      "total": 326,
+      "tech": 144,
+      "non_tech": 182,
+      "summary_labeled": 251,
       "fulltext_labeled": 42
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-29T14:32:11Z",
+    "generated_at": "2026-12-29T21:43:34Z",
     "changes": [
       {
         "theme": "住房",
@@ -130,6 +130,15 @@
           "kind": "dossier",
           "published_at": "2026-12-17",
           "content_form": "站内专题"
+        },
+        {
+          "id": "rss_990f918f3f6a",
+          "title": "The Order Book Behind Canada’s Factory-Built Housing",
+          "summary": "Canada can manufacture apartment buildings. Hälsa, Assembly and a proposed Ontario portfolio show why housing factories need binding orders and reliable payments. The post The Order Book Behind Canada’s Factory-Built Housing appeared first on CleanTechnica .",
+          "pillar_id": "energy",
+          "kind": "live_rss",
+          "published_at": "Tue, 29 Dec 2026",
+          "content_form": "摘要"
         }
       ],
       "indicators": [
@@ -2341,7 +2350,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-29T14:32:11Z",
+    "generated_at": "2026-12-29T21:43:34Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2487,11 +2496,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.53%",
-        "value_num": 3.53,
+        "value_text": "3.52%",
+        "value_num": 3.52,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-24)",
-        "as_of": "2026-12-24",
+        "delta_text": "FRED 实时 CSV (2026-12-28)",
+        "as_of": "2026-12-28",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2514,7 +2523,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.53%（2026-12-24）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.52%（2026-12-28）"
       },
       {
         "id": "net_interest",
@@ -2665,9 +2674,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.53%",
-                "delta_text": "FRED 实时 CSV (2026-12-24)",
-                "as_of": "2026-12-24",
+                "value_text": "3.52%",
+                "delta_text": "FRED 实时 CSV (2026-12-28)",
+                "as_of": "2026-12-28",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2772,9 +2781,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.53%",
-                "delta_text": "FRED 实时 CSV (2026-12-24)",
-                "as_of": "2026-12-24",
+                "value_text": "3.52%",
+                "delta_text": "FRED 实时 CSV (2026-12-28)",
+                "as_of": "2026-12-28",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3393,14 +3402,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.53,
-              "value_text": "3.53%",
-              "as_of": "2026-12-24",
+              "value": 3.52,
+              "value_text": "3.52%",
+              "as_of": "2026-12-28",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-24)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.53%（2026-12-24，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-24)。"
+            "delta_text": "FRED 实时 CSV (2026-12-28)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.52%（2026-12-28，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-28)。"
           },
           {
             "id": "vix_history",
@@ -3754,7 +3763,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.53%（2026-12-24）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.52%（2026-12-28）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3896,11 +3905,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.53%",
-            "value_num": 3.53,
+            "value_text": "3.52%",
+            "value_num": 3.52,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-24)",
-            "as_of": "2026-12-24",
+            "delta_text": "FRED 实时 CSV (2026-12-28)",
+            "as_of": "2026-12-28",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -3966,9 +3975,17 @@
             "published_at": "2026-12-17",
             "kind": "dossier",
             "guide_brief_zh": "本站专题《全美中产账本切片：30 年期房贷仍驻留 7.095%，高息差与议价权并存》。截至 2026 年 12 月 17 日，全美 30 年期常规固定房贷均值 7.095%、15 年期 6.253%、大额 Jumbo 房贷 7.246%。相比去年同期的 6.22%，美国家庭月供成本仍显著承压。"
+          },
+          {
+            "id": "rss_990f918f3f6a",
+            "title": "The Order Book Behind Canada’s Factory-Built Housing",
+            "content_form": "摘要",
+            "published_at": "Tue, 29 Dec 2026",
+            "kind": "live_rss",
+            "guide_brief_zh": "这是CleanTechnica于2026年12月29日发布的一条住房与房贷内容。本站暂未撰写该条的详细中文说明。（原文标题：The Order Book Behind Canada’s Factory-Built Housing）"
           }
         ],
-        "article_count": 4,
+        "article_count": 5,
         "timelines": [
           {
             "id": "fed_tightening_2026",
@@ -4315,9 +4332,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.53%",
-            "delta_text": "FRED 实时 CSV (2026-12-24)",
-            "as_of": "2026-12-24",
+            "value_text": "3.52%",
+            "delta_text": "FRED 实时 CSV (2026-12-28)",
+            "as_of": "2026-12-28",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4410,9 +4427,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.53%",
-                "delta_text": "FRED 实时 CSV (2026-12-24)",
-                "as_of": "2026-12-24",
+                "value_text": "3.52%",
+                "delta_text": "FRED 实时 CSV (2026-12-28)",
+                "as_of": "2026-12-28",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4529,7 +4546,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.53%（2026-12-24），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.52%（2026-12-28），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4537,7 +4554,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.53%（2026-12-24）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.52%（2026-12-28）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4581,11 +4598,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.53%",
-            "value_num": 3.53,
+            "value_text": "3.52%",
+            "value_num": 3.52,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-24)",
-            "as_of": "2026-12-24",
+            "delta_text": "FRED 实时 CSV (2026-12-28)",
+            "as_of": "2026-12-28",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4844,14 +4861,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.53,
-                  "value_text": "3.53%",
-                  "as_of": "2026-12-24",
+                  "value": 3.52,
+                  "value_text": "3.52%",
+                  "as_of": "2026-12-28",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-24)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.53%（2026-12-24，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-24)。"
+                "delta_text": "FRED 实时 CSV (2026-12-28)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.52%（2026-12-28，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-28)。"
               },
               {
                 "id": "vix_history",
@@ -4994,9 +5011,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.53%",
-            "delta_text": "FRED 实时 CSV (2026-12-24)",
-            "as_of": "2026-12-24",
+            "value_text": "3.52%",
+            "delta_text": "FRED 实时 CSV (2026-12-28)",
+            "as_of": "2026-12-28",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5099,9 +5116,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.53%",
-                "delta_text": "FRED 实时 CSV (2026-12-24)",
-                "as_of": "2026-12-24",
+                "value_text": "3.52%",
+                "delta_text": "FRED 实时 CSV (2026-12-28)",
+                "as_of": "2026-12-28",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -7227,11 +7244,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.53%",
-      "value_num": 3.53,
+      "value_text": "3.52%",
+      "value_num": 3.52,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-24)",
-      "as_of": "2026-12-24",
+      "delta_text": "FRED 实时 CSV (2026-12-28)",
+      "as_of": "2026-12-28",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -10628,6 +10645,146 @@
       "metrics": []
     },
     {
+      "id": "rss_e58dbf765c31",
+      "pillar_id": "fiscal",
+      "canonical_url": "https://federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "title": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "subtitle": "实时抓取 · Federal Reserve Press",
+      "source_name": "Federal Reserve Press",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261229a.htm",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 4,
+      "word_count": 1926,
+      "summary": "Agencies release annual asset-size thresholds under Community Reinvestment Act regulations",
+      "key_takeaway": "",
+      "full_text": "Official websites use .gov A .gov website belongs to an official government organization in the United States.\n\nSecure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.\n\nThe Federal Reserve, the central bank of the United States, provides the nation with a safe, flexible, and stable monetary and financial system.\n\nReview of Monetary Policy Strategy, Tools, and Communications\n\nFor release at 2:00 p.m. EST Share --> --> --> --> --> --> The Federal Reserve Board and the Federal Deposit Insurance Corporation today announced the 2027 updated Community Reinvestment Act (CRA) \"small bank\" and \"intermediate small bank\" asset-size thresholds under their currently applicable CRA regulations.\n\nThe CRA regulations establish the framework and criteria by which the relevant agencies assess a financial institution's record of meeting the credit needs of its entire community, including low- and moderate-income neighborhoods, consistent with safe and sound operations. Financial institutions are evaluated under different CRA examination procedures based upon their asset-size classification. The asset-size thresholds are adjusted annually based on the average change in the Consumer Price Index for Urban Wage Earners and Clerical Workers (CPI-W), which is a measure of inflation.\n\nAs a result of the 3.49 percent increase in the CPI-W for the period ending in November 2026, the CRA asset-size thresholds for small banks and intermediate small banks are adjusted as follows:\n\nThese thresholds are in effect from January 1, 2027 through December 31, 2027. A list of the current and historical asset-size thresholds is available here .\n\nFederal Register notice: Community Reinvestment Act Regulations Asset-Size Thresholds (PDF)\n\n20th Street and Constitution Avenue N.W., Washington, DC 20551",
+      "cover_style": "fiscal",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:24Z",
+      "guide_zh": "讲什么：这是Federal Reserve Press于2026年12月29日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Agencies release annual asset-size thresholds under Community Reinvestment Act regulations）\n依据：Federal Reserve Press，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Federal Reserve Press",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_69be2932a703",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission",
+      "title": "Modern Technology Supports Historic Horse Cavalry Detachment Mission",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4686845/modern-technology-supports-historic-horse-cavalry-detachment-mission/",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 168,
+      "summary": "Troopers assigned to the Army's 1st Cavalry Division Horse Cavalry Detachment are incorporating new technology to support maintenance, convoy navigation and horse care.",
+      "key_takeaway": "",
+      "full_text": "Troopers assigned to the Army's 1st Cavalry Division Horse Cavalry Detachment are incorporating new technology to support maintenance, convoy navigation and horse care.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:25Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月29日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Modern Technology Supports Historic Horse Cavalry Detachment Mission）\n依据：U.S. DoD News，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_690c87a2078d",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement",
+      "title": "Deployed Maintainers Complete Expeditionary Refueling Boom Replacement",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4686763/deployed-maintainers-complete-expeditionary-refueling-boom-replacement/",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 231,
+      "summary": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime.",
+      "key_takeaway": "",
+      "full_text": "Air Forces maintainers replaced a KC-46 Pegasus refueling boom in about 30 hours, a first in the U.S. Central Command area of responsibility. The repair saved more than $400,000 and avoided more than 500 hours of aircraft downtime.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:25Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月29日发布的一条综合资讯内容。标题或摘要中出现的数字：$400,000、500。本站暂未撰写该条的详细中文说明。（原文标题：Deployed Maintainers Complete Expeditionary Refueling Boom Replacement）\n依据：U.S. DoD News，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c1b568cd97d4",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/29/fords-fathom-electric-pickup-lifestyle-truck",
+      "title": "Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/29/fords-fathom-electric-pickup-lifestyle-truck/",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 9,
+      "word_count": 4320,
+      "summary": "Ford is pitching the new Fathom electric truck as a \"lifestyle truck\" in a nod to the American penchant for using pickup trucks as display. The post Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!? appeared first on CleanTechnica ",
+      "key_takeaway": "",
+      "full_text": "December 29, 2026 1 minute Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. Despite last year’s sharp U-turn in federal energy policy, Ford has been laying the groundwork for an EV revival. The automaker is pulling out all the stops, publicity-wise, in support of its forthcoming Fathom mid-size electric pickup truck. The latest missive from Ford indicates that the company has high hopes of achieving what its short-lived F-150 electric Lightning could not, namely, attracting a substantial number of pickup fans among the driving public.\n\nFord’s F-series of fossil-fueled pickup trucks remains the top seller this year, so it’s too bad the Lightning has rolled into the dustbin of automotive history instead of riding the F series coattails into a new era in automotive history.\n\nThen again, EV industry leader Tesla also failed to make its ill-fated Cybertruck a permanent fixture in the US market. The much-hyped, boxy (some say dumpster-adjacent) EV was an initial success, only to crash and burn in an Edsel-worthy bonfire within just a few years.\n\nIt just goes to show that, popular as pickup trucks are in the US, selling an electric pickup truck is a next-level challenge. With that in mind, it is rather interesting that Ford chose to launch a mid-sized electric pickup truck as the first vehicle to roll off its new “Universal EV” platform.\n\nFord has been teasing the idea of a soup-to-nuts EV manufacturing makeover aimed at bringing down the up-front cost of a zero emission ride, with a steady drip, drip, drip of news coming out of its secret-not so secret “skunkworks” operation in California.\n\nConsidering that SUVs account for the bulk of auto sales in the US, one might expect Ford to re-launch its EV efforts with a focus on the SUV space. But, no. The end result of all that effort is not an SUV or a sedan, but the new Ford Fathom electric pickup, which the company has kept carefully under camouflage down to this day.\n\nFord is not the only automaker to jump into the pickup truck void left by the Tesla Cybertruck. In addition to Rivian, the Jeff Bezos venture Slate Auto is also on track for production, and upstart TELO Trucks is still alive and kicking. The new Scout Motors branch of Volkswagen is also in the mix, though Scout will most likely produce more EREVs (hybrid extended range EVs) than pure EVs.\n\nAs far as the competition goes, Ford is leaning on a starting MSRP of $28,350 with a standard battery to attract budget-conscious EV shoppers. With destination and delivery charges, that clocks in at a hair under Ford’s $30,000 target price, landing at $29,945. That’s a good start, but the competition also includes SUVs, and that’s where things get interesting.\n\nFord is now pitching the Fathom as a “lifestyle truck,” where drivers can expect the comfort level of an SUV inside the cabin, while the rest of the truck goes to work. Lifestyle is actually a pretty accurate description of the way in which many pickup owners use their trucks. Working trucks aside, households with pickups are commonplace in the US, but so are empty truck beds. The pickup is a lifestyle statement, sort of like strapping a fully loaded toolbelt around your waist for that trip to the supermarket, just in case something comes up.\n\nAccordingly, the new pitch for the Fathom “electric lifestyle truck” opens with a comparison to an SUV. “It seats five adults, is projected to have more passenger volume than a Toyota RAV4, and adds an open bed and a front trunk or frunk,” Ford explains, as if the extra cargo space is, well, an add-on.\n\nFord goes on to catalog the ways in which a lifestyle truck beats SUVs, beginning with the ability to ferry unusually outsized loads around without having to rent a larger vehicle.\n\nThe Fathom also solves the all-important problem of wet dog smell. “In an SUV, everything rides with you: the muddy cleats, the wet hiking boots, the dog’s towel,” Ford notes, explaining that the mess can go in the frunk, which has been outfitted with a drain for ease of cleansing while the cabin “stays a place you want to spend time.”",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:26Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月29日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Ford’s Closing Argument For The New Fathom Electric Pickup Truck Is…Puppies?!?）\n依据：CleanTechnica，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_990f918f3f6a",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/29/order-book-canada-factory-built-housing",
+      "title": "The Order Book Behind Canada’s Factory-Built Housing",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/29/order-book-canada-factory-built-housing/",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 12,
+      "word_count": 5720,
+      "summary": "Canada can manufacture apartment buildings. Hälsa, Assembly and a proposed Ontario portfolio show why housing factories need binding orders and reliable payments. The post The Order Book Behind Canada’s Factory-Built Housing appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 29, 2026 2 hours Michael Barnard 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. A nine-storey apartment mass timber building at 230 Royal York Road in Toronto reached completion in 2026. Hälsa has 60 rental homes, a high-performance building envelope and a structure assembled from components manufactured by British Columbia’s Intelligent City. The developer, Windmill, says construction costs were comparable with conventional methods. The overall development took about as long as a conventional project, including the time spent learning the new approach. That’s a useful result for an early commercial building. Now comes the part that will matter to the factory: how many similar orders follow it?\n\nCanada has plenty of people who need homes. The Canada Mortgage and Housing Corporation estimated in September that annual housing starts must rise to 417,000–469,000 to restore 2019 affordability levels by 2036. Yet a national shortage reaches manufacturers as individual projects, each with its own site, design, financing and approvals. A factory can’t staff a production line against a housing target. It needs to know what it will build next month, who is buying it and when payment will arrive.\n\nToronto also offered a warning about the money involved. Assembly Corp. had affordable-housing projects under way, had bought automated equipment and was planning a much larger manufacturing operation near the former Downsview Airport. In 2026 it entered insolvency, affecting seven developments with 153 homes. Filings cited in insolvency reporting put its May liabilities at about $23.8 million against $7.68 million in assets. Construction losses, delayed revenue, creditor pressure and the cost of expansion all contributed. Assembly used a different system from Intelligent City. What its collapse reveals is the pressure on a company paying for present construction problems while investing in a manufacturing business built around future orders.\n\nThe federal government and Nesting Ground have an opportunity to change that pattern. On December 15, Build Canada Homes announced a proposed partnership covering more than 1,250 rental homes on eight sites in Toronto, Ottawa and Guelph, with nearly $170 million in proposed financing. Windmill is among the participants. Up to 510 apartments are intended to remain affordable for 99 years. The developments would use prefabricated mass timber, and their scale gives the partners a reason to standardize what gets made. The agreement is still a term sheet, however. Manufacturers have yet to receive the binding orders that would turn that housing program into production schedules.\n\nThat work starts well before a panel reaches a building site. Similar structural grids, floor assemblies, exterior panels, connections and service interfaces can serve different buildings without forcing them to look alike. A supplier could move from one project to another using familiar equipment and processes. Engineers could reuse tested details, crews would spend less time learning a new assembly sequence, and purchasing teams could order materials in more predictable volumes. The eight projects will still need individual foundations, site services and local approvals. Toronto’s ongoing mid-rise planning changes matter because an efficient factory gains little from a production queue stalled by sites that cannot proceed.\n\nNor does mass timber require a large cost premium in every project. A WoodWorks comparison for an 18-storey affordable rental project in North Vancouver put a hybrid timber structure within 1.6%, or $8 per square foot, of the concrete alternative for the tower levels studied. That comparison covers part of the project rather than its final total cost. It nevertheless adds to Hälsa’s developer-reported result: factory-made structural systems are close enough to conventional construction costs in some real designs that better coordination and repeat orders are worth pursuing. Earlier occupancy and shorter installation schedules would add value where they are actually achieved.\n\nThe buyers need financing as much as the factories need customers. Nesting Ground’s Affordable Housing Guarantee Pool reached a $20 million first close in September to help nonprofit housing providers secure construction loans. That helps projects move toward financial close. Factory contracts come later, with agreed quantities, prices, payment terms, delivery dates and protection when a project changes. A multi-project purchasing arrangement could connect those steps, keeping suppliers busy across staggered building schedules instead of asking each one to take a bet on an announcement.\n\nBudget 2026 proposed expanding Build Canada Homes’ planned capitalization to $45 billion and set an ambition of 200,000 homes over ten years. That would be about 20,000 a year, a modest share of the national housing starts CMHC says are needed. Public portfolios can help establish manufacturing methods, credible cost records and suppliers that private developers will want to use. Canada’s forestry sector can capture more value from engineered components and building systems, but the durable prize is a factory whose workers finish one production run knowing what they are building next.\n\nMy TFIE Strategy Briefing article examines Hälsa, Assembly and the proposed Nesting Ground portfolio in greater detail. It opens a five-part series based on my Mass Timber in Canada: Industrial Strategy and Policy report .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:26Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月29日发布的一条住房与房贷内容。本站暂未撰写该条的详细中文说明。（原文标题：The Order Book Behind Canada’s Factory-Built Housing）\n依据：CleanTechnica，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_cbc8196abbfb",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/21/nio-day-2026-journey-ahead",
@@ -13923,6 +14080,118 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-29T14:32:03Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月29日发布的一条综合资讯内容。标题或摘要中出现的数字：51104011。本站暂未撰写该条的详细中文说明。（原文标题：Google says attacker copied Gemini 4 Hydrogen and Carbon code）\n依据：Hacker News，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_3893ff1c073a",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 6,
+      "word_count": 2995,
+      "summary": "XPeng founder and CEO Xiaopeng He told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "key_takeaway": "",
+      "full_text": "XPeng CEO says humanoid robots could become more profitable than its cars Kate Park 12:15 PM PST · December 29, 2026 Chinese electric vehicle maker XPeng is betting that humanoid robots will be bigger than its car business — and sooner than some might expect.\n\nXPeng founder and CEO Xiaopeng He told TechCrunch in an exclusive interview that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.\n\nIt’s an ambitious aim for the automaker as it enters the humanoid robotics market, a nascent industry that has become increasingly crowded with startups and larger companies, including Chinese rivals, that are already producing robots. XPeng plans to begin mass production of its IRON humanoid robot in January 2027.\n\nXPeng’s push into robotics isn’t a recent pivot. The company began investing in the field in 2018 and has developed several generations of robots, including quadruped and bipedal machines, He said. Over the past three to four years, XPeng has developed its autonomous driving technology alongside its physical AI architecture, which is shared by its vehicles and humanoid robots, the CEO told TechCrunch.\n\nWhile its experience in autonomous driving will give it an edge in humanoid robotics, the founder expects that relationship to reverse in the next few years as humanoid robotics advances. The two share underlying technologies, including vision-language-action (VLA) systems and computing infrastructure, although the data needed to train them differs, according to He.\n\n“Actually, 75% of the auto technologies can be used in humanoid robots,” including capabilities in navigation, obstacle avoidance, and AI computing, He told TechCrunch.\n\nHumanoid robots require a broader range of capabilities than cars, from walking and handling objects to interacting with people. Advances in robotics could eventually find their way back into XPeng’s vehicles, He added.\n\nWhen asked about XPeng’s in-house AI chips , He said the company develops chips tailored to the computing needs of vehicles and humanoid robots, an approach intended to speed up development and improve performance.\n\nXPeng aims to begin mass production of IRON in January. Nearly two years ago, the CEO identified 2027 as a realistic production target because he expected the motion control systems and software of the company’s humanoid robots to be sufficiently safe and reliable by then.\n\n“[Humanoid robots] will be our third growth driver,” He told TechCrunch, adding that cars remain the company’s core business, followed by international expansion.\n\nThe CEO said XPeng’s approach differs from that of peers such as Unitree, AgiBot, and Tesla because the company develops AI, data systems, hardware, and software together.\n\nXPeng is also designing IRON to perform everyday tasks without remote control or preprogrammed instructions, with a softer, more human-like body intended for interactions with people in commercial settings.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:26Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月29日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：XPeng CEO says humanoid robots could become more profitable than its cars）\n依据：TechCrunch，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_9917866c1f49",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots",
+      "title": "Israel, China reportedly doubling down on military robots",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/29/israel-china-reportedly-doubling-down-on-military-robots/",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 437,
+      "summary": "Two recent reports have shed new light on efforts by Israel and China to procure military robots. Israeli tech publication CTech reported late Monday that the country’s military is setting up a dedicated robots branch. The group will oversee an effort to speed",
+      "key_takeaway": "",
+      "full_text": "Two recent reports have shed new light on efforts by Israel and China to procure military robots. Israeli tech publication CTech reported late Monday that the country’s military is setting up a dedicated robots branch. The group will oversee an effort to speed up the pace at which autonomous systems are procured. Its first priority […] The post Israel, China reportedly doubling down on military robots appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:27Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月29日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Israel, China reportedly doubling down on military robots）\n依据：SiliconANGLE，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_248e80a20b90",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 389,
+      "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, tar",
+      "key_takeaway": "",
+      "full_text": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December 24 and 25, 2026, targeted a standalone cloud testing environment hosting Gemini models. \"The attacker exploited a vulnerability involving an employee",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:27Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月29日发布的一条网络安全内容。标题或摘要中出现的数字：25,、2026,。本站暂未撰写该条的详细中文说明。（原文标题：Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack）\n依据：The Hacker News，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_81e160dd4034",
+      "pillar_id": "tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=51109767",
+      "title": "Ask HN: Best short but information dense books?",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51109767",
+      "published_at": "Tue, 29 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 460,
+      "summary": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this w",
+      "key_takeaway": "",
+      "full_text": "For example one I came across that I found really great is called The Machinery of Life It basically explains how proteins are made and lots of different cellular machinery/processes in about 150 pages with a bunch of visualizations Any other books like this where it’s information dense but short and not just a textbook? To put it like karpathy, a high “eurekas per second” Comments URL: https://news.ycombinator.com/item?id=51109767 Points: 16 # Comments: 9",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-29T21:43:28Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月29日发布的一条综合资讯内容。标题或摘要中出现的数字：150。本站暂未撰写该条的详细中文说明。（原文标题：Ask HN: Best short but information dense books?）\n依据：Hacker News，2026年12月29日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
