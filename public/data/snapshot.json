@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T13:40:21Z",
+  "generated_at": "2026-12-30T21:02:28Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261230T134002Z",
+  "run_id": "run_20261230T210213Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 339,
-      "tech": 150,
-      "non_tech": 189,
-      "summary_labeled": 264,
+      "total": 349,
+      "tech": 154,
+      "non_tech": 195,
+      "summary_labeled": 274,
       "fulltext_labeled": 42
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-30T13:40:21Z",
+    "generated_at": "2026-12-30T21:02:28Z",
     "changes": [
       {
         "theme": "住房",
@@ -2350,7 +2350,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-30T13:40:21Z",
+    "generated_at": "2026-12-30T21:02:28Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2496,11 +2496,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.52%",
-        "value_num": 3.52,
+        "value_text": "3.51%",
+        "value_num": 3.51,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-28)",
-        "as_of": "2026-12-28",
+        "delta_text": "FRED 实时 CSV (2026-12-29)",
+        "as_of": "2026-12-29",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2523,7 +2523,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.52%（2026-12-28）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.51%（2026-12-29）"
       },
       {
         "id": "net_interest",
@@ -2674,9 +2674,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.52%",
-                "delta_text": "FRED 实时 CSV (2026-12-28)",
-                "as_of": "2026-12-28",
+                "value_text": "3.51%",
+                "delta_text": "FRED 实时 CSV (2026-12-29)",
+                "as_of": "2026-12-29",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2781,9 +2781,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.52%",
-                "delta_text": "FRED 实时 CSV (2026-12-28)",
-                "as_of": "2026-12-28",
+                "value_text": "3.51%",
+                "delta_text": "FRED 实时 CSV (2026-12-29)",
+                "as_of": "2026-12-29",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3402,14 +3402,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.52,
-              "value_text": "3.52%",
-              "as_of": "2026-12-28",
+              "value": 3.51,
+              "value_text": "3.51%",
+              "as_of": "2026-12-29",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-28)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.52%（2026-12-28，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-28)。"
+            "delta_text": "FRED 实时 CSV (2026-12-29)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.51%（2026-12-29，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-29)。"
           },
           {
             "id": "vix_history",
@@ -3763,7 +3763,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.52%（2026-12-28）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.51%（2026-12-29）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3905,11 +3905,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.52%",
-            "value_num": 3.52,
+            "value_text": "3.51%",
+            "value_num": 3.51,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-28)",
-            "as_of": "2026-12-28",
+            "delta_text": "FRED 实时 CSV (2026-12-29)",
+            "as_of": "2026-12-29",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4332,9 +4332,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.52%",
-            "delta_text": "FRED 实时 CSV (2026-12-28)",
-            "as_of": "2026-12-28",
+            "value_text": "3.51%",
+            "delta_text": "FRED 实时 CSV (2026-12-29)",
+            "as_of": "2026-12-29",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4427,9 +4427,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.52%",
-                "delta_text": "FRED 实时 CSV (2026-12-28)",
-                "as_of": "2026-12-28",
+                "value_text": "3.51%",
+                "delta_text": "FRED 实时 CSV (2026-12-29)",
+                "as_of": "2026-12-29",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4546,7 +4546,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.52%（2026-12-28），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.51%（2026-12-29），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4554,7 +4554,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.52%（2026-12-28）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.51%（2026-12-29）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4598,11 +4598,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.52%",
-            "value_num": 3.52,
+            "value_text": "3.51%",
+            "value_num": 3.51,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-28)",
-            "as_of": "2026-12-28",
+            "delta_text": "FRED 实时 CSV (2026-12-29)",
+            "as_of": "2026-12-29",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4861,14 +4861,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.52,
-                  "value_text": "3.52%",
-                  "as_of": "2026-12-28",
+                  "value": 3.51,
+                  "value_text": "3.51%",
+                  "as_of": "2026-12-29",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-28)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.52%（2026-12-28，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-28)。"
+                "delta_text": "FRED 实时 CSV (2026-12-29)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.51%（2026-12-29，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-29)。"
               },
               {
                 "id": "vix_history",
@@ -5011,9 +5011,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.52%",
-            "delta_text": "FRED 实时 CSV (2026-12-28)",
-            "as_of": "2026-12-28",
+            "value_text": "3.51%",
+            "delta_text": "FRED 实时 CSV (2026-12-29)",
+            "as_of": "2026-12-29",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5116,9 +5116,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.52%",
-                "delta_text": "FRED 实时 CSV (2026-12-28)",
-                "as_of": "2026-12-28",
+                "value_text": "3.51%",
+                "delta_text": "FRED 实时 CSV (2026-12-29)",
+                "as_of": "2026-12-29",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -7244,11 +7244,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.52%",
-      "value_num": 3.52,
+      "value_text": "3.51%",
+      "value_num": 3.51,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-28)",
-      "as_of": "2026-12-28",
+      "delta_text": "FRED 实时 CSV (2026-12-29)",
+      "as_of": "2026-12-29",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -10247,6 +10247,174 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-30T13:40:03Z",
       "guide_zh": "讲什么：这是CleanTechnica于2026年12月30日发布的一条综合资讯内容。标题或摘要中出现的数字：$30,000。本站暂未撰写该条的详细中文说明。（原文标题：10 Years as a One-Car Family: Saving Thousands in Atlanta with E-bikes, Public Transit, & EVs）\n依据：CleanTechnica，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_52425f7e7b29",
+      "pillar_id": "fiscal",
+      "canonical_url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "subtitle": "实时抓取 · Federal Reserve Press",
+      "source_name": "Federal Reserve Press",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 2,
+      "word_count": 1237,
+      "summary": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "key_takeaway": "",
+      "full_text": "Official websites use .gov A .gov website belongs to an official government organization in the United States.\n\nSecure .gov websites use HTTPS A lock ( Lock Locked padlock icon ) or https:// means you've safely connected to the .gov website. Share sensitive information only on official, secure websites.\n\nThe Federal Reserve, the central bank of the United States, provides the nation with a safe, flexible, and stable monetary and financial system.\n\nReview of Monetary Policy Strategy, Tools, and Communications\n\nFor release at 2:00 p.m. EST Share --> --> --> --> --> --> The Federal Reserve on Wednesday released the minutes of the Federal Open Market Committee meeting that was held on December 8–9, 2026.\n\nThe minutes for each regularly scheduled meeting of the Committee are generally published three weeks after the day of the policy decision. The descriptions of economic and financial conditions contained in these minutes are based solely on the information that was available to the Committee at the time of the meeting.\n\nFor media inquiries, e-mail [email protected] or call 202-452-2955.\n\nMinutes of Federal Open Market Committee December 8–9, 2026: HTML | PDF\n\n20th Street and Constitution Avenue N.W., Washington, DC 20551",
+      "cover_style": "fiscal",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:13Z",
+      "guide_zh": "讲什么：这是Federal Reserve Press于2026年12月30日发布的一条经济与金融内容。标题或摘要中出现的数字：9,、2026。本站暂未撰写该条的详细中文说明。（原文标题：Minutes of the Federal Open Market Committee, December 8-9, 2026）\n依据：Federal Reserve Press，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Federal Reserve Press",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_5fc74ab18289",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4687538/twin-brothers-celebrate-milestone-promotion-with-shared-commitment-to-service",
+      "title": "Twin Brothers Celebrate Milestone Promotion WIth Shared Commitment to Service",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4687538/twin-brothers-celebrate-milestone-promotion-with-shared-commitment-to-service/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 223,
+      "summary": "Twin brothers Daniel and David Hibner were commissioned together as Army officers. At Fort Leonard Wood, Missouri, retired Army Col. David Hibner administered the oath of office as his brother was promoted to major general.",
+      "key_takeaway": "",
+      "full_text": "Twin brothers Daniel and David Hibner were commissioned together as Army officers. At Fort Leonard Wood, Missouri, retired Army Col. David Hibner administered the oath of office as his brother was promoted to major general.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:14Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月30日发布的一条经济与金融内容。本站暂未撰写该条的详细中文说明。（原文标题：Twin Brothers Celebrate Milestone Promotion WIth Shared Commitment to Service）\n依据：U.S. DoD News，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_9d72a13eaf63",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4687460/t-7a-red-hawk-links-simulators-jets-with-shared-software",
+      "title": "T-7A Red Hawk Links Simulators, Jets With Shared Software",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4687460/t-7a-red-hawk-links-simulators-jets-with-shared-software/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 220,
+      "summary": "At Joint Base San Antonio, the Air Force is testing a system that runs the same flight software in the T-7A Red Hawk and its ground simulators, allowing pilots on the ground and in the air to train together in real time.",
+      "key_takeaway": "",
+      "full_text": "At Joint Base San Antonio, the Air Force is testing a system that runs the same flight software in the T-7A Red Hawk and its ground simulators, allowing pilots on the ground and in the air to train together in real time.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:14Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月30日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：T-7A Red Hawk Links Simulators, Jets With Shared Software）\n依据：U.S. DoD News，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_936b773a3fe7",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation",
+      "title": "Tech Development at Toyota: Robotics & Factory Automation",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/30/tech-development-at-toyota-robotics-factory-automation/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 446,
+      "summary": "When you think of Japan, robots often come to mind because the country has been at the forefront of developing humanoid robots that were highly publicized around the world. Who can forget Honda’s ASIMO, Softbank’s world’s first mass-produced humanoid service r",
+      "key_takeaway": "",
+      "full_text": "When you think of Japan, robots often come to mind because the country has been at the forefront of developing humanoid robots that were highly publicized around the world. Who can forget Honda’s ASIMO, Softbank’s world’s first mass-produced humanoid service robot Pepper, or Toyota’s own series of music-playing robots showcased ... [continued] The post Tech Development at Toyota: Robotics & Factory Automation appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:14Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月30日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Tech Development at Toyota: Robotics & Factory Automation）\n依据：CleanTechnica，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_7cad446de067",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female",
+      "title": "“Red E” Is Ready To Close The EV Gender Gap",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/30/ev-charging-gender-gap-public-safety-female/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 9,
+      "word_count": 4132,
+      "summary": "Public EV charging is getting loads easier, with GM and Red E among the stakeholders offering new plug-and-go services that should help narrow the EV sales gender gap. The post “Red E” Is Ready To Close The EV Gender Gap appeared first on CleanTechnica .",
+      "key_takeaway": "",
+      "full_text": "December 30, 2026 30 minutes Tina Casey 0 Comments Support CleanTechnica's work through a Substack subscription , on Patreon , or on Stripe . Help us produce all of the high-quality, original content we publish week after week despite the challenges of content-scraping AI, antisocial media, inflation, and other hurdles. The war on EVs is winding down to a fizzle. The high cost of gas is one motivator, and sales are expected to rebound in the coming years as automakers introduce new, less expensive models that help offset the premature extermination of the $7,500 federal tax credit. The missing piece of the puzzle is a persistent gender gap that will continue to drag EV sales down unless somebody does something about it…oh, wait…\n\nEstimates vary, but in 2024 the firm Escalent calculated that EV sales skew heavily male, at 71% of EV owners. Edumunds also visited the gender gap in 2023 and found a similar gap. “In 2023 (through June), 67% of all EV buyers were men and 33% were women, compared to a buyer breakdown of 59% men and 41% women on average across the industry,” Edmunds summarized.\n\nWhile Edmunds’s data indicates that men outnumber women car buyers across the board, other sources give women more credit for their role in the overall US auto market. Some sources put the number at about 50%, or higher. True Car , for example, cites 62% as the proportion of cars bought by women in the US.\n\nEither way, there is a significant EV gender gap. As for why there is a gender gap, the misogynist hi-jinks of Tesla CEO Elon Musk may be one factor, considering his outsized influence on the vehicle electrification movement and the fact that Tesla continues to dominate EV sales in the US by a wide margin.\n\nThose who study the matter also point to structural factors, such as lower income and a tendency to live in rental housing where access to home EV charging is minimal to non-existent.\n\nPsychology also comes into play. A new, widely cited report from The Ohio State University indicates that, among other factors, safety is a key issue of concern as it relates to the risk of encountering strangers with ill intent at public EV charging stations.\n\n“We found that women see EVs as less safe ,” summarizes Nicole Sintov, an associate professor of behavior, decision making and sustainability at the school. The public charging issue is of particular interest to the extent that it overlaps with structural factors, such as lack of access to the safety and security of a home EV charging station.\n\nIn that regard, it’s also worth noting that single women now outpace single males as homeowners, but women homeowners spend more on their mortgages and other homeowner expenses than men, leaving a smaller portion of the household budget for transportation.\n\nOne solution to the public charging issue would be an app that enables drivers of any gender to plug in and walk away from the charging station in a matter of seconds, without having to fumble through a phone app or otherwise expose themselves in a public place.\n\nNot only would plug-and-go be more safe and more convenient, but it would also beat gasmobiles at their own game. Almost every US state requires drivers to gas up their own cars, and they have to hold onto the pump while fueling (New Jersey is one notable exception). With a plug-and-go EV charging system, drivers can quickly escape to a nearby convenience store or other shelter, avoiding inclement weather as well as any unwanted interactions with other humans.\n\nFor the latest news on that score, take a look at the Detroit-based EV charging station startup Red E Charge (“ready,” get it?). In September, Red E introduced Red E GO, a new plug-it-and-leave-it EV charging service. “Drivers complete a quick, one-time registration through the RED E app and connect their vehicle. On future visits to RED E GO-enabled chargers, they simply plug in,” Red E explains.\n\n“RED E GO recognizes the registered vehicle, begins the charging session and processes payment through the driver’s account without requiring the driver to open the app, scan a QR code or tap a credit card,” the company adds.",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:14Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月30日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：“Red E” Is Ready To Close The EV Gender Gap）\n依据：CleanTechnica，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_5d591a58198a",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly",
+      "title": "Why Dutch Geothermal Heat Is Growing So Slowly",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/30/why-dutch-geothermal-heat-is-growing-so-slowly/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 453,
+      "summary": "At Koppert Cress in the Netherlands, heat from 2.3 kilometers underground now enters the greenhouse heating system through an ordinary heat exchanger. The Aardwarmte Polanen network supplies water at temperatures reaching 89°C, hot enough to be useful without ",
+      "key_takeaway": "",
+      "full_text": "At Koppert Cress in the Netherlands, heat from 2.3 kilometers underground now enters the greenhouse heating system through an ordinary heat exchanger. The Aardwarmte Polanen network supplies water at temperatures reaching 89°C, hot enough to be useful without first running a power plant. Twenty-three businesses receive heat from the development, ... [continued] The post Why Dutch Geothermal Heat Is Growing So Slowly appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:14Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月30日发布的一条综合资讯内容。标题或摘要中出现的数字：2.3。本站暂未撰写该条的详细中文说明。（原文标题：Why Dutch Geothermal Heat Is Growing So Slowly）\n依据：CleanTechnica，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "CleanTechnica",
@@ -13968,6 +14136,118 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-30T13:40:04Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月30日发布的一条综合资讯内容。标题或摘要中出现的数字：51118354。本站暂未撰写该条的详细中文说明。（原文标题：The end of coding, and the beginning of doing）\n依据：Hacker News，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_0819fac89f6c",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy",
+      "title": "Is Kalshi stacked against the little guy?",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 9,
+      "word_count": 4123,
+      "summary": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
+      "key_takeaway": "",
+      "full_text": "Is Kalshi stacked against the little guy? Connie Loizos 10:49 AM PST · December 30, 2026 The messaging of prediction market Kalshi has been simple from the start. It’s a place to trade, not gamble, and unlike sportsbooks, it doesn’t ban winners.\n\nBut a new Wall Street Journal investigation, one that notes Kalshi is now worth more than the three largest publicly traded U.S. casino companies combined, complicates that narrative. Big trading firms on the platform can spot people who are good at winning parlays (long-shot bets that combine several predictions into one) and simply refuse to bet against them. Six of these firms told the Journal they do just that. Kalshi also gives some of its biggest traders super-fast college sports data for free, helping them get a jump on everyone else.\n\nMeanwhile, regular users mostly bet through Kalshi’s app or website, where they can’t see who’s on the other side, or whether that party has better data than they do. A lot of money is at stake. Parlays have produced more than 20% of the company’s wagering fee revenue this year, according to a third-party data provider, Predict Charts , and retail traders have lost at least $1.5 billion on them in the past year, the Journal reported.\n\nKalshi flatly rejects the idea that its biggest traders have a leg up. “There’s no structural advantage for any one counterparty,” spokeswoman Elisabeth Diana told the Journal. Anyone can be a market-maker, too, the company told the outlet.\n\nCongress is likely to take a closer look either way, especially with Democrats taking control in January and concern about prediction markets crossing party lines. Sen. Adam Schiff, who teamed up with Republican John Curtis on a bill to keep sports off these exchanges , has already argued that such contracts are simply sports bets.\n\nTechCrunch has reached out to Schiff’s office and to Kalshi.\n\nKalshi will have plenty of competition for lawmakers’ attention. Democrats have already said they aren’t finished with Nvidia, whose chips were allegedly smuggled into China. (Congress passed tighter export rules this month, but Democrats want more answers from both the company and the administration .)\n\nStill, Kalshi could rise up the list of priorities. It’s been winning customers by blanketing the United States in its logo, but all that advertising keeps the company top of mind for potential critics, too. And concern about gambling is growing. Since the Supreme Court opened the door to legal sports betting in 2018, 39 states and Washington, D.C., have embraced it. In those states, the rate of diagnosed gambling disorder rose from 3 to 4.8 per 100,000 patients between early 2018 and early 2026, an increase of about 61% , according to Epic Research, the research arm of health-records company Epic.\n\nOther researchers have tied legal online betting to a 22.8% jump in calls to the national problem gambling helpline , while work published this year by the New York Fed points to mounting financial strain, including an estimated 10-percentage-point jump in serious delinquencies among people who took up sports betting once it became legal.\n\nKalshi does have a powerful ally in the Commodity Futures Trading Commission (CFTC), an agency it courted from the outset . The CEO of its brokerage arm, Jeff Bandman, is a former senior CFTC official, and former commissioner Brian Quintenz joined its board in 2021. The CFTC says that it alone has authority over these markets and has sued 13 states.\n\nThat shield may not be bulletproof, however. Three federal appeals courts and Massachusetts’ highest court have ruled against prediction markets like Kalshi, finding (at least for now) that states can apply their gambling laws to sports bets on these platforms.\n\nWhile one appeals court has sided with Kalshi, Massachusetts has been especially tough terrain. Indeed, in a ruling made public this week, a Superior Court judge refused to throw out the state’s lawsuit, making way for it to argue eight claims, including that Kalshi offered unlicensed sports betting, misled consumers, and sidestepped safeguards meant to prevent gambling harm.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:15Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月30日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Is Kalshi stacked against the little guy?）\n依据：TechCrunch，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_0519e0faa7ba",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents",
+      "title": "Entrust acquires PlainID to build enterprise trust layer for AI agents",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/30/entrust-acquires-plainid-to-build-enterprise-trust-layer-for-ai-agents/",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 498,
+      "summary": "To address the growing number of artificial intelligence agents, Entrust Corp., a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd., an enterprise-scale authorization platform for policy-based access controls. AI agents",
+      "key_takeaway": "",
+      "full_text": "To address the growing number of artificial intelligence agents, Entrust Corp., a global leader in identity-centric security, Tuesday announced it has acquired PlainID Ltd., an enterprise-scale authorization platform for policy-based access controls. AI agents do more than their chatbot cousins in that they can take instructions, use tools and act across applications in order to […] The post Entrust acquires PlainID to build enterprise trust layer for AI agents appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:15Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月30日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Entrust acquires PlainID to build enterprise trust layer for AI agents）\n依据：SiliconANGLE，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_88041659ff8a",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 394,
+      "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetSca",
+      "key_takeaway": "",
+      "full_text": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned 9,337 Citrix NetScaler endpoints located in 69 countries for CVE-2026-19490 (CVSS score: 9.3), an authentication bypass vulnerability that was patched by",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:17Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月30日发布的一条网络安全内容。标题或摘要中出现的数字：24,、2026,、9,337。本站暂未撰写该条的详细中文说明。（原文标题：Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds）\n依据：The Hacker News，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_0b0c51291f08",
+      "pillar_id": "tech",
+      "canonical_url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "title": "RSS is the best social media network/platform/protocol",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html",
+      "published_at": "Wed, 30 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 10,
+      "word_count": 4826,
+      "summary": "Article URL: https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html Comments URL: https://news.ycombinator.com/item?id=51123718 Points: 57 # Comments: 19",
+      "key_takeaway": "",
+      "full_text": "I’m coming around to the idea that all social networks are bad. I think this is partly due to the sheer vastness of them. I don’t think human beings are really designed for a town square the size of the entire human race.\n\nI think a lot about things that reduce our humanity: ideas and inventions that start out as tools of liberation, but soon become our shackles. I think one of the earliest of these inventions might be the clock. Something that allowed us to know exactly what time of day it was. No more waiting around for things to happen! But soon this becomes a prison of rigidity, forcing us to be as productive as possible with the time we have.\n\nI’ve also heard this argument made about the automobile. As it became available to working-class people, suddenly we could go on trips, work further away from home, and see friends and family whenever we wanted. But it wasn’t long before this freedom became the expectation of spending two hours in traffic just to get to work. I see it every day at work, and it blows my mind how we’ve come to accept and put up with how mad this all is. For the past 70-or-so years, we’ve just built our world on the assumption that everyone is going to drive, doing away with walkable towns. The madness deepens when you hear certain conspiracy theorists proclaim that a return to any kind of walkable environment is a UN conspiracy.\n\nFurther to those, we also have the internet, internet phones, and social media. I loved the 56k days of the internet, where every day was an adventure, discovering new technologies and making friends. Before you know it, we’re dodging abuse and scams online, letting AI poison our culture, and becoming ever more connected to billionaire-controlled media, until we’ve siloed an interconnected world of humans into fiefdoms controlled by six mega-corporations. Worse still, a huge number of jobs now rely on you interacting with these very systems and companies. The inescapable noose tightens.\n\nLLMs might be the latest accelerant to this trend, but we’re still uncovering it all. It’s already clear to see how they seek to further remove humanity from wider society.\n\nI’m not playing the role of a Luddite here. There are countless inventions which have improved our lives in meaningful ways, but every now and then something comes along which changes the fundamental fabric of our lives together.\n\nAs a general rule of thumb, I have an optimistic view of the human race, but I think we see the best of ourselves when we’re at our most human. And I think the wealthy and powerful have a constant interest in stripping us of our humanity. I think that, all too often in the modern day, everything moves so fast, especially when it comes to culture and content. Apps on our phones allow us to make impulse purchases, place sports bets, or do any number of other things at a moment’s notice, without taking a beat to moderate ourselves. I think taking the time to slow down allows us to process the world around us better and engage with it on a deeper level.\n\nI particularly notice this when I’m cycling home from work. I feel so much more a part of the world around me, and my community, when I’m cycling through it. By contrast, I feel so closed off and isolated when driving a car. The convenience of it all has come at a deeper cost.\n\nTo me, RSS is the modern web at a more sensible pace. There have been times when I’ve overloaded on RSS feeds and had too much stuff thrown at me, but a little pruning of my feeds has allowed me to find a nice pace of content. I read most of my stuff on the dreaded mobile, but I feel it’s more about reading on the go than any kind of doomscrolling.\n\nI follow a mix of friends, smolweb™ bloggers, and tech and local news sites. It’s much nicer to take the time to read a considered piece of writing than some hot-take™ or showerthought™. Someone has actually thought about what they wanted to write, and in a day when everyone’s obsessing over the brain rot of short-form video, the more peaceful path of prose is just more pleasant and feels mentally healthier.\n\nAs much as I love the Fediverse, I still feel it can be a little too fast-moving. I’m not sure our human minds are capable of understanding a town square of millions of people. I feel we do best as a collection of smaller communities. Fedi solves many of corporate social media’s problems, but some issues are more inherent to the social media paradigm.\n\nI also feel that the fact it’s trivial to write a little program that generates RSS, whereas ActivityPub has so many more steps and features, means that you can realistically only self-host it by running a fairly sizeable piece of server software. When it came to hosting my own videos, I found it much easier to piece something together myself than to deal with the complexity of PeerTube.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-30T21:02:17Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月30日发布的一条综合资讯内容。标题或摘要中出现的数字：51123718。本站暂未撰写该条的详细中文说明。（原文标题：RSS is the best social media network/platform/protocol）\n依据：Hacker News，2026年12月30日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
