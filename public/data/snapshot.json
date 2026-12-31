@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T04:58:08Z",
+  "generated_at": "2026-12-31T13:53:44Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261231T045753Z",
+  "run_id": "run_20261231T135331Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,11 +32,11 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 355,
-      "tech": 157,
-      "non_tech": 198,
-      "summary_labeled": 280,
-      "fulltext_labeled": 42
+      "total": 360,
+      "tech": 159,
+      "non_tech": 201,
+      "summary_labeled": 282,
+      "fulltext_labeled": 45
     }
   },
   "weekly_observation": {
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-31T04:58:08Z",
+    "generated_at": "2026-12-31T13:53:44Z",
     "changes": [
       {
         "theme": "住房",
@@ -1624,6 +1624,15 @@
           "kind": "data_brief",
           "published_at": "2026-12-22",
           "content_form": "全文"
+        },
+        {
+          "id": "crs_892c222e99a7",
+          "title": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring",
+          "summary": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring December 29, 2026 (IN12772) Policymakers are concerned about the impacts of artificial intelligence (AI) on labor markets. Federal gove",
+          "pillar_id": "demographics",
+          "kind": "data_brief",
+          "published_at": "2026-12-29",
+          "content_form": "全文"
         }
       ],
       "indicators": [
@@ -2016,6 +2025,15 @@
           "kind": "data_brief",
           "published_at": "2026-12-23",
           "content_form": "全文"
+        },
+        {
+          "id": "crs_03980f6629d2",
+          "title": "Social Security Survivors Benefits",
+          "summary": "Social Security Survivors Benefits Updated December 29, 2026 (RS22294) Jump to Main Text of Report Contents Establishment of Survivors Benefits How Survivors Insurance Works Survivors Insurance Coverage Determining Survi",
+          "pillar_id": "demographics",
+          "kind": "data_brief",
+          "published_at": "2026-12-29",
+          "content_form": "全文"
         }
       ],
       "indicators": [],
@@ -2350,7 +2368,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-31T04:58:08Z",
+    "generated_at": "2026-12-31T13:53:44Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -4766,9 +4784,17 @@
             "published_at": "2026-12-22",
             "kind": "data_brief",
             "guide_brief_zh": "这是Congressional Research Service于2026年12月22日发布的一条就业与劳动内容。标题或摘要中出现的数字：22,、2026、10443。本站暂未撰写该条的详细中文说明。（原文标题：Introduction to U.S. Economy: Unemployment）"
+          },
+          {
+            "id": "crs_892c222e99a7",
+            "title": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring",
+            "content_form": "全文",
+            "published_at": "2026-12-29",
+            "kind": "data_brief",
+            "guide_brief_zh": "这是Congressional Research Service于2026年12月29日发布的一条就业与劳动内容。标题或摘要中出现的数字：2026、29,、12772。本站暂未撰写该条的详细中文说明。（原文标题：Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring）"
           }
         ],
-        "article_count": 7,
+        "article_count": 8,
         "timelines": [],
         "timeline_nodes": [],
         "charts": [
@@ -5887,9 +5913,17 @@
             "published_at": "2026-12-23",
             "kind": "data_brief",
             "guide_brief_zh": "这是Congressional Research Service于2026年12月23日发布的一条网络安全内容。标题或摘要中出现的数字：23,、2026、12360。本站暂未撰写该条的详细中文说明。（原文标题：Social Security Taxable Earnings Base: An Overview）"
+          },
+          {
+            "id": "crs_03980f6629d2",
+            "title": "Social Security Survivors Benefits",
+            "content_form": "全文",
+            "published_at": "2026-12-29",
+            "kind": "data_brief",
+            "guide_brief_zh": "这是Congressional Research Service于2026年12月29日发布的一条网络安全内容。标题或摘要中出现的数字：29,、2026、22294。本站暂未撰写该条的详细中文说明。（原文标题：Social Security Survivors Benefits）"
           }
         ],
-        "article_count": 5,
+        "article_count": 6,
         "timelines": [],
         "timeline_nodes": [],
         "charts": [
@@ -8245,6 +8279,96 @@
     }
   ],
   "articles": [
+    {
+      "id": "crs_03980f6629d2",
+      "pillar_id": "demographics",
+      "canonical_url": "https://www.everycrsreport.com/reports/RS22294.html",
+      "title": "Social Security Survivors Benefits",
+      "subtitle": "美国国会研究服务处 · RS22294",
+      "source_name": "Congressional Research Service",
+      "source_url": "https://www.everycrsreport.com/reports/RS22294.html",
+      "published_at": "2026-12-29",
+      "kind": "data_brief",
+      "trend_stage": "本地全文",
+      "read_minutes": 22,
+      "word_count": 20632,
+      "summary": "Social Security Survivors Benefits Updated December 29, 2026 (RS22294) Jump to Main Text of Report Contents Establishment of Survivors Benefits How Survivors Insurance Works Survivors Insurance Coverage Determining Survi",
+      "key_takeaway": "公开研究报告，正文已保存在本站，可直接阅读。",
+      "full_text": "Social Security Survivors Benefits\n\nUpdated December 29, 2026\n            (RS22294)\n\nJump to Main Text of Report\n\nContents\n\nEstablishment of Survivors Benefits\n\nHow Survivors Insurance Works\n\nSurvivors Insurance Coverage\n\nDetermining Survivors Benefits\n\nTypes of Survivors Benefits\n\nWidow's and Widower's Benefits\n\nMother's and Father's Benefits\n\nChild's Benefits\n\nParent's Benefits\n\nReductions to Survivors Benefits\n\nLump-Sum Death Benefits\n\nData on Survivor Beneficiaries and Benefits\n\nTables\n\nTable 1. Social Security Survivors Benefits\n\nTable 2. Survivor Beneficiaries and Benefits, November 2026\n\nSummary\n\nSocial Security is formally known as the Old-Age, Survivors, and Disability Insurance (OASDI) program. This report focuses on the Survivors Insurance component of Social Security. When a worker dies, his or her spouse, former spouse(s), and/or dependents may qualify for Social Security survivors benefits. This report describes how a worker becomes covered by Survivors Insurance and outlines the types and amounts of benefits available to survivors and eligibility for those benefits. This report also provides current data on the number of survivor beneficiaries and average monthly benefit amounts.\n\nThe Old-Age, Survivors, and Disability Insurance (OASDI) program, commonly known as Social Security, is administered by the Social Security Administration (SSA). The Survivors Insurance component of OASDI covers insured workers in case of death. When a worker insured by Social Security dies, his or her family may qualify for survivors benefits.\n\nAt the end of November 2026, there were approximately 5.8 million survivor beneficiaries, representing 8.1% of the total OASDI beneficiary population. Average monthly survivors benefits in November 2026 were $1,636.63. That month, 34.6% of survivor beneficiaries were children, and 94.4% of adult survivor beneficiaries were female (not including female children).1 Additional data on survivors benefits are provided in Table 2 at the conclusion of this report.\n\nEstablishment of Survivors Benefits\n\nThe Social Security Act of 1935 (P.L. 74-271), which created the Social Security program, did not include any provisions for monthly survivors benefits, but did include a lump-sum payment upon the death of a fully insured person over the age of 65. Monthly survivors benefits were established in the Social Security Act Amendments of 1939 (P.L. 76-379), including those for widows, parents, and children. When survivors benefits were established, they were offset by a reduction in the size of the lump-sum death payment (defined in the \"Lump-Sum Death Benefits\" section), although coverage expanded to both fully or currently insured workers, regardless of age. These changes were made to \"afford more adequate protection to the family as a unit\" than could be afforded by a single lump-sum payment that did not take into account family size or number of survivors.2\n\nHow Survivors Insurance Works\n\nSurvivors Insurance Coverage\n\nCoverage for survivors benefits is based on the deceased worker's insurance status. To become insured for survivors benefits, a worker must have a sufficient work history in covered employment (employment subject to Social Security payroll taxes). A worker can earn up to four Social Security credits each year based on his or her earnings in a covered job.3 The number of credits a worker needs to qualify for Survivors Insurance depends on how old the worker is when he or she dies.\n\nA worker is fully insured for benefits if he or she has earned at least one credit for each year after turning 21 and the earliest of the following: the year before he or she attains age 62, dying, or becoming disabled.4 A worker is permanently and fully insured if he or she has at least 40 credits (at least 10 years of covered work).5 In 2026, 88% of Americans over the age of 20 were fully insured.6 Spouses, former spouses, children, and parents of fully insured workers are eligible for survivors benefits as long as they meet the other requirements for those benefits.\n\nA deceased worker's children and the (former) spouse caring for those children could be eligible for survivors benefits even if the deceased worker was not fully insured―survivors benefits are available to these dependents if the deceased worker was currently insured at the time of death. The deceased worker is currently insured if he or she earned at least six credits during the three years prior to death.\n\nDetermining Survivors Benefits\n\nSurvivors benefits are determined by the same basic formula used to calculate Social Security retirement and disability benefits. Benefits are based on the deceased worker's average lifetime covered earnings, so survivors of higher earners tend to receive higher benefits than survivors of lower earners. However, the benefit formula is progressive, so survivors benefits replace a higher proportion of lower earners' wages than of higher earners' wages.\n\nWhen a person applies for survivors benefits, the deceased worker's basic benefit amount, called the primary insurance amount (PIA), is determined.7 Each qualifying survivor will receive a percentage of the worker's PIA, depending on the survivor's age and relationship to the deceased worker. Survivors benefits may be subject to reductions based on earnings and family size. If a survivor qualifies for benefits based on both his or her own work record and a spouse's record, the survivor receives the higher amount of the two. Survivors benefits, like all Social Security benefits, receive an annual cost-of-living adjustment.8 In most cases, survivors benefits are payable to eligible family members beginning with the deceased beneficiary's month of death, regardless of when the death occurred during the month.9\n\nTypes of Survivors Benefits\n\nTable 2, at the conclusion of this report, provides data on the various types of survivors benefits.\n\nWidow's and Widower's Benefits\n\nSurviving spouses of fully insured workers must meet an age requirement to be eligible for widow's or widower's benefits. Divorced surviving spouses may also be eligible if they were married to the deceased worker for at least 10 years. Surviving spouses receive 100% of the deceased worker's PIA if they begin to collect survivors benefits at their Social Security retirement age (or standard monthly benefit age).10 Widow(er)s may receive reduced widow(er)'s benefits if the benefit is claimed early. The earlier the benefit is claimed, the larger the reduction is. Reduced benefits range from 71.5% of the worker's PIA, if the widow(er) claims at the age of 60,11 to 100% of the worker's PIA, if the widow(er) claims at his or her retirement age.12 If the surviving spouse became disabled within seven years of the worker's death, then he or she may begin to receive reduced widow(er)'s benefits as early as 50 years old. Disabled widow(er)s receive 71.5% of the worker's PIA. Widow(er)'s benefits are not paid to spouses or former spouses who remarry before the age of 60 (or before age 50 if disabled).\n\nA worker's claiming age affects the widow(er)'s benefit. If a worker is receiving reduced benefits due to claiming benefits before the worker's retirement age, then the widow(er)'s benefit cannot exceed the worker's reduced benefit amount.13 For workers entitled to an increase in their benefit amount due to claiming benefits after his or her retirement age, their benefits are increased at death to take into account delayed claiming, thereby increasing the widow(er)'s benefit.14\n\nMother's and Father's Benefits\n\nIf they are not eligible for widow(er)'s benefits, unmarried surviving spouses of fully or currently insured workers may be entitled to mother's or father's benefits, sometimes called young widow(er)'s benefits.15 To qualify, the spouse must care for a child of the deceased worker who is either under the age of 16 or disabled. Divorced spouses may also qualify, regardless of the length of the marriage. Mother's and father's benefits are 75% of the worker's PIA and may be collected regardless of the age of the mother or father.\n\nChild's Benefits\n\nSurviving children of fully or currently insured workers may be entitled to child's benefits. Child's benefits are paid to unmarried surviving children who are under the age of 18, or under 19 if still in high school. They are also paid to the disabled children of insured workers, regardless of age, as long as the disability occurred before the age of 22. Biological and adoptive children are eligible for survivors benefits. Dependent grandchildren and stepchildren may also qualify for these benefits. Child's benefits are 75% of the worker's PIA.\n\nParent's Benefits\n\nThe surviving parents of fully insured workers are eligible for parent's benefits if they are over the age of 62 and were receiving at least one-half of their support from the deceased worker.16 Parent's benefits are 82.5% of the worker's PIA if one parent is entitled to benefits and 75% of the worker's PIA (for each parent) if two parents are entitled to benefits.\n\nTable 1 summarizes the eligibility age and other requirements for various categories of Social Security survivors benefits, as well as the basic benefit amount for each type of benefit before any adjustment.\n\nTable 1. Social Security Survivors Benefits\n\nBasis for Entitlement\n\nEligibility Age and Other Requirements\n\nBasic Benefit Amount Before Any Adjustments\n\nAged Widow(er) and Divorced Aged Widow(er)\n\nAge 60.\n\nA qualifying widow(er) must have been married to the deceased worker for at least nine monthsa and must be unmarried (unless the marriage occurred after attainment of age 60).\n\nThe divorced individual must have been married to the worker for at least 10 years before the divorce became final.\n\n100% of deceased worker's PIA.\n\nDisabled Widow(er) and Divorced Disabled Widow(er)b\n\nAge 50.\n\nA qualifying disabled widow(er) must have been married to the deceased worker for at least nine months and must be unmarried (unless the marriage occurred after attainment of age 50).\n\nThe divorced individual must have been married to the worker for at least 10 years before the divorce became final.\n\n71.5% of deceased worker's PIA.\n\nWidowed Mother and Fatherc\n\nSurviving spouse of any age who is caring for the deceased worker's child. The child must be under the age of 16 or disabled, and the child must be entitled to benefits.\n\nMust be unmarried.\n\nMust not be entitled to widow(er)'s benefits.\n\n75% of deceased worker's PIA.\n\nChildd\n\nUnder the age of 18, or under 19 if still in high school.\n\nDisabled children, at any age, if the disability occurred before the age of 22.\n\n75% of deceased worker's PIA.\n\nParent\n\nAge 62.\n\nReceive at least half of his or her support from the deceased worker.\n\n82.5% of deceased worker's PIA if one parent is entitled; 75% of deceased worker's PIA for each if two parents are entitled.\n\nSource: Social Security Act §202(d), (e), (f), (g), and (h).\n\na. Exceptions are provided in some cases such as accidental death or death in the line of duty.\n\nb. The qualifying disability must have occurred (1) before or within seven years of the worker's death, (2) within seven years of having been previously entitled to benefits on the worker's record as a widow(er) with a child in his or her care, or (3) within seven years of having been previously entitled to benefits as a disabled widow(er) that ended because the qualifying disability ended (whichever is later).\n\nc. In the case of a surviving divorced spouse, the child must be his or her natural or legally adopted child. The 10-year marriage requirement that applies to divorced spouses under other circumstances does not apply.\n\nd. Dependent grandchildren and stepchildren may also qualify for these benefits.\n\nReductions to Survivors Benefits\n\nA person may qualify for a survivors benefit as well as for a Social Security benefit based on his or her own work record (e.g., a retired-worker benefit). In such cases, the person in effect receives the higher of the worker benefit and the survivors benefit but not both. When the person's retired-worker benefit is lower than the survivors benefit, the person is referred to as dually entitled and receives the retired-worker benefit plus a reduced survivors benefit that is equal to the difference between the full survivors benefit and the retired-worker benefit (i.e., a 100% reduction). In essence, the person receives a total benefit amount equal to the higher survivors benefit.17 Conversely, when the person's retired-worker benefit is higher than the survivors benefit to which he or she would be entitled, the person receives only the retired-worker benefit (i.e., the survivors benefit is reduced to zero).\n\nWith certain exceptions, total survivors benefits paid to an insured worker's family are capped regardless of the number of family members who qualify for benefits. The maximum family benefit is 150% to 188% of the worker's PIA, depending on the amount of the PIA.18 If the total survivors benefits payable to a worker's family exceed this maximum, each person's benefit will be reduced proportionately. Divorced widow(er) benefits do not count toward the maximum.\n\nSurvivors benefits may also be reduced for beneficiaries who are working and younger than the Social Security retirement age. Survivor beneficiaries younger than the retirement age are subject to a retirement earnings test, wherein their benefits are reduced if their earnings exceed certain limits. This reduction would not affect other family members' benefits.19\n\nLump-Sum Death Benefits\n\nIn addition to monthly survivors benefits, a deceased worker's family may be eligible to receive a one-time death benefit of $255.20 Only one lump-sum death benefit is payable to the family of an insured worker. The lump-sum death benefit is paid to the insured worker's surviving spouse, regardless of age, as long as the spouse meets certain requirements.21 If no eligible widow or widower exists, then the death benefit is paid in equal shares to any children who qualify for child's benefits based on the deceased worker's record. If a worker leaves no eligible spouse or child, then the lump-sum death benefit will not be paid.\n\nData on Survivor Beneficiaries and Benefits\n\nTable 2 presents the number of Social Security survivor beneficiaries and average monthly benefits as of November 2026.\n\nTable 2. Survivor Beneficiaries and Benefits, November 2026\n\nType of Benefit\n\nTotal Beneficiaries\n\nAverage Monthly Benefit ($)\n\nAll Old-Age, Survivors, and Disability Insurance (OASDI)\n\n71,833,716\n\n$1,946.96\n\nAll Survivors\n\n5,785,729\n\n1,636.63\n\nNondisabled widow(er)s\n\n3,500,644\n\n1,936.67\n\nDisabled widow(er)s\n\n184,042\n\n986.4\n\nWidowed mothers and fathers\n\n95,815\n\n1,389.97\n\nChildren of deceased workers\n\n2,004,510\n\n1,184.09\n\nParents of deceased workers\n\n718\n\n1,764.64\n\nSource: Social Security Administration, \"Number of Social Security Recipients at the End of Nov 2026,\" https://www.ssa.gov/OACT/ProgData/icp.html.\n\nFootnotes\n\n1.\n\n Social Security Administration (SSA), \"Number of Social Security Recipients at the End of Nov 2026,\" at https://www.ssa.gov/OACT/ProgData/icp.html.\n\n2.\n\n U.S. Congress, House Ways and Means, Social Security Act Amendments of 1939, report to accompany H.R. 6635, 76th Cong., 1st sess., June 2, 1939, H.Rept. 76-728 (GPO, 1939), p. 7, https://www.govinfo.gov/app/details/SERIALSET-10298_00_00-229-0728-0000/.\n\n3.\n\n A Social Security credit is also called quarter of coverage (QC). In 2027, one credit is earned for every $1,970 earned in covered employment, up to a maximum of four credits for covered earnings of $7,880 or more. This amount generally increases each year to account for wage growth.\n\n4.\n\n  Workers do not have to earn credits in every calendar year covered by the elapsed period. Workers can earn credits and count them in any year, subject to the limit of four credits per calendar year.\n\n5.\n\n A worker who has earned the maximum 40 credits is permanently and fully insured, and will not lose fully insured status when he or she stops working under covered employment.\n\n6.\n\n SSA, \"Population in the Social Security Area,\" https://www.ssa.gov/oact/STATS/table4c5.html.\n\n7.\n\n For additional information on the calculation of the PIA and Social Security benefits, see CRS Report R43542, How Social Security Benefits Are Computed: In Brief.\n\n8.\n\n For additional information on the Social Security cost-of-living adjustment, see CRS Report 94-803, Social Security: Cost-of-Living Adjustments.\n\n9.\n\n Different from survivors benefits, workers' benefits are paid through the month before the month in which a beneficiary dies (42 U.S.C. §402). Thus, no workers' benefits are paid for the month of death. This rule has been law since 1939.\n\n10.\n\n The term retirement age is used in statute. See Social Security Act, §216(l)(1) (42 U.S.C. §416(l)(1)). Historically, the age at which an individual becomes eligible for the full (or unreduced) monthly benefit has been referred to as the \"full retirement age\" or \"normal retirement age.\" Among other things, the Claiming Age Clarity Act (P.L. 119-144) requires SSA to replace these terms with \"standard monthly benefit age\" in all of its rules, regulations, guidance, and other materials no later than 12 months after enactment of this act. For more information, see CRS Insight IN12630, Claiming Age Clarity Act: Background for Congress. The Social Security retirement age depends on the year of a worker's birth and gradually increased from age 65 to 67. The retirement age for widow(er)s is increasing from 65 to 67, but the increase affects the adjustment schedule of survivors with a two-birth-year delay. For example, the retirement age for retired workers who were born in 1960 or later is 67, while the retirement age of 67 is for widow(er)s born in 1962 or later.\n\n11.\n\n Survivors benefits are reduced for each month of entitlement before the Social Security retirement age by a fraction derived by dividing 28.5% (the maximum reduction) by the number of possible months of early retirement, which is the number of months between age 60 and the person's retirement age. For example, a person whose retirement age is 67 could claim benefits at age 60 and potentially receive benefits for up to 84 months before age 67. The reduction for each month before age 67 is therefore 28.5% ÷ 84 = 0.339%. As a result of this methodology, the fractions involved in reducing the widow(er)'s benefit for entitlement before the Social Security retirement age vary depending on the date of birth and the retirement age associated with that birthdate.\n\n12.\n\n In contrast, the earliest age a retired worker can claim Social Security benefits is 62.\n\n13.\n\n Social Security Act, §202(e)(2)(D) and (f)(2)(D) (42 U.S.C. §402(e)(2)(D) and (f)(2)(D)). For more information, see CRS In Focus IF12091, Social Security: The Widow(er)'s Limit Provision.\n\n14.\n\n Social Security Act, §202(e)(2)(C) and (f)(2)(C) (42 U.S.C. §402(e)(2)(C) and (f)(2)(C)). For more information, see CRS In Focus IF12091, Social Security: The Widow(er)'s Limit Provision.\n\n15.\n\n Surviving spouses may not be eligible for widow's or widower's benefits for reasons such as age or length of marriage before divorce.\n\n16.\n\n Evidence of support must be provided to SSA within two years of the death of the insured person, even if the parent has not yet reached the qualifying age of 62.\n\n17.\n\n For more information, see CRS In Focus IF10738, Social Security Dual Entitlement.\n\n18.\n\n For additional information on the maximum family benefit, see CRS Report R42035, Social Security Primer.\n\n19.\n\n For additional information on the retirement earnings test, see CRS In Focus IF12014, Social Security Retirement Earnings Test Overview.\n\n20.\n\n The death benefit is equal to the smaller of three times the worker's Primary Insurance Amount (PIA), or $255. The death benefit is effectively $255 because the minimum PIA for a fully insured worker is currently greater than $255. For additional information on the lump-sum death benefit, see CRS Report R43637, Social Security: The Lump-Sum Death Benefit.\n\n21.\n\n To qualify, a spouse must be living with the worker at the time of death or must be eligible to receive certain Social Security benefits based on the worker's record in the month of death. The rules regarding when a couple is considered to have been living together are provided in 20 C.F.R. §404.347 and generally require the couple to have been living in the same residence unless separated due to a temporary absence, military service, or one person being confined to a nursing home or other medical facility.",
+      "cover_style": "demographics",
+      "origin_pkg": "crs-local-read",
+      "fetched_at": "2026-12-31T13:53:37Z",
+      "guide_zh": "讲什么：这是Congressional Research Service于2026年12月29日发布的一条网络安全内容。标题或摘要中出现的数字：29,、2026、22294。本站暂未撰写该条的详细中文说明。（原文标题：Social Security Survivors Benefits）\n依据：Congressional Research Service，2026年12月29日。正文保存在本站，可直接阅读；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "全文",
+      "tags": [
+        "社会研究",
+        "免费长文",
+        "本地阅读",
+        "全文",
+        "RS22294"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "crs_892c222e99a7",
+      "pillar_id": "demographics",
+      "canonical_url": "https://www.everycrsreport.com/reports/IN12772.html",
+      "title": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring",
+      "subtitle": "美国国会研究服务处 · IN12772",
+      "source_name": "Congressional Research Service",
+      "source_url": "https://www.everycrsreport.com/reports/IN12772.html",
+      "published_at": "2026-12-29",
+      "kind": "data_brief",
+      "trend_stage": "本地全文",
+      "read_minutes": 8,
+      "word_count": 7415,
+      "summary": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring December 29, 2026 (IN12772) Policymakers are concerned about the impacts of artificial intelligence (AI) on labor markets. Federal gove",
+      "key_takeaway": "公开研究报告，正文已保存在本站，可直接阅读。",
+      "full_text": "Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring\n\nDecember 29, 2026\n            (IN12772)\n\nPolicymakers are concerned about the impacts of artificial intelligence (AI) on labor markets. Federal government surveys have begun measuring these impacts. In 2025, some business leaders said AI would cause widespread job losses. At the end of 2026, there is no evidence of widespread layoffs, but there has been evidence of reduced hiring.\n\nNo Evidence—Yet—of Widespread Layoffs\n\nDespite some high profile AI-attributed layoffs, the overall layoff and discharge rate for the United States (as shown in Figure 1) is not unusually high; it has held steady between 0.9% and 1.2% since early 2021. In California, home of tech sector employers that have announced AI-linked layoffs, as of November 2026, there has been no observed increase in the number of unemployment insurance claims from people working in occupations that researchers consider at risk of layoffs due to AI.\n\nFigure 1. Hires, Total Separations, and Layoffs and Discharges Rates\n\nSource: CRS presentation of Bureau of Labor Statistics, Job Openings and Labor Turnover Survey from https://www.bls.gov/charts/job-openings-and-labor-turnover/hire-seps-rates.htm.\n\nNotes: Data are omitted from the March 2020-June 2020 period because of the unusual labor market conditions during the COVID-19 pandemic, which overwhelm the variation shown. All estimates shown are rates: hires rates are the number of hires in each period divided by employment in that period; total separations rates are the number of total separations divided by employment; and layoff and discharge rates are the number of people laid off or discharged (involuntarily separated from employers), divided by employment. Layoffs and discharges are included in Total separations.\n\nEvidence on the Role of AI Adoption in Lower Hiring Rates\n\nFigure 1 also shows hires rates and total separations rates (separations include layoffs and discharges, quits, etc.). Before 2025, hires rates were generally higher than total separations rates. However, in 2025 and 2026, hires rates have generally been equal to or lower than separations rates.\n\nWhile overall unemployment rates remain at historically low levels, since early 2023, an increasing percentage of unemployed people have been unemployed for 27 weeks or more. This indicates unemployed people have increasing difficulty finding jobs.\n\nEvidence linking AI to reduced hiring in certain parts of the labor market comes from many analyses based on various data sources:\n\nAhn and Carollo use Bureau of Labor Statistics (BLS) survey data through June 2026. They find unemployed workers who most recently worked in occupations considered most at risk of AI-related displacement (e.g., software developers, billing clerks, writers) have had a decline in job finding rates, compared with other workers, since the end of 2022 (when ChatGPT was released).\n\nCline and Kaymak use similar data to Ahn and Carollo (through April 2026) but different methods. They also find a decline in job finding rates for unemployed workers who most recently worked in occupations considered most at risk of AI-related displacement, compared with other workers. This disparity between groups of workers is larger for workers aged 23-30.\n\nComputer programming is a major use of AI thus far. Crane and Soto use BLS data through January 2026 to compare employment trends for coding-intensive occupations (e.g., computer programmers, software developers, network administrators) with other occupations. They find coding-intensive employment has grown more slowly since the introduction of ChatGPT.\n\nMei (link requires paid subscription to Goldman Sachs Research) uses BLS displaced worker survey data through 2025 and finds workers displaced from AI-exposed occupations in AI-adopting industries in 2025 were taking longer to find new jobs than other displaced workers.\n\nRaymond and Dillon use Microsoft company data from January 2021 through June 2025 on when individual companies adopted CoPilot for GitHub Enterprise (starting in January 2023) linked with resume data on their employees. They find adoption of this AI coding assistance technology is associated with declines in companies' hiring for junior software engineering roles, without similar declines in hiring for other technical junior roles (e.g., junior infrastructure engineers) or increases in layoffs.\n\nEvidence on the Role of AI Adoption in Labor Market Difficulties for Recent College Graduates\n\nBecause AI mimics work in commonly encountered tasks that were previously assigned to entry-level workers, its adoption may hurt the labor market prospects of entry-level workers in roles involving cognitive tasks. Among college graduates aged 22-27, overall unemployment rates have been increasing since mid-2022. Evidence linking AI to reduced hiring for recent college graduates in certain fields is accumulating from many analyses based on various data sources:\n\nBrynjolfsson, Chandar, and Chen use payroll processing data through June 2026. They find that since November 2022, there has been a slowdown in hiring of workers aged 22-25 in jobs where researchers believe AI tends to automate human tasks (e.g., software development and customer support). Employment of workers aged 22-25 has fallen about 11% in these jobs while rising about 10% in other jobs.\n\nOrr, Tucker, and Warren use Census Bureau-linked transcript data from 27 large university systems and administrative earnings data on jobs covered by Unemployment Insurance (UI) from 48 states from 2016 through the third quarter of 2025. They find that after 2022, students who majored in degree fields closely related to software development saw their likelihood of initial employment decline by five percentage points, while their initial earnings declined by 13%. Students with these majors were more likely to be employed in lower-wage sectors, such as restaurants and retail.\n\nDodini, Smith, and Xu use data from all students at Texas public universities linked with Texas administrative earnings data on UI-covered jobs through June 2025. They find graduates in fields considered by researchers to have greater exposure to AI automation (e.g., computer science, computer engineering, and language studies) experienced lower first-year earnings after 2022, compared with graduates in earlier years, driven equally by reduced employment rates and lower wages for those who were employed.\n\nTucker uses Census Bureau-linked administrative earnings data on UI-covered jobs from all states through June 2025 and worker characteristic data. Tucker finds \"an immediate, sizable, and persistent decrease in the level of early career (22-24 year old) hires following introduction of ChatGPT\" within industries (e.g. information) and locations most exposed to AI, relative to previous hiring in the same industries and locations.\n\nHosseini and Lichtinger use data on workers' résumés and companies' job postings through March 2025 from LinkedIn. They find that after companies post jobs in roles integrating AI into workflows, these companies' hiring for junior roles (or of people who graduated from college within the previous three years) declined within occupations most exposed to AI, while employment trends in more senior roles (or of people who graduated from college less recently) are largely unchanged.",
+      "cover_style": "demographics",
+      "origin_pkg": "crs-local-read",
+      "fetched_at": "2026-12-31T13:53:37Z",
+      "guide_zh": "讲什么：这是Congressional Research Service于2026年12月29日发布的一条就业与劳动内容。标题或摘要中出现的数字：2026、29,、12772。本站暂未撰写该条的详细中文说明。（原文标题：Impacts of AI on Labor Markets As of 2026: Not Widespread Layoffs but Reduced Hiring）\n依据：Congressional Research Service，2026年12月29日。正文保存在本站，可直接阅读；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "全文",
+      "tags": [
+        "社会研究",
+        "免费长文",
+        "本地阅读",
+        "全文",
+        "IN12772"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "crs_5df6e1a32cac",
+      "pillar_id": "demographics",
+      "canonical_url": "https://www.everycrsreport.com/reports/IF13383.html",
+      "title": "Introduction to the Equal Employment Opportunity Commission (EEOC)",
+      "subtitle": "美国国会研究服务处 · IF13383",
+      "source_name": "Congressional Research Service",
+      "source_url": "https://www.everycrsreport.com/reports/IF13383.html",
+      "published_at": "2026-12-29",
+      "kind": "data_brief",
+      "trend_stage": "本地全文",
+      "read_minutes": 13,
+      "word_count": 11726,
+      "summary": "Introduction to the Equal Employment Opportunity Commission (EEOC) December 29, 2026 (IF13383) Congress created the Equal Employment Opportunity Commission (EEOC) to enforce the federal employment discrimination laws. Th",
+      "key_takeaway": "公开研究报告，正文已保存在本站，可直接阅读。",
+      "full_text": "Introduction to the Equal Employment Opportunity Commission (EEOC)\n\nDecember 29, 2026\n            (IF13383)\n\nCongress created the Equal Employment Opportunity Commission (EEOC) to enforce the federal employment discrimination laws. The EEOC interprets federal law; receives, investigates, litigates, and resolves complaints; collects data; and provides technical assistance to employers and employees.\n\nStructure\n\nCreated by Title VII of the Civil Rights Act of 1964 (Title VII), the EEOC is led by five commissioners nominated by the President and confirmed by the Senate for staggered five-year terms. The President designates a Chair and Vice Chair from the commissioners, and no more than three commissioners may be from the same political party. The commissioners govern by majority vote. Three members constitute a quorum.\n\nBeyond its Washington, DC, headquarters, the EEOC operates out of fifteen district offices and dozens of field, area, and local offices. The commissioners have delegated authority to these offices to investigate and resolve complaints—which the EEOC calls \"charges\"—at the administrative level.\n\nA General Counsel, nominated by the President and confirmed by the Senate for a four-year term, leads the EEOC's litigation practice. Title VII provides that the General Counsel supervises litigation by the EEOC and \"shall have such other duties as the Commission may prescribe.\" Legal divisions in the district, field, area, and local offices report to the General Counsel.\n\nDuties and Powers\n\nThe EEOC implements the following federal equal employment opportunity (EEO) laws (in the order listed in its strategic plan):\n\nTitle VII (as amended by, among other things, the Pregnancy Discrimination Act), which prohibits discrimination based on race, color, national origin, sex (including pregnancy, childbirth, and related medical conditions), and religion;\n\nthe Age Discrimination in Employment Act of 1967 (ADEA), which prohibits age discrimination against workers aged 40 and older;\n\nthe Equal Pay Act of 1963 (EPA), which requires employers to offer men and women equal pay \"for equal work\" at the same \"establishment\";\n\nTitles I and V of the Americans with Disabilities Act of 1990 (ADA) and Section 501 of the Rehabilitation Act of 1973, which prohibit disability discrimination, require reasonable accommodations absent undue hardship, and limit medical inquiries by employers;\n\nthe Government Employee Rights Act of 1991 (GERA), which extends federal employment discrimination protections to certain previously exempt state and local government employees;\n\nTitle II of the Genetic Information Nondiscrimination Act of 2008 (GINA), which prohibits discrimination based on, and limits inquiries into, employees' and applicants' genetic information; and\n\nthe Pregnant Workers Fairness Act (PWFA), which requires employers to reasonably accommodate employees' \"known limitations related to ... pregnancy, childbirth, or related medical conditions\" absent undue hardship. (On November 20, 2026, the Fifth Circuit ruled that the PWFA was unconstitutionally enacted and permanently enjoined its enforcement against Texas.)\n\nTitle VII authorizes the EEOC to issue procedural, but not substantive (i.e., interpretive), regulations implementing the statute in nonfederal employment. Other laws, such as the ADEA, ADA, and Title VII as applied to the executive branch, authorize the EEOC to issue substantive regulations. While the EEOC issues substantive guidance on all of the laws it enforces, courts may give that guidance less weight when Congress has not delegated interpretive authority to the agency.\n\nThe EEOC does other work to interpret the law and educate the public. At its discretion, the EEOC issues \"opinion letters\" addressing specific questions or factual scenarios. These letters represent the EEOC's \"official position.\" In some cases, reliance on an EEOC opinion letter can be a defense to liability. The EEOC also conducts outreach, including technical assistance workshops and training.\n\nCongress authorized the EEOC to collect EEO data as the EEOC decides is \"appropriate.\" Historically, the EEOC required certain covered entities to report annual data about the race and sex of their workers, applicants, or members (depending on the type of reporting entity), though that has recently changed, as discussed below. The EEOC has not historically required reporting on every protected trait. It has not collected annual data on religion or disability, for example. The EEOC publishes data on workforce demographics and employment discrimination charges and enforcement.\n\nEnforcement Against Nonfederal Employers\n\nThe EEOC's administrative process gives charging parties, employers, and the agency the chance to resolve claims without litigation. A person alleging discrimination against a nonfederal employer (or other covered entity, such as a labor union) must first file a charge with the EEOC or a state or local fair employment practice agency (FEPA) (discussed below). In cases handled by the EEOC, it investigates to determine whether \"reasonable cause\" exists to believe that the employer has violated the law. If so, the EEOC may engage in \"conciliation\" or use other \"informal methods\" to bring the employer into compliance. If conciliation fails, the EEOC may itself file suit, but it does not have to. (GERA cases follow a different administrative process.)\n\nIf the EEOC finds no reasonable cause or declines to sue, it informs the charging party in a \"notice of right to sue.\" The charging party may then go to court. A charging party may also request a right-to-sue notice if the EEOC has not resolved their charge within 180 days. (ADEA and EPA cases work differently, and parties may bring these cases in court without receiving a right-to-sue notice.)\n\nEEOC commissioners may file charges themselves or initiate \"directed investigations.\" The EEOC may also intervene in private litigation upon certifying that a matter is of \"general public importance.\"\n\nEnforcement Against the Federal Government\n\nThough the EEOC may act as investigator, mediator, litigator, or all three in the private sector, in cases against the federal government, its primary roles are regulator and adjudicator. Federal employees first file discrimination complaints with their agencies, not the EEOC, and agencies investigate and resolve those complaints. Through its Office of Federal Sector, the EEOC decides appeals from agency decisions.\n\nCongress directed the EEOC to annually review and approve federal agency EEO plans and to semiannually publish progress reports on agency EEO programs. The EEOC publishes requirements for federal EEO programs in regulations and management directives. Congress instructed federal agencies to report information on discrimination charges against them to the EEOC and authorized the agency to refer such matters to the Office of Special Counsel. The EEOC also publishes data on charges against federal agencies.\n\nRelationship to Other Government Agencies\n\nThe EEOC shares authority with other government agencies. In many cases, potential litigants must first file with a FEPA, or they may choose between a FEPA and the EEOC. The EEOC pays FEPAs for work on charges and cooperates with them on \"projects of mutual interest.\" In its 2026-2030 Strategic Plan, EEOC reported maintaining annual work-sharing agreements with \"80 or more\" FEPAs. It also engages with \"over 60\" Tribal Employment Rights Offices on \"outreach and education.\"\n\nThe EEOC also shares enforcement authority with the U.S. Department of Justice (DOJ) regarding Title VII, PWFA, ADA, and GINA charges against state and local governments. The EEOC can resolve such charges administratively, but only DOJ can bring employment discrimination lawsuits on behalf of the federal government against state or local governments.\n\nSome claims against the federal government could be appealed to the EEOC or to the Merit Systems Protection Board. In such cases, employees may choose which agency's process to invoke.\n\nDevelopments Since 2025\n\nThe second Trump Administration has seen several significant developments at the EEOC. Shortly after taking office, President Trump fired two of the three Democratic commissioners, the first time a President has removed a sitting commissioner before the expiration of her term. One of the fired commissioners sued, arguing that EEOC commissioners could be removed only for cause. She dropped the case after the Supreme Court ruled in 2026 that the President generally may fire the heads of independent agencies at will.\n\nThe EEOC commissioners have reasserted their authority over individual cases. Beginning in 1996, the agency's national and strategic enforcement plans broadly authorized the General Counsel and regional attorneys to decide what matters to litigate, requiring commissioner input in limited cases. In 2026, the EEOC adopted a resolution returning much of that authority to the commissioners. The commissioners now generally decide when to litigate, and independent decisions by the General Counsel are the exception, not the rule.\n\nAlso in 2026, the EEOC rescinded its 2024-2028 Strategic Enforcement Plan and replaced it with a 2025-2029 National Enforcement Plan setting forth a different vision of the EEOC's role and priorities. The 2025-2029 plan, for example, newly declares that one of the EEOC's \"Global Principles\" is to \"advance the Administration's policy objectives and comply with relevant Executive Orders,\" including the Administration's policy to end disparate impact enforcement. Along with new enforcement priorities, a new section, \"Chair Priorities,\" targets \"DEI-related race and sex discrimination,\" \"anti-American national origin discrimination,\" \"women's rights to single-sex spaces at work and workers' rights to express the binary nature of sex,\" and \"religious liberty rights.\" The EEOC emphasized these priorities in its FY2027 budget justification, and they align with several of President Trump's executive orders.\n\nIn line with the new plan, the EEOC in 2025 informed FEPAs that it would not pay for work on charges related to gender identity and disparate impact discrimination. Related to its push to limit disparate impact liability, the EEOC in 2026 adopted a new management directive dropping requirements for federal agencies to analyze barriers that \"may operate to exclude certain groups.\" It also eliminated federal workforce data collection on race, national origin, and sex, stating concerns that the data collection itself was \"arbitrary\" and could \"perpetuate ... stereotypes.\" The EEOC rescinded most of the annual demographic data collection requirements that apply to the private sector, which had been in place, in various forms, since 1966. The EEOC contends that the data collection has \"limited enforcement value\" and \"violates the Constitution\" by \"pressur[ing] filers to make race- and sex-conscious employment decisions.\" Other datasets about American workforce demographics are available, though the EEOC data are uniquely identifiable to specific employers over time.\n\nIn 2026, the EEOC also substantially revised the federal employee claims process. Among other things, the EEOC changed the rules for pre-complaint processing; limited the use of administrative judges and administrative hearings; eliminated administrative class actions; and revised the standards governing attorney fees and costs.\n\nThe EEOC has also rescinded several guidance documents, including guidance dating to the 1970s and 1980s on employer affirmative action policies; 2012 guidance on the use of arrest and conviction records in employment decisions; and 2024 guidance on workplace harassment.",
+      "cover_style": "demographics",
+      "origin_pkg": "crs-local-read",
+      "fetched_at": "2026-12-31T13:53:37Z",
+      "guide_zh": "讲什么：这是Congressional Research Service于2026年12月29日发布的一条综合资讯内容。标题或摘要中出现的数字：29,、2026、13383。本站暂未撰写该条的详细中文说明。（原文标题：Introduction to the Equal Employment Opportunity Commission (EEOC)）\n依据：Congressional Research Service，2026年12月29日。正文保存在本站，可直接阅读；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "全文",
+      "tags": [
+        "社会研究",
+        "免费长文",
+        "本地阅读",
+        "全文",
+        "IF13383"
+      ],
+      "metrics": []
+    },
     {
       "id": "crs_3955d3051127",
       "pillar_id": "demographics",
@@ -15340,6 +15464,62 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-31T04:57:56Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月31日发布的一条人工智能内容。标题或摘要中出现的数字：51128612。本站暂未撰写该条的详细中文说明。（原文标题：Request Your Claude Data）\n依据：Hacker News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c925fe82a2ab",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "title": "GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 387,
+      "summary": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat a",
+      "key_takeaway": "",
+      "full_text": "GitHub on Wednesday disclosed that it took immediate action to address a potential security issue that could have allowed a threat actor to compromise some Actions workflows. \"Last night we became aware of a potential security issue that could allow a threat actor to compromise certain Actions workflows,\" Vladimir Fedorov, GitHub's Chief Technology Officer, said in an X post. \"We took",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T13:53:34Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月31日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：GitHub Rushes to Fix Flaw That Could Compromise CI/CD Workflows, Temporarily Disrupting Actions）\n依据：The Hacker News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_1808b015ce3e",
+      "pillar_id": "tech",
+      "canonical_url": "https://news.ycombinator.com/item?id=51131916",
+      "title": "4chan has now banned real pornography site-wide",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://news.ycombinator.com/item?id=51131916",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 620,
+      "summary": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiabl",
+      "key_takeaway": "",
+      "full_text": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images, i.e., hentai and western-style illustrations are unaffected. You can still post 2D content on the appropriate NSFW boards. We will be removing all \"real\" sexually explicit content from the site. You can help by reporting such content. Comments URL: https://news.ycombinator.com/item?id=51131916 Points: 24 # Comments: 6",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T13:53:34Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月31日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：4chan has now banned real pornography site-wide）\n依据：Hacker News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
