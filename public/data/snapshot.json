@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T13:53:44Z",
+  "generated_at": "2026-12-31T21:12:06Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261231T135331Z",
+  "run_id": "run_20261231T211145Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 360,
-      "tech": 159,
-      "non_tech": 201,
-      "summary_labeled": 282,
+      "total": 369,
+      "tech": 163,
+      "non_tech": 206,
+      "summary_labeled": 291,
       "fulltext_labeled": 45
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-31T13:53:44Z",
+    "generated_at": "2026-12-31T21:12:06Z",
     "changes": [
       {
         "theme": "住房",
@@ -2368,7 +2368,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-31T13:53:44Z",
+    "generated_at": "2026-12-31T21:12:06Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -2514,11 +2514,11 @@
       {
         "id": "hy_oas",
         "label": "高收益债利差 (OAS)",
-        "value_text": "3.51%",
-        "value_num": 3.51,
+        "value_text": "3.56%",
+        "value_num": 3.56,
         "unit": "%",
-        "delta_text": "FRED 实时 CSV (2026-12-29)",
-        "as_of": "2026-12-29",
+        "delta_text": "FRED 实时 CSV (2026-12-30)",
+        "as_of": "2026-12-30",
         "status": "verified",
         "category": "credit",
         "pillar_id": "finance",
@@ -2541,7 +2541,7 @@
           3.74,
           3.91
         ],
-        "spark_note_zh": "序列末点 3.91，当前值 3.51%（2026-12-29）"
+        "spark_note_zh": "序列末点 3.91，当前值 3.56%（2026-12-30）"
       },
       {
         "id": "net_interest",
@@ -2692,9 +2692,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.51%",
-                "delta_text": "FRED 实时 CSV (2026-12-29)",
-                "as_of": "2026-12-29",
+                "value_text": "3.56%",
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "as_of": "2026-12-30",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ]
@@ -2799,9 +2799,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.51%",
-                "delta_text": "FRED 实时 CSV (2026-12-29)",
-                "as_of": "2026-12-29",
+                "value_text": "3.56%",
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "as_of": "2026-12-30",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -3420,14 +3420,14 @@
             ],
             "history_change": 0.63,
             "current": {
-              "value": 3.51,
-              "value_text": "3.51%",
-              "as_of": "2026-12-29",
+              "value": 3.56,
+              "value_text": "3.56%",
+              "as_of": "2026-12-30",
               "source_name": "FRED BAMLH0A0HYM2",
               "mismatch": true
             },
-            "delta_text": "FRED 实时 CSV (2026-12-29)",
-            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.51%（2026-12-29，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-29)。"
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.56%（2026-12-30，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-30)。"
           },
           {
             "id": "vix_history",
@@ -3781,7 +3781,7 @@
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
               "利率政策：联邦基金利率区间 4.00%–4.25%（2026-12-09，备注「12/09 一致加息 25bp (12-0)」）；Kalshi 对 1 月 27 日加息 25bp 的定价 79%（2026-12-17，备注「维持 21% | 隐含利率 4.32%」）；2027 年点阵图中位数 4.6%（备注「暗示明年再加两次息」）。",
-              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.51%（2026-12-29）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
+              "国债：2Y 4.69%（较 12/10 的 4.78% 回落），10Y 4.84%（10Y-2Y 利差 +15bp），30Y 5.24%（较 12/10 的 5.30% 微降），日期均为 2026-12-15。信用：HY OAS 当前值 3.56%（2026-12-30）。股指：标普 500 6,984.58，当日 -1.15% (-81.59)（2026-12-14）。"
             ]
           },
           {
@@ -3923,11 +3923,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.51%",
-            "value_num": 3.51,
+            "value_text": "3.56%",
+            "value_num": 3.56,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-29)",
-            "as_of": "2026-12-29",
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "as_of": "2026-12-30",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4350,9 +4350,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.51%",
-            "delta_text": "FRED 实时 CSV (2026-12-29)",
-            "as_of": "2026-12-29",
+            "value_text": "3.56%",
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "as_of": "2026-12-30",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -4445,9 +4445,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.51%",
-                "delta_text": "FRED 实时 CSV (2026-12-29)",
-                "as_of": "2026-12-29",
+                "value_text": "3.56%",
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "as_of": "2026-12-30",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               }
             ],
@@ -4564,7 +4564,7 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "信用与波动：HY OAS 当前值 3.51%（2026-12-29），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
+              "信用与波动：HY OAS 当前值 3.56%（2026-12-30），存储历史序列 [3.28, 3.41, 3.56, 3.74, 3.91]；VIX 24.61（2026-12-14），备注「+5.85% (12/17 盘中 ~23.6)」，存储序列 [17.8, 19.2, 21.4, 23.1, 24.6]。",
               "利率：联邦基金 4.00%–4.25%；2Y 美债 4.69%（较 12/10 的 4.78% 回落）。股指：标普 500 6,984.58（-1.15% (-81.59)）、纳指 23,308.75（-1.18% (-279.21)）、道指 48,499.55（-1.01% (-494.33)），日期 2026-12-14。"
             ]
           },
@@ -4572,7 +4572,7 @@
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
               "失业率在专题记载的三个月里逐月小降：4.2% → 4.1% → 4.0%。这是文字记载，不是另存的月度序列。",
-              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.51%（2026-12-29）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
+              "HY OAS 的存储历史从 3.28 逐步升到末点 3.91，但站内当前值是 3.56%（2026-12-30）。时间线 12 月 17 日的节点写「高收益债 OAS 走阔至 3.91% (12/15)」，说明 3.91 是 12 月 15 日的读数。所以历史序列显示此前在走阔，而最新存下的当前值低于序列末点；图上两者分开标。",
               "VIX 存储序列从 17.8 升到 24.6，与当前值 24.61 基本一致，方向是上行；备注另记 12/17 盘中约 23.6。股指只有当日涨跌，没有历史序列，不能据此描述趋势。"
             ]
           },
@@ -4616,11 +4616,11 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.51%",
-            "value_num": 3.51,
+            "value_text": "3.56%",
+            "value_num": 3.56,
             "unit": "%",
-            "delta_text": "FRED 实时 CSV (2026-12-29)",
-            "as_of": "2026-12-29",
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "as_of": "2026-12-30",
             "status": "verified",
             "category": "credit",
             "pillar_id": "finance",
@@ -4887,14 +4887,14 @@
                 ],
                 "history_change": 0.63,
                 "current": {
-                  "value": 3.51,
-                  "value_text": "3.51%",
-                  "as_of": "2026-12-29",
+                  "value": 3.56,
+                  "value_text": "3.56%",
+                  "as_of": "2026-12-30",
                   "source_name": "FRED BAMLH0A0HYM2",
                   "mismatch": true
                 },
-                "delta_text": "FRED 实时 CSV (2026-12-29)",
-                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.51%（2026-12-29，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-29)。"
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "caveat_zh": "存储历史序列的末点是 3.91%，而站内当前值是 3.56%（2026-12-30，FRED BAMLH0A0HYM2）。 站内时间线 2026-12-17 的节点写着「高收益债 OAS 走阔至 3.91% (12/15)，市场对紧缩金融条件敏感度上升。」，说明 3.91% 是更早一天的读数。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-30)。"
               },
               {
                 "id": "vix_history",
@@ -5037,9 +5037,9 @@
           {
             "id": "hy_oas",
             "label": "高收益债利差 (OAS)",
-            "value_text": "3.51%",
-            "delta_text": "FRED 实时 CSV (2026-12-29)",
-            "as_of": "2026-12-29",
+            "value_text": "3.56%",
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "as_of": "2026-12-30",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -5142,9 +5142,9 @@
               {
                 "id": "hy_oas",
                 "short": "HY 利差",
-                "value_text": "3.51%",
-                "delta_text": "FRED 实时 CSV (2026-12-29)",
-                "as_of": "2026-12-29",
+                "value_text": "3.56%",
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "as_of": "2026-12-30",
                 "note_zh": "序列末点 3.91%，与当前值不同"
               },
               {
@@ -7278,11 +7278,11 @@
       "pillar_id": "finance",
       "category": "credit",
       "label": "高收益债利差 (OAS)",
-      "value_text": "3.51%",
-      "value_num": 3.51,
+      "value_text": "3.56%",
+      "value_num": 3.56,
       "unit": "%",
-      "delta_text": "FRED 实时 CSV (2026-12-29)",
-      "as_of": "2026-12-29",
+      "delta_text": "FRED 实时 CSV (2026-12-30)",
+      "as_of": "2026-12-30",
       "source_name": "FRED BAMLH0A0HYM2",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -11721,6 +11721,146 @@
       "metrics": []
     },
     {
+      "id": "rss_700919262a2e",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4687960/marine-transport-squadron-conducts-cold-weather-training-with-canadian-partners",
+      "title": "Marine Transport Squadron Conducts Cold-Weather Training With Canadian Partners",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4687960/marine-transport-squadron-conducts-cold-weather-training-with-canadian-partners/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 139,
+      "summary": "U.S. Marines trained with Canadian forces in Ontario and Greenland, practicing aerial refueling and cargo delivery in subzero temperatures.",
+      "key_takeaway": "",
+      "full_text": "U.S. Marines trained with Canadian forces in Ontario and Greenland, practicing aerial refueling and cargo delivery in subzero temperatures.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:46Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月31日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Marine Transport Squadron Conducts Cold-Weather Training With Canadian Partners）\n依据：U.S. DoD News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_ac8197d03018",
+      "pillar_id": "defense",
+      "canonical_url": "https://war.gov/News/News-Stories/Article/Article/4687900/military-police-hone-emergency-response-tactics-in-germany",
+      "title": "Military Police Hone Emergency Response Tactics in Germany",
+      "subtitle": "实时抓取 · U.S. DoD News",
+      "source_name": "U.S. DoD News",
+      "source_url": "https://www.war.gov/News/News-Stories/Article/Article/4687900/military-police-hone-emergency-response-tactics-in-germany/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 206,
+      "summary": "More than two dozen military police earned their annual, national emergency response certifications following an intensive five-day joint training exercise alongside civilian emergency personnel in Germany.",
+      "key_takeaway": "",
+      "full_text": "More than two dozen military police earned their annual, national emergency response certifications following an intensive five-day joint training exercise alongside civilian emergency personnel in Germany.",
+      "cover_style": "defense",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:46Z",
+      "guide_zh": "讲什么：这是U.S. DoD News于2026年12月31日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Military Police Hone Emergency Response Tactics in Germany）\n依据：U.S. DoD News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "U.S. DoD News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_5da7cf3d0632",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027",
+      "title": "What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/31/what-new-years-resolutions-should-we-make-about-the-food-well-eat-in-2027/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 407,
+      "summary": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year’s resolutions t",
+      "key_takeaway": "",
+      "full_text": "Predictions for 2027 trends are everywhere in the media this week. It makes sense, after the largesse of the December holiday season, for us all to pull back, settle down, and regroup for a better self as the new year rings in. We make New Year’s resolutions to set goals ... [continued] The post What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027? appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:47Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月31日发布的一条综合资讯内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：What New Year’s Resolutions Should We Make About The Food We’ll Eat In 2027?）\n依据：CleanTechnica，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_3e9f204828a9",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa",
+      "title": "Trump & Congress Ban Chinese Cars in USA",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/31/trump-congress-ban-chinese-cars-in-usa/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 377,
+      "summary": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles i",
+      "key_takeaway": "",
+      "full_text": "If you can’t compete with a major product that’s very popular around the world, what do you do? If you’re the USA, you ban the competition. One of the top cleantech stories of the year (see video below) has been the rapid, broad adoption of electric vehicles in various markets ... [continued] The post Trump & Congress Ban Chinese Cars in USA appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:47Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月31日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：Trump & Congress Ban Chinese Cars in USA）\n依据：CleanTechnica，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_076ff041e5b3",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant",
+      "title": "Sans AI Type Face Is AI Resistant",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/31/sans-ai-type-face-is-ai-resistant/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 394,
+      "summary": "AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break virtually",
+      "key_takeaway": "",
+      "full_text": "AI is eating our brains — and everything else that makes humans the strange and mysterious creatures we are! As you read this, the US National Security Agency is warning everyone who will listen that artificial intelligence will soon be able to break virtually all the computer encryption systems that ... [continued] The post Sans AI Type Face Is AI Resistant appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:47Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2026年12月31日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：Sans AI Type Face Is AI Resistant）\n依据：CleanTechnica，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_18811c72b989",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation",
@@ -15520,6 +15660,118 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2026-12-31T13:53:34Z",
       "guide_zh": "讲什么：这是Hacker News于2026年12月31日发布的一条综合资讯内容。本站暂未撰写该条的详细中文说明。（原文标题：4chan has now banned real pornography site-wide）\n依据：Hacker News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c0d9030908fd",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange",
+      "title": "AI is coming up with math that even experts find strange",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 6,
+      "word_count": 2976,
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "key_takeaway": "",
+      "full_text": "AI is coming up with math that even experts find strange Connie Loizos 11:27 AM PST · December 31, 2026 AI might actually be coming up with new ideas now.\n\nAs a new New York Times piece notes, OpenAI turned its AI agents loose this fall to go hunting for breakthroughs in math and computer science. Using a blend of the two that’s now being called “tensor geometry,” they cracked the Riemann hypothesis, often described as the biggest unsolved problem in math. The method grew out of the AI’s work on a problem about the logic circuits inside computer chips. It then applied much the same technique to a major algebra problem and, finally, to Riemann hypothesis.\n\n(They weren’t first; an Anthropic researcher announced a proof three weeks earlier , taking a very different route with the company’s Claude software, and there’s been some verbal sparring over who can take credit for what. Adding to the drama, on the same day as that announcement, a proof by Stanford researcher Alessandro Masullo appeared that a professor there described as entirely AI-free.)\n\nWhat the Times leans into is the fact that even top mathematicians say they don’t yet fully understand the new approach . James Maynard, an Oxford number theorist and former skeptic, says these systems are starting to build real theories and that the math looks totally strange to him.\n\nIt all underscores just how fast things are moving. As recently as January, the renowned UCLA mathematician Terence Tao, who two years ago suggested that AI might never beat its human teachers, likened the latest AI models to a clever student who’d memorized everything for a test without really understanding the concepts.\n\nCredit where it’s due, though: humans still came up with the big questions. And if it’s any consolation, physics and biology will be tougher for AI because new ideas there have to be tested in the real world.\n\nAs for whether AI is really coming up with new ideas, writer Steven Johnson, who now works on Gemini Notebook, Google’s AI research tool (formerly called NotebookLM), points out to the Times that most ideas are remixes of older ones. As an example, he tells the outlet, “Gutenberg invented the printing press by borrowing the screw press from vineyards and winemaking, and adapting this technology from a completely unrelated field.”\n\nHis point is that even remixed ideas can be new, and that if that remix is useful, “then you have to see it as a new idea.”\n\nWhen you purchase through links in our articles, we may earn a small commission . This doesn’t affect our editorial independence.\n\n2027 San Francisco Get an Early Peek at the Next TechCrunch Disrupt Disrupt, Startup Battlefield, and more will return next year, and you can be at the front of the line. Sign up for our waitlist\n\nMeta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture Connie Loizos\n\nWhy nuclear startups are supersizing their small modular reactors Tim De Chant",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:48Z",
+      "guide_zh": "讲什么：这是TechCrunch于2026年12月31日发布的一条人工智能内容。本站暂未撰写该条的详细中文说明。（原文标题：AI is coming up with math that even experts find strange）\n依据：TechCrunch，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_23781cd9c8f2",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches",
+      "title": "Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/31/anthropic-pledges-to-make-cybersecurity-top-priority-in-2027-following-ai-lab-breaches/",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 471,
+      "summary": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesd",
+      "key_takeaway": "",
+      "full_text": "Anthropic PBC will step up its cybersecurity efforts next year to fend off attempts to steal its artificial intelligence models’ code. “Anthropic is making security its top priority in the new year,” Chief Executive Officer Dario Amodei wrote in a late Wednesday X post. About a day earlier, Google disclosed that hackers had stolen the […] The post Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:48Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2026年12月31日发布的一条网络安全内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：Anthropic pledges to make cybersecurity ‘top priority’ in 2027 following AI lab breaches）\n依据：SiliconANGLE，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_96396d344e9c",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "title": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 393,
+      "summary": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between D",
+      "key_takeaway": "",
+      "full_text": "ZeroTier has disclosed details of a breach that involved unauthorized access to its systems by leveraging a suspected zero-day vulnerability in its Legacy Central platform. According to the virtual networking solutions provider, the incident occurred between December 18 and 22, 2026, and targeted its internal network, databases and limited billing data, and potentially code repositories. In",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:48Z",
+      "guide_zh": "讲什么：这是The Hacker News于2026年12月31日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks）\n依据：The Hacker News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_bf63ea3e0bc6",
+      "pillar_id": "tech",
+      "canonical_url": "https://spacexsi.com/news/grok-5",
+      "title": "Grok 5",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://spacexsi.com/news/grok-5",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 15,
+      "word_count": 7024,
+      "summary": "Article URL: https://spacexsi.com/news/grok-5 Comments URL: https://news.ycombinator.com/item?id=51138528 Points: 85 # Comments: 39",
+      "key_takeaway": "",
+      "full_text": "Enterprise Government Trust Developers Company [data-arrow]:last-child]:gap-x-0 has-[>[data-arrow]:last-child]:pr-(--btn-arrow-pr) has-[>[data-arrow]:last-child]:*:data-[slot=icon]:not-last:me-(--btn-gap) [&>[data-arrow]:last-child>svg]:size-full [&>[data-arrow]:last-child>svg]:stroke-1 *:data-[slot=icon]:not-data-arrow:size-4 *:data-[slot=icon]:not-data-arrow:bg-(--btn-tile) has-[>[data-slot=icon]:not([data-arrow])]:px-(--btn-tile-pad) gap-x-(--btn-gap) [--btn-gap:8px] px-[7px] py-[5px] [--btn-tile-pad:7px] [--btn-arrow-pr:5px] sm:text-sm *:data-[slot=icon]:size-5 sm:*:data-[slot=icon]:size-4 bg-(--btn-bg) text-(--btn-text) hover:bg-(--btn-hover) rounded-none [--btn-bg:var(--color-soft)] [--btn-hover:var(--color-soft-hover)] [--btn-text:var(--color-primary)] [--btn-tile:--alpha(var(--color-primary)/10%)] hidden nav:flex\" data-fill=\"soft\" href=\"/contact-sales\"> Contact sales [data-arrow]:last-child]:gap-x-0 has-[>[data-arrow]:last-child]:pr-(--btn-arrow-pr) has-[>[data-arrow]:last-child]:*:data-[slot=icon]:not-last:me-(--btn-gap) [&>[data-arrow]:last-child>svg]:size-full [&>[data-arrow]:last-child>svg]:stroke-1 *:data-[slot=icon]:not-data-arrow:size-4 *:data-[slot=icon]:not-data-arrow:bg-(--btn-tile) has-[>[data-slot=icon]:not([data-arrow])]:px-(--btn-tile-pad) [--btn-gap:8px] [--btn-tile-pad:7px] [--btn-arrow-pr:5px] sm:text-sm *:data-[slot=icon]:size-5 sm:*:data-[slot=icon]:size-4 bg-(--btn-bg) text-(--btn-text) hover:bg-(--btn-hover) rounded-none [--btn-bg:var(--color-primary)] [--btn-hover:var(--color-primary-hover)] [--btn-text:var(--color-on-primary)] [--btn-tile:--alpha(var(--color-on-primary)/20%)] items-stretch gap-0 p-0 active:scale-100\"> Try Grok svg]:size-4 bg-cobalt text-white\"> Products\n\nGrok Bot svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors motion-reduce:transition-none dark:bg-white/24 dark:text-white group-hover/menu-row:bg-card group-focus-visible/menu-row:bg-card dark:group-hover/menu-row:bg-white/24 dark:group-focus-visible/menu-row:bg-white/24 ml-auto\"> Grok Build svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors motion-reduce:transition-none dark:bg-white/24 dark:text-white group-hover/menu-row:bg-card group-focus-visible/menu-row:bg-card dark:group-hover/menu-row:bg-white/24 dark:group-focus-visible/menu-row:bg-white/24 ml-auto\"> Grok Voice svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors motion-reduce:transition-none dark:bg-white/24 dark:text-white group-hover/menu-row:bg-card group-focus-visible/menu-row:bg-card dark:group-hover/menu-row:bg-white/24 dark:group-focus-visible/menu-row:bg-white/24 ml-auto\"> svg]:size-4 bg-cobalt text-white\"> Download\n\nAndroid svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors motion-reduce:transition-none dark:bg-white/24 dark:text-white group-hover/menu-row:bg-card group-focus-visible/menu-row:bg-card dark:group-hover/menu-row:bg-white/24 dark:group-focus-visible/menu-row:bg-white/24 ml-auto\"> Grok on X svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors motion-reduce:transition-none dark:bg-white/24 dark:text-white group-hover/menu-row:bg-card group-focus-visible/menu-row:bg-card dark:group-hover/menu-row:bg-white/24 dark:group-focus-visible/menu-row:bg-white/24 ml-auto\"> svg]:size-4 bg-cobalt text-white\"> Developers\n\nDocumentation svg]:size-4 bg-background text-primary/60 group-hover/menu-row:text-primary group-focus-visible/menu-row:text-primary transition-colors motion-reduce:transition-none dark:bg-white/24 dark:text-white group-hover/menu-row:bg-card group-focus-visible/menu-row:bg-card dark:group-hover/menu-row:bg-white/24 dark:group-focus-visible/menu-row:bg-white/24 ml-auto\"> [data-arrow]:last-child]:gap-x-0 has-[>[data-arrow]:last-child]:pr-(--btn-arrow-pr) has-[>[data-arrow]:last-child]:*:data-[slot=icon]:not-last:me-(--btn-gap) [&>[data-arrow]:last-child>svg]:size-full [&>[data-arrow]:last-child>svg]:stroke-1 *:data-[slot=icon]:not-data-arrow:size-4 *:data-[slot=icon]:not-data-arrow:bg-(--btn-tile) has-[>[data-slot=icon]:not([data-arrow])]:px-(--btn-tile-pad) gap-x-(--btn-gap) [--btn-gap:8px] px-[7px] py-[5px] [--btn-tile-pad:7px] [--btn-arrow-pr:5px] sm:text-sm *:data-[slot=icon]:size-5 sm:*:data-[slot=icon]:size-4 bg-(--btn-bg) text-(--btn-text) hover:bg-(--btn-hover) rounded-none [--btn-bg:var(--color-primary)] [--btn-hover:var(--color-primary-hover)] [--btn-text:var(--color-on-primary)] [--btn-tile:--alpha(var(--color-on-primary)/20%)] nav:hidden\" data-fill=\"solid\" href=\"https://grok.com/?referrer=website\"> Try Grok News Dec 31, 2026 9 min read\n\nh2]:mt-16 [&>:nth-last-child(1_of_:not(script))]:mb-0 [&>:nth-last-child(1_of_:not(script))>li:last-child]:mb-0 [&>[data-article-top]+*]:mt-0 [&>:is(p,h1,h2,h3,h4,h5,h6,ul,ol,dl,blockquote)]:max-w-[640px]\"> We’re launching Grok 5 in beta, our new frontier model for coding, engineering, and knowledge work.\n\nOpus 5.6 Gemini Neon GPT-6.3 Astra GPT-6.2 Sol Muse Ember 1.1 Haiku 5.5 Muse Spark 1.3 Grok 5 Beta Grok 4.7 On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models. Benchmarks like Artificial Analysis place Grok 5 as one of the strongest models.\n\nGrok 5 is built for hard problems in engineering, math, and science, including chip design, flight software, and vehicle simulation to open research questions. It’s helpful without compromising on safety, holding firm against serious harm without refusing legitimate work in cybersecurity, machine learning, and game development.\n\nDuring the beta, API pricing is 50% off and we have substantially higher usage limits. If you are willing to share feedback and help us improve the model, apply to join the beta .\n\nGrok 5 built all of San Francisco for a racing game, with routes down the curves of Lombard Street and past cable cars. It managed more than 350 agents and drew on city blueprints, NOAA seafloor and tide data, and the locations of 11,000 businesses.\n\nGrok 5 rebuilt more than 45,000 Manhattan buildings from photos, lidar and city data, along with traffic that obeys signals and a subway you can ride. From a single session, it ran 29,000 agents and produced 4.5 million lines of code.\n\nGrok 5 built a Victorian glass conservatory that runs live in the browser, with sunlight falling through the canopy onto a flowing fountain. It wrote the 3D engine from scratch with no outside libraries and ran a fluid simulation for the fountain's water.\n\nGrok 5 built a deep coral canyon that runs live in the browser, where manta rays bank through steep turns above schools of fish. Each wingbeat follows the measured stroke of a real manta, and the fish swim aside to let the mantas pass.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2026-12-31T21:11:48Z",
+      "guide_zh": "讲什么：这是Hacker News于2026年12月31日发布的一条综合资讯内容。标题或摘要中出现的数字：51138528。本站暂未撰写该条的详细中文说明。（原文标题：Grok 5）\n依据：Hacker News，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
