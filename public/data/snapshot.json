@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T05:19:35Z",
+  "generated_at": "2027-01-01T14:29:29Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20270101T051919Z",
+  "run_id": "run_20270101T142913Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 375,
-      "tech": 167,
-      "non_tech": 208,
-      "summary_labeled": 297,
+      "total": 378,
+      "tech": 169,
+      "non_tech": 209,
+      "summary_labeled": 300,
       "fulltext_labeled": 45
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2027-01-01T05:19:35Z",
+    "generated_at": "2027-01-01T14:29:28Z",
     "changes": [
       {
         "theme": "住房",
@@ -2368,7 +2368,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2027-01-01T05:19:35Z",
+    "generated_at": "2027-01-01T14:29:29Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -13823,6 +13823,34 @@
       "metrics": []
     },
     {
+      "id": "rss_69cc2dfa3a97",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates",
+      "title": "China Pushes Local Car Sales with Revival of EV Purchase Rebates",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2027/01/01/china-pushes-local-car-sales-with-revival-of-ev-purchase-rebates/",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 474,
+      "summary": "China drops fossil fuel cars from 2027 auto subsidies CHINA’S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric vehicles widens the gap between foreign automakers tied to internal co",
+      "key_takeaway": "",
+      "full_text": "China drops fossil fuel cars from 2027 auto subsidies CHINA’S decision to strip gasoline-powered cars from its 2027 national auto subsidy schedule while reviving direct rebates for electric vehicles widens the gap between foreign automakers tied to internal combustion engines and domestic brands scaling plug-in exports. The notice, designated Fagai ... [continued] The post China Pushes Local Car Sales with Revival of EV Purchase Rebates appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T14:29:13Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2027年1月1日发布的一条综合资讯内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：China Pushes Local Car Sales with Revival of EV Purchase Rebates）\n依据：CleanTechnica，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "intel_019f8afcfb08825b",
       "pillar_id": "finance",
       "canonical_url": "https://siliconangle.com/2026/12/17/panzura-opens-enterprise-file-systems-to-ai-agents-with-real-time-security",
@@ -18724,6 +18752,62 @@
       "origin_pkg": "live_rss",
       "fetched_at": "2027-01-01T05:19:22Z",
       "guide_zh": "讲什么：这是Hacker News于2027年1月1日发布的一条综合资讯内容。标题或摘要中出现的数字：2012、51142955。本站暂未撰写该条的详细中文说明。（原文标题：I, Robot – part 10: The Avoidable Conflict (2012)）\n依据：Hacker News，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_7eb745acd846",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 393,
+      "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and",
+      "key_takeaway": "",
+      "full_text": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. After all, annual and quarterly penetration tests can no longer keep up with the pace of new application updates and releases, infrastructure changes, and",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T14:29:14Z",
+      "guide_zh": "讲什么：这是The Hacker News于2027年1月1日发布的一条网络安全内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count）\n依据：The Hacker News，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_095f8c565d73",
+      "pillar_id": "tech",
+      "canonical_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost",
+      "title": "localhost has automatic subdomains",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 530,
+      "summary": "Article URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/ Comments URL: https://news.ycombinator.com/item?id=51146184 Points: 135 # Comments: 38",
+      "key_takeaway": "",
+      "full_text": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost .\n\nThis is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers treat these domains as secure, even without HTTPS. So everything \"just works\" as it would if accessed over HTTPS.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T14:29:15Z",
+      "guide_zh": "讲什么：这是Hacker News于2027年1月1日发布的一条综合资讯内容。标题或摘要中出现的数字：51146184、135。本站暂未撰写该条的详细中文说明。（原文标题：localhost has automatic subdomains）\n依据：Hacker News，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
       "content_form": "摘要",
       "tags": [
         "Hacker News",
