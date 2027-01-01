@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31T21:12:06Z",
+  "generated_at": "2027-01-01T05:19:35Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20261231T211145Z",
+  "run_id": "run_20270101T051919Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 369,
-      "tech": 163,
-      "non_tech": 206,
-      "summary_labeled": 291,
+      "total": 375,
+      "tech": 167,
+      "non_tech": 208,
+      "summary_labeled": 297,
       "fulltext_labeled": 45
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2026-12-31T21:12:06Z",
+    "generated_at": "2027-01-01T05:19:35Z",
     "changes": [
       {
         "theme": "住房",
@@ -2368,7 +2368,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2026-12-31T21:12:06Z",
+    "generated_at": "2027-01-01T05:19:35Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -3036,9 +3036,9 @@
               {
                 "id": "fed_walcl",
                 "short": "美联储资产",
-                "value_text": "$6.758T",
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "as_of": "2026-12-23",
+                "value_text": "$6.751T",
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "as_of": "2026-12-30",
                 "note_zh": ""
               }
             ]
@@ -3597,14 +3597,14 @@
         ],
         "history_change": -0.177,
         "current": {
-          "value": 6.758,
-          "value_text": "$6.758T",
-          "as_of": "2026-12-23",
+          "value": 6.751,
+          "value_text": "$6.751T",
+          "as_of": "2026-12-30",
           "source_name": "FRED WALCL",
-          "mismatch": true
+          "mismatch": false
         },
-        "delta_text": "FRED 实时 CSV (2026-12-23)",
-        "caveat_zh": "存储历史序列的末点是 6.743，而站内当前值是 $6.758T（2026-12-23，FRED WALCL）。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
+        "delta_text": "FRED 实时 CSV (2026-12-30)",
+        "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-30)。"
       },
       {
         "id": "education_funding",
@@ -5752,13 +5752,13 @@
           {
             "title_zh": "二、旁边摆着哪些市场数字",
             "paragraphs_zh": [
-              "财政：联邦总债务 >$40.0T，FY26 赤字 $2.0T，净利息 >$1.0T（史上首次破万亿 (+8% YoY)）。流动性：美联储资产负债表 $6.758T（2026-12-23）。利率：10Y 美债 4.84%。"
+              "财政：联邦总债务 >$40.0T，FY26 赤字 $2.0T，净利息 >$1.0T（史上首次破万亿 (+8% YoY)）。流动性：美联储资产负债表 $6.751T（2026-12-30）。利率：10Y 美债 4.84%。"
             ]
           },
           {
             "title_zh": "三、这些数字在站内记录里怎么动",
             "paragraphs_zh": [
-              "美联储资产负债表的存储序列为 [6.92, 6.86, 6.81, 6.77, 6.743]，逐点下降，当前值 $6.758T。序列各点日期未逐点保存。",
+              "美联储资产负债表的存储序列为 [6.92, 6.86, 6.81, 6.77, 6.743]，逐点下降，当前值 $6.751T。序列各点日期未逐点保存。",
               "福利项目金额来自不同年份口径的报告，站内没有它们的逐年序列，因此只能看规模，不能看变化速度。"
             ]
           },
@@ -5835,11 +5835,11 @@
           {
             "id": "fed_walcl",
             "label": "美联储资产负债表",
-            "value_text": "$6.758T",
-            "value_num": 6.758,
+            "value_text": "$6.751T",
+            "value_num": 6.751,
             "unit": "万亿美元",
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "as_of": "2026-12-23",
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "as_of": "2026-12-30",
             "status": "verified",
             "category": "liquidity",
             "pillar_id": "fiscal",
@@ -6045,14 +6045,14 @@
             ],
             "history_change": -0.177,
             "current": {
-              "value": 6.758,
-              "value_text": "$6.758T",
-              "as_of": "2026-12-23",
+              "value": 6.751,
+              "value_text": "$6.751T",
+              "as_of": "2026-12-30",
               "source_name": "FRED WALCL",
-              "mismatch": true
+              "mismatch": false
             },
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "caveat_zh": "存储历史序列的末点是 6.743，而站内当前值是 $6.758T（2026-12-23，FRED WALCL）。 因此图上把历史序列和当前值分开标，不把序列末点当作最新读数。序列各点的日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-23)。"
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "caveat_zh": "存储历史序列 5 点，末点与站内当前值一致或接近；各点日期站内没有逐点保存。 指标备注：FRED 实时 CSV (2026-12-30)。"
           }
         ],
         "shown_numbers": [
@@ -6086,9 +6086,9 @@
           {
             "id": "fed_walcl",
             "label": "美联储资产负债表",
-            "value_text": "$6.758T",
-            "delta_text": "FRED 实时 CSV (2026-12-23)",
-            "as_of": "2026-12-23",
+            "value_text": "$6.751T",
+            "delta_text": "FRED 实时 CSV (2026-12-30)",
+            "as_of": "2026-12-30",
             "history_points": 5,
             "link_type": "contextual"
           },
@@ -6179,9 +6179,9 @@
               {
                 "id": "fed_walcl",
                 "short": "美联储资产",
-                "value_text": "$6.758T",
-                "delta_text": "FRED 实时 CSV (2026-12-23)",
-                "as_of": "2026-12-23",
+                "value_text": "$6.751T",
+                "delta_text": "FRED 实时 CSV (2026-12-30)",
+                "as_of": "2026-12-30",
                 "note_zh": ""
               }
             ],
@@ -7383,11 +7383,11 @@
       "pillar_id": "fiscal",
       "category": "liquidity",
       "label": "美联储资产负债表",
-      "value_text": "$6.758T",
-      "value_num": 6.758,
+      "value_text": "$6.751T",
+      "value_num": 6.751,
       "unit": "万亿美元",
-      "delta_text": "FRED 实时 CSV (2026-12-23)",
-      "as_of": "2026-12-23",
+      "delta_text": "FRED 实时 CSV (2026-12-30)",
+      "as_of": "2026-12-30",
       "source_name": "FRED WALCL",
       "source_url": "https://fred.stlouisfed.org/graph/fredgraph.csv",
       "status": "verified",
@@ -11861,6 +11861,34 @@
       "metrics": []
     },
     {
+      "id": "rss_77f1d95db16f",
+      "pillar_id": "demographics",
+      "canonical_url": "https://npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+      "title": "Stocks had a volatile ride in 2026. Will things change in the new year?",
+      "subtitle": "实时抓取 · NPR Economy",
+      "source_name": "NPR Economy",
+      "source_url": "https://www.npr.org/2026/12/31/nx-s1-6095477/stocks-had-a-volatile-ride-in-2026-will-things-change-in-the-new-year",
+      "published_at": "Thu, 31 Dec 2026",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 196,
+      "summary": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
+      "key_takeaway": "",
+      "full_text": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store for 2027?",
+      "cover_style": "demographics",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T05:19:19Z",
+      "guide_zh": "讲什么：这是NPR Economy于2026年12月31日发布的一条综合资讯内容。标题或摘要中出现的数字：2026、2026,、2027。本站暂未撰写该条的详细中文说明。（原文标题：Stocks had a volatile ride in 2026. Will things change in the new year?）\n依据：NPR Economy，2026年12月31日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "NPR Economy",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_18811c72b989",
       "pillar_id": "energy",
       "canonical_url": "https://cleantechnica.com/2026/12/23/ukraine-spacex-statement-elon-musk-congress-investigation",
@@ -13763,6 +13791,34 @@
       "tags": [
         "Federal Reserve Press",
         "RSS"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_e82d132bfd1d",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update",
+      "title": "Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2026/12/31/tesla-byd-shine-in-34-bev-share-european-market-november-ev-sales-update/",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 440,
+      "summary": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase year over year (YoY). This meant that pure electrics surpasse",
+      "key_takeaway": "",
+      "full_text": "BEVs remain in high demand in Europe, with pure electrics reaching a record 34% share last month thanks to 395,000 fully electric passenger cars being registered in Europe. That is a 50%(!) increase year over year (YoY). This meant that pure electrics surpassed plugless hybrids (34% share vs 32% share) ... [continued] The post Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T05:19:21Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2027年1月1日发布的一条综合资讯内容。标题或摘要中出现的数字：34%、395,000、50%。本站暂未撰写该条的详细中文说明。（原文标题：Tesla & BYD Shine in 34% BEV Share European Market — November EV Sales Update）\n依据：CleanTechnica，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
       ],
       "metrics": []
     },
@@ -18561,6 +18617,118 @@
       "tags": [
         "SiliconANGLE",
         "RSS"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c57326451c25",
+      "pillar_id": "tech",
+      "canonical_url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "subtitle": "实时抓取 · TechCrunch",
+      "source_name": "TechCrunch",
+      "source_url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 8,
+      "word_count": 3903,
+      "summary": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "key_takeaway": "",
+      "full_text": "The government squeezes in one more startup stake before 2027 Connie Loizos 4:27 PM PST · December 31, 2026 As 2026 draws to a close, the government is lining up one last startup stake. The Federal Aviation Administration said Thursday it has secured a warrant in Air Space Intelligence, a Boston company whose AI software helps manage air traffic.\n\nThe warrant covers up to 10% of the company, according to The Wall Street Journal, which first reported the deal. It cost nothing up front, and the agency isn’t obligated to exercise it. FAA Administrator Bryan Bedford said the agreement ensures taxpayers “have an opportunity to share in the future value” created by the technology.\n\nThe company, which now goes by ASI, was founded in 2018, and it’s venture-backed: Andreessen Horowitz led its Series B in 2023, and in October Spark Capital led a $325 million Series C at a $3 billion valuation. Craft Ventures, affiliates of Citadel Securities, and others also joined that round.\n\nSome of those investors have ties to the administration. Marc Andreessen, a co-founder of Andreessen Horowitz, sits on the President’s Council of Advisors on Science and Technology, and both he and co-founder Ben Horowitz have donated to President Trump. Scott Kupor, a former managing partner at the firm, runs the Office of Personnel Management. David Sacks, who co-founded Craft, served as the White House AI and crypto czar and now co-chairs the same science council.\n\nThe FAA is already a major customer. In June, it awarded ASI a 12-year contract worth roughly $875 million covering two systems: SMART, designed to anticipate problems and reduce delays, and Flow Management Data and Services, which will replace the agency’s legacy flight and traffic management software.\n\nA current air traffic control veteran, Michael Rejent, this month accused the government in a whistleblower complaint of rolling out SMART too quickly , alleging it has left air traffic controllers at airports “across the United States confused and frustrated about the process by which they are supposed to manage flight route changes,” and created “risks to the safety of the flying public.” The FAA says it isn’t a replacement for controllers.\n\nThe deal brings the government’s position in privately held companies to roughly 30, based on an independent tracker that includes warrants and unfinished agreements. Counting public companies too, the libertarian Cato Institute puts the total at 44, including proposed deals.\n\nIt will take time to know whether most of these are good or bad bets for taxpayers. Some applaud the approach as innovative, but plenty of people in Silicon Valley see it as a mistake for both taxpayers and founders.\n\n“The government doesn’t know how to pick winners,” investor Steve Jurvetson of Future Ventures told TechCrunch over a Zoom call this week. “They’ve never done that well from Solyndra onwards.” (Solyndra, a solar company, went bankrupt after receiving a federal loan guarantee.)\n\nWhere Washington can do “an amazing job” stimulating startups, he said, is as a guaranteed customer, as NASA was in the early days of SpaceX, where Jurvetson has sat on the board since 2009. If the Department of Defense wants drones, chips, or critical metals, it can contract to buy them, he suggested.\n\nHis colleague Maryanna Saenko agreed. “I would much rather they buy product over stock,” she said. A purchase order, she argued, helps a startup far more than “a shareholder who is also a regulator.”\n\nThe concern isn’t unique to government, Saenko added. Startups would generally rather sell to a corporation than have it on the cap table, “digging through information” and trying to get “information forward.” If Washington wants to move markets forward, she said, it should help provide the capital that builds first-of-a-kind factories, but do so “in the classic capitalist sense” of buying goods and services.",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T05:19:21Z",
+      "guide_zh": "讲什么：这是TechCrunch于2027年1月1日发布的一条综合资讯内容。标题或摘要中出现的数字：2027、10%。本站暂未撰写该条的详细中文说明。（原文标题：The government squeezes in one more startup stake before 2027）\n依据：TechCrunch，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "TechCrunch",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_31441e4cc0b0",
+      "pillar_id": "tech",
+      "canonical_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit",
+      "title": "FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit",
+      "subtitle": "实时抓取 · SiliconANGLE",
+      "source_name": "SiliconANGLE",
+      "source_url": "https://siliconangle.com/2026/12/31/the-fcc-just-approved-starclouds-plan-to-put-88000-ai-data-center-satellites-into-orbit/",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 488,
+      "summary": "Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orb",
+      "key_takeaway": "",
+      "full_text": "Starcloud Inc., a startup that’s trying to rival Elon Musk’s Space Exploration Technologies Corp. in the nascent orbital data center business, has just been granted approval by the Federal Communications Commission to blast 88,000 satellites into low Earth orbit. Today’s announcement comes just weeks after SpaceX was granted permission by the FCC to create an […] The post FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit appeared first on SiliconANGLE .",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T05:19:22Z",
+      "guide_zh": "讲什么：这是SiliconANGLE于2027年1月1日发布的一条人工智能内容。标题或摘要中出现的数字：88,000。本站暂未撰写该条的详细中文说明。（原文标题：FCC approves Starcloud’s plan to put 88,000 AI data center satellites into orbit）\n依据：SiliconANGLE，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "SiliconANGLE",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_888326b900ea",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 395,
+      "summary": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer ",
+      "key_takeaway": "",
+      "full_text": "Some of the software showing up in this week's crime reports is stuff you'd happily pay for. Remote support tools, for one. The people using them to break into networks have little reason to build their own. Even an upgrade meant to make digital wallets safer has ended up costing users millions. AI is making things messier in both directions. Researchers are finding bugs faster, criminals are",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T05:19:22Z",
+      "guide_zh": "讲什么：这是The Hacker News于2027年1月1日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories）\n依据：The Hacker News，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_aa4cfe21331a",
+      "pillar_id": "tech",
+      "canonical_url": "https://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+      "title": "I, Robot – part 10: The Avoidable Conflict (2012)",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 183,
+      "summary": "Article URL: http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html Comments URL: https://news.ycombinator.com/item?id=51142955 Points: 3 # Comments: 0",
+      "key_takeaway": "",
+      "full_text": "Article URL: http://philosophicalasides.blogspot.com/2012/12/i-robot-part-10-evitable-conflict.html Comments URL: https://news.ycombinator.com/item?id=51142955 Points: 3 # Comments: 0",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-01T05:19:22Z",
+      "guide_zh": "讲什么：这是Hacker News于2027年1月1日发布的一条综合资讯内容。标题或摘要中出现的数字：2012、51142955。本站暂未撰写该条的详细中文说明。（原文标题：I, Robot – part 10: The Avoidable Conflict (2012)）\n依据：Hacker News，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
       ],
       "metrics": []
     },
