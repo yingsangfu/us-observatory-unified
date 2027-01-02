@@ -1,7 +1,7 @@
 {
-  "generated_at": "2027-01-01T21:34:55Z",
+  "generated_at": "2027-01-02T04:50:21Z",
   "version": "unified-v2.2-social-capital",
-  "run_id": "run_20270101T213438Z",
+  "run_id": "run_20270102T045000Z",
   "dedup_stats": {
     "before_merge_articles": 85,
     "from_panorama": 45,
@@ -32,10 +32,10 @@
     ],
     "homepage_tech_cap": 2,
     "counts": {
-      "total": 383,
-      "tech": 172,
-      "non_tech": 211,
-      "summary_labeled": 304,
+      "total": 388,
+      "tech": 174,
+      "non_tech": 214,
+      "summary_labeled": 309,
       "fulltext_labeled": 46
     }
   },
@@ -44,7 +44,7 @@
     "week_start": "2026-12-28",
     "week_end": "2027-01-03",
     "title": "本周美国社会观察：五条变化",
-    "generated_at": "2027-01-01T21:34:54Z",
+    "generated_at": "2027-01-02T04:50:21Z",
     "changes": [
       {
         "theme": "住房",
@@ -138,6 +138,15 @@
           "pillar_id": "energy",
           "kind": "live_rss",
           "published_at": "Tue, 29 Dec 2026",
+          "content_form": "摘要"
+        },
+        {
+          "id": "rss_39a61de6f8eb",
+          "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+          "summary": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
+          "pillar_id": "demographics",
+          "kind": "live_rss",
+          "published_at": "Fri, 01 Jan 2027",
           "content_form": "摘要"
         }
       ],
@@ -2368,7 +2377,7 @@
     }
   ],
   "social_capital": {
-    "generated_at": "2027-01-01T21:34:55Z",
+    "generated_at": "2027-01-02T04:50:21Z",
     "version": "social-capital-v2",
     "title_zh": "社会与资本",
     "subtitle_zh": "为自己的知识积累与投资判断而做：把站内已存的社会变化、市场指标和报告数字放在同一屏，逐个主题演示它们的联系与边界——不虚构相关，不写个人交易指令。",
@@ -4001,9 +4010,17 @@
             "published_at": "Tue, 29 Dec 2026",
             "kind": "live_rss",
             "guide_brief_zh": "这是CleanTechnica于2026年12月29日发布的一条住房与房贷内容。本站暂未撰写该条的详细中文说明。（原文标题：The Order Book Behind Canada’s Factory-Built Housing）"
+          },
+          {
+            "id": "rss_39a61de6f8eb",
+            "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+            "content_form": "摘要",
+            "published_at": "Fri, 01 Jan 2027",
+            "kind": "live_rss",
+            "guide_brief_zh": "这是NPR Economy于2027年1月1日发布的一条住房与房贷内容。本站暂未撰写该条的详细中文说明。（原文标题：Homebuilder sentiment about the housing market has reached a 15-year low）"
           }
         ],
-        "article_count": 5,
+        "article_count": 6,
         "timelines": [
           {
             "id": "fed_tightening_2026",
@@ -13155,6 +13172,34 @@
       "metrics": []
     },
     {
+      "id": "rss_bfc5f336958d",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market",
+      "title": "Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2027/01/01/toyota-kei-truck-solid-state-ev-battery-us-market/",
+      "published_at": "Sat, 02 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 7,
+      "word_count": 3555,
+      "summary": "t's not an EV, but that doesn't mean it will never be an EV: Toyota will launch the new KEI-01 tiny utility truck in the US in 2027 under its new \"Scion by Toyota\" innovation-centered brand. The post Toyota Launches Kei Truck, Teases Solid State EV Battery For",
+      "key_takeaway": "",
+      "full_text": "January 1, 2027 40 minutes Tina Casey 0 Comments The higher-ups at Toyota have been pitching the company’s broad-brush approach to automotive technology, and what better way to hammer home the point than to launch a new 3-cylinder kei-scale utility truck in the US while also laying plans to put a solid state EV battery in sports cars and drones. Of course, putting an EV battery in a utility truck would gild the green lily, and Toyota dropped a hint or two in that direction as well.\n\nBut first, a brief but necessary diversion into aerosolized fentanyl — oh, never mind! If you have a problem with US President Trump’s latest attempt to distract attention from the Epstein scandal, drop a note in the discussion thread or, better yet, wait until noon on January 3 and let your newly sworn-in representatives in Congress know what you think.\n\nAnd now back to our regular scheduled program. For those of you new to the topic, kei is shorthand for kei-jidōsha , a suite of Japanese automotive regulations that govern ultra-compact cars, vans, and trucks .\n\nKei fans in the US have a hard time getting their hands on the vehicles, due to difficulties with US road safety rules and longstanding import restrictions. Still, over the years some enterprising drivers have managed to snare one, and a couple of years ago the automotive press began to register rising signs of interest in the tiny autos.\n\nAnother sign of interest began to surge in 2024 when the EV startup TELO Trucks launched itself into business with a kei-adjacent electric pickup truck . The new EV has yet to hit production, but the presence of Tesla co-founder Marc Tarpenning as an investor and board member indicates that TELO is here to stay.\n\nNow here comes Toyota with the KEI-01, an ultra-compact utility vehicle aimed at the US market clocking in at a little over 11 feet long and just under five feet wide. Nope, it’s not an EV. However, it is the first of three new vehicles to roll out of Toyota’s newly launched “Scion by Toyota” brand, which is of interest due to the new brand’s focus on innovation.\n\nThe KEI-01 will launch in the US sometime around the second half of this year, equipped with a 660cc three-cylinder internal combustion engine. As for when an electric iteration will surface, that’s a good question, though Toyota does indicate that KEI-01 is just the first step in a journey of discovery.\n\n“Scion by Toyota is a ‘freedom lab’ built around bold ideas, curiosity and possibility. It starts by asking what’s next—and how far an idea can go,” Toyota enthused in a press statement on November 10.\n\n“That curiosity is where beyond starts, and opens new possibilities to explore, experiment and make something entirely your own,” the automaker adds for good measure.\n\nScion by Toyota is a nod to the automaker’s Scion brand, which launched in 2003 as an innovation-forward attempt to corral the youth market in the US. That didn’t last long. Though Scion sold more than 1 million units between 2003 and 2015, Toyota discontinued the line in 2016.\n\nBefore its run ended, Scion produced the iQ micro-subcompact in the US from 2011 to 2015. Toyota also teased a micro-car concept in 2025, which helped to set the stage for the KEI-01.\n\nThe new Scion by Toyota brand “builds on the experimental spirit associated with the original Scion, reimagined for a new generation,” Toyota emphasizes. “This new endeavor gives Toyota a space to challenge conventions and provide drivers with more freedom to experiment, personalize and create something that is uniquely theirs.”",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-02T04:50:01Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2027年1月2日发布的一条能源内容。标题或摘要中出现的数字：2027。本站暂未撰写该条的详细中文说明。（原文标题：Toyota Launches Kei Truck, Teases Solid State EV Battery For Sports Cars）\n依据：CleanTechnica，2027年1月2日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
       "id": "rss_a98709f5409d",
       "pillar_id": "demographics",
       "canonical_url": "https://npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
@@ -13902,6 +13947,62 @@
       "tags": [
         "LessWrong",
         "RSS"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_39a61de6f8eb",
+      "pillar_id": "demographics",
+      "canonical_url": "https://npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+      "title": "Homebuilder sentiment about the housing market has reached a 15-year low",
+      "subtitle": "实时抓取 · NPR Economy",
+      "source_name": "NPR Economy",
+      "source_url": "https://www.npr.org/2027/01/01/nx-s1-6082812/homebuilder-sentiment-about-the-housing-market-has-reached-a-15-year-low",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 198,
+      "summary": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
+      "key_takeaway": "",
+      "full_text": "Homebuilders are feeling the most pessimistic about the housing market since the Great Recession. That includes those building custom luxury houses as well as the ones making smaller homes for rent.",
+      "cover_style": "demographics",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-02T04:50:00Z",
+      "guide_zh": "讲什么：这是NPR Economy于2027年1月1日发布的一条住房与房贷内容。本站暂未撰写该条的详细中文说明。（原文标题：Homebuilder sentiment about the housing market has reached a 15-year low）\n依据：NPR Economy，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "NPR Economy",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_ebfef2001418",
+      "pillar_id": "energy",
+      "canonical_url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage",
+      "title": "Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage",
+      "subtitle": "实时抓取 · CleanTechnica",
+      "source_name": "CleanTechnica",
+      "source_url": "https://cleantechnica.com/2027/01/01/kehua-tech-ranks-no-1-in-global-pcs-750-kw-shipments-among-chinese-brands-reinforcing-its-strength-in-utility-scale-energy-storage/",
+      "published_at": "Fri, 01 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 507,
+      "summary": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in util",
+      "key_takeaway": "",
+      "full_text": "XIAMEN, China — According to the Energy Storage Inverter (PCS) Report 2026 published by S&P Global Energy, Kehua Tech ranks No. 1 in global PCS (>750 kW) shipments among Chinese brands and No. 2 globally. This recognition highlights its strong position in utility-scale energy storage, backed by decades of power ... [continued] The post Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage appeared first on CleanTechnica .",
+      "cover_style": "energy",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-02T04:50:01Z",
+      "guide_zh": "讲什么：这是CleanTechnica于2027年1月1日发布的一条能源内容。标题或摘要中出现的数字：750、2026。本站暂未撰写该条的详细中文说明。（原文标题：Kehua Tech Ranks No. 1 in Global PCS (>750 kW) Shipments Among Chinese Brands, Reinforcing Its Strength in Utility-Scale Energy Storage）\n依据：CleanTechnica，2027年1月1日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "CleanTechnica",
+        "RSS",
+        "摘要"
       ],
       "metrics": []
     },
@@ -18030,6 +18131,62 @@
       "tags": [
         "Hacker News",
         "RSS"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_6f107b622ae4",
+      "pillar_id": "tech",
+      "canonical_url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "subtitle": "实时抓取 · The Hacker News",
+      "source_name": "The Hacker News",
+      "source_url": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "published_at": "Sat, 02 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 392,
+      "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a referenc",
+      "key_takeaway": "",
+      "full_text": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed d0wnp0ur, a reference to an exploit chain called sl0pra1n on which it's based. Specifically, it leverages a working exploit for CVE-2026-132519 that was",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-02T04:50:02Z",
+      "guide_zh": "讲什么：这是The Hacker News于2027年1月2日发布的一条网络安全内容。本站暂未撰写该条的详细中文说明。（原文标题：New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction）\n依据：The Hacker News，2027年1月2日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "The Hacker News",
+        "RSS",
+        "摘要"
+      ],
+      "metrics": []
+    },
+    {
+      "id": "rss_c270a114198d",
+      "pillar_id": "tech",
+      "canonical_url": "https://nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "title": "Stewart Brand has died",
+      "subtitle": "实时抓取 · Hacker News",
+      "source_name": "Hacker News",
+      "source_url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "published_at": "Sat, 02 Jan 2027",
+      "kind": "live_rss",
+      "trend_stage": "最新动态",
+      "read_minutes": 1,
+      "word_count": 177,
+      "summary": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 152 # Comments: 29",
+      "key_takeaway": "",
+      "full_text": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ Comments URL: https://news.ycombinator.com/item?id=51155532 Points: 152 # Comments: 29",
+      "cover_style": "tech",
+      "origin_pkg": "live_rss",
+      "fetched_at": "2027-01-02T04:50:02Z",
+      "guide_zh": "讲什么：这是Hacker News于2027年1月2日发布的一条综合资讯内容。标题或摘要中出现的数字：2027、51155532、152。本站暂未撰写该条的详细中文说明。（原文标题：Stewart Brand has died）\n依据：Hacker News，2027年1月2日。站内保存的是摘要，不是全文；保存的正文为英文。\n与上周相比：暂无上周可比记录。",
+      "content_form": "摘要",
+      "tags": [
+        "Hacker News",
+        "RSS",
+        "摘要"
       ],
       "metrics": []
     },
